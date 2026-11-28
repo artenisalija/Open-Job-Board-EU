@@ -475,19 +475,10 @@
   {
     "name": "DHL Group",
     "website": "https://group.dhl.com/en.html",
-    "career_page_url": "https://group.dhl.com/en.html/careers",
+    "career_page_url": "https://group.dhl.com/en/careers.html",
     "country_of_origin": "Germany",
     "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Skip to main content",
-        "url": "https://group.dhl.com/en.html/careers"
-      },
-      {
-        "title": "Careers",
-        "url": "https://group.dhl.com/en/careers.html"
-      }
-    ]
+    "jobs": []
   },
   {
     "name": "Edeka",
@@ -943,13 +934,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/tr/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/tr/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1962,10 +1953,15 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/join-us",
+    "career_page_url": "https://www.vinci.com/en/careers",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": []
+    "jobs": [
+      {
+        "title": "Skip to main content",
+        "url": "https://www.vinci.com/en/careers"
+      }
+    ]
   },
   {
     "name": "Vodafone",
