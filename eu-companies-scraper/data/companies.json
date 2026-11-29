@@ -213,14 +213,6 @@
     ]
   },
   {
-    "name": "Axa",
-    "website": "https://www.axa.com",
-    "career_page_url": "https://www.axa.com/careers",
-    "country_of_origin": "France",
-    "source": "wikipedia",
-    "jobs": []
-  },
-  {
     "name": "Banco Santander",
     "website": "https://santander.com",
     "career_page_url": "https://www.santander.com/en/careers",
@@ -934,13 +926,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/tr/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/il/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/tr/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/il/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1020,10 +1012,6 @@
         "url": "https://careers.ing.com/en/job/bucharest/operations-engineer-ing-hubs-romania/3121/47296451904"
       },
       {
-        "title": "Personal Banker",
-        "url": "https://careers.ing.com/en/job/brussels/personal-banker/3121/46413910656"
-      },
-      {
         "title": "Data Engineer | Lighthouse @ING Hubs Romania",
         "url": "https://careers.ing.com/en/job/bucharest/data-engineer-lighthouse-ing-hubs-romania/3121/47291786048"
       },
@@ -1050,6 +1038,10 @@
       {
         "title": "Vendor Manager Technology",
         "url": "https://careers.ing.com/en/job/amsterdam/vendor-manager-technology/3121/33898442560"
+      },
+      {
+        "title": "Service Desk Specialist @ING Hubs Romania",
+        "url": "https://careers.ing.com/en/job/bucharest/service-desk-specialist-ing-hubs-romania/3121/47291785024"
       }
     ]
   },
@@ -1953,15 +1945,10 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/en/careers",
+    "career_page_url": "https://www.vinci.com/join-us",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Skip to main content",
-        "url": "https://www.vinci.com/en/careers"
-      }
-    ]
+    "jobs": []
   },
   {
     "name": "Vodafone",
