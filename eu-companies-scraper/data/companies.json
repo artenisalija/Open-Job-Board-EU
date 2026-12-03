@@ -143,10 +143,6 @@
         "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bristol-Area/Safety---Reliability-Engineer_JR10451843?workerSubType=f5811cef9cb501a69768a71d470a6d15&locationCountry=29247e57dbaf46fb855b224e03170bc7"
       },
       {
-        "title": "Technical Data Product Engineer Getafe, Spain 25 November 2026",
-        "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe-Area/Technical-Data-Product-Engineer_JR10458825-1?workerSubType=f5811cef9cb501a69768a71d470a6d15&locationCountry=bd34c524a6a04ae6915f5d96fa086199"
-      },
-      {
         "title": "Certifying Staff Europe 02 November 2026",
         "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/jobs?q=%27certifying+staff%27+OR+%27LMA%27+OR+%27TMA%27"
       },
@@ -173,10 +169,6 @@
       {
         "title": "Cybersecurity Incident Handler Getafe, Spain 25 November 2026",
         "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe-Area/Security-Incident-Handler_JR10455099-1?workerSubType=f5811cef9cb501a69768a71d470a6d15&locationCountry=bd34c524a6a04ae6915f5d96fa086199"
-      },
-      {
-        "title": "Head of HR and Workplace Chengdu, China 24 September 2026",
-        "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Chengdu/Head-of-HR-and-Workplace_JR10436893-1?workerSubType=f5811cef9cb501a69768a71d470a6d15&locationCountry=6cb77610a8a543aea2d6bc10457e35d4"
       },
       {
         "title": "H125 B2 Electrical / Avionics Training Instructor Riyadh 05 October 2026",
@@ -209,6 +201,14 @@
       {
         "title": "Quality Inspector Grand Prairie, TX 17 November 2026",
         "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Grand-Prairie-TX/Quality-Inspector-B--2nd-Shift_JR10454164?locationCountry=bc33aa3152ec42d4995f4791a106ed09"
+      },
+      {
+        "title": "Simulation Modelling Engineer Bangalore, India 25 November 2026",
+        "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/Simulation-Modelling-Engineer_JR10461172?workerSubType=f5811cef9cb501a69768a71d470a6d15&locationCountry=c4f78be1a8f14da0ab49ce1162348a5e"
+      },
+      {
+        "title": "Browse all jobs",
+        "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus"
       }
     ]
   },
@@ -295,10 +295,6 @@
         "url": "https://www.bbva.com/en/careers"
       },
       {
-        "title": "Life at BBVA",
-        "url": "https://www.bbva.com/en/careers/life-at-bbva"
-      },
-      {
         "title": "Tech & Data",
         "url": "https://www.bbva.com/en/careers/tech-data"
       },
@@ -307,8 +303,8 @@
         "url": "https://www.bbva.com/en/careers/cib"
       },
       {
-        "title": "Branch Network",
-        "url": "https://www.bbva.com/en/careers/branch-network"
+        "title": "Retail and Commercial Banking",
+        "url": "https://www.bbva.com/en/careers/retail-and-commercial-banking"
       },
       {
         "title": "Other areas",
@@ -358,6 +354,87 @@
       {
         "title": "FAQ",
         "url": "https://www.bosch.com/careers/faq"
+      }
+    ]
+  },
+  {
+    "name": "BP",
+    "website": "https://bp.com",
+    "career_page_url": "https://careers.bp.com",
+    "country_of_origin": "United Kingdom",
+    "source": "wikipedia",
+    "jobs": [
+      {
+        "title": "Who we are",
+        "url": "https://careers.bp.com/about"
+      },
+      {
+        "title": "Professionals",
+        "url": "https://careers.bp.com/professional-careers"
+      },
+      {
+        "title": "Early careers",
+        "url": "https://careers.bp.com/early-careers"
+      },
+      {
+        "title": "Our locations",
+        "url": "https://careers.bp.com/locations"
+      },
+      {
+        "title": "Search jobs",
+        "url": "https://careers.bp.com/listing"
+      },
+      {
+        "title": "Candidate login",
+        "url": "https://bpinternational.wd3.myworkdayjobs.com/bpCareers"
+      },
+      {
+        "title": "Full time RQ118147 Senior Business Analyst Hungary | Budapest, Hungary 2026-12-02 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ118147"
+      },
+      {
+        "title": "Full time RQ117934 Senior Service Engineer Hungary | Budapest, Hungary 2026-11-19 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ117934"
+      },
+      {
+        "title": "Full time RQ117733 Network Planner- German Speaking Hungary | Budapest, Hungary 2026-11-23 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ117733"
+      },
+      {
+        "title": "Full time RQ114991 Senior Site Reliability Engineer Hungary | Budapest, Hungary 2026-11-24 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ114991"
+      },
+      {
+        "title": "Full time RQ117642 Site Reliability Engineer Hungary | Budapest, Hungary 2026-11-24 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ117642"
+      },
+      {
+        "title": "Full time RQ118724 Interventions Engineering Manager United States of America | Denver, United States of America 2026-12-03 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ118724"
+      },
+      {
+        "title": "Full time RQ118729 Senior Full-Cycle Engineer United States of America | Denver, United States of America 2026-12-03 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ118729"
+      },
+      {
+        "title": "Full time RQ118727 Senior Interventions Wellsite Leader United States of America | George West, United States of America 2026-12-03 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ118727"
+      },
+      {
+        "title": "Full time RQ118552 Cyber Security SOC Analyst United Kingdom | Sunbury-On-Thames, United Kingdom 2026-12-03 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ118552"
+      },
+      {
+        "title": "Full time RQ118377 Sourcing Lead - Subsea Malaysia | Kuala Lumpur, Malaysia 2026-12-03 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ118377"
+      },
+      {
+        "title": "Contact us",
+        "url": "https://careers.bp.com/contact-us"
+      },
+      {
+        "title": "Recruitment fraud",
+        "url": "https://careers.bp.com/recruitment-fraud"
       }
     ]
   },
@@ -1016,40 +1093,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
-        "title": "Operations Engineer @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/operations-engineer-ing-hubs-romania/3121/47296451904"
+        "title": "Product Lead Consumer Lending",
+        "url": "https://careers.ing.com/en/job/milan/product-lead-consumer-lending/3121/47462488896"
       },
       {
-        "title": "Data Engineer | Lighthouse @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/data-engineer-lighthouse-ing-hubs-romania/3121/47291786048"
+        "title": "Finance Network Expert",
+        "url": "https://careers.ing.com/en/job/amsterdam/finance-network-expert/3121/47462488832"
       },
       {
-        "title": "Middle Officer - ISIM",
-        "url": "https://careers.ing.com/en/job/luxembourg/middle-officer-isim/3121/47291785920"
+        "title": "Manager Zespołu Bezpieczeństwa Fizycznego (k/m)",
+        "url": "https://careers.ing.com/en/job/warsaw/manager-zespo%c5%82u-bezpieczenstwa-fizycznego-k-m/3121/47462488768"
       },
       {
-        "title": "Data Analyst | Investment Operations, Data, Controls & Retail @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/data-analyst-investment-operations-data-controls-and-retail-ing-hubs-romania/3121/47291785792"
+        "title": "Staż z Lwem w obszarze finansów",
+        "url": "https://careers.ing.com/en/job/silesia/staz-z-lwem-w-obszarze-finansow/3121/47462488704"
       },
       {
-        "title": "Medior Full-Stack Engineer | BMG @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/medior-full-stack-engineer-bmg-ing-hubs-romania/3121/47291785664"
+        "title": "Praktikant Strategy Transformation Office (w/m/d)",
+        "url": "https://careers.ing.com/en/job/frankfurt-am-main/praktikant-strategy-transformation-office-w-m-d/3121/47462488640"
       },
       {
-        "title": "Lead Risk & Compliance MGA",
-        "url": "https://careers.ing.com/en/job/amsterdam/lead-risk-and-compliance-mga/3121/47291785536"
+        "title": "Customer Journey Expert for Digital Aftersales within the Investments Tribe",
+        "url": "https://careers.ing.com/en/job/brussels/customer-journey-expert-for-digital-aftersales-within-the-investments-tribe/3121/47462488576"
       },
       {
-        "title": "Private Banker – International Market & Italy",
-        "url": "https://careers.ing.com/en/job/luxembourg/private-banker-international-market-and-italy/3121/47291785344"
+        "title": "Specjalista w obszarze bankowości detalicznej (k/m)",
+        "url": "https://careers.ing.com/en/job/poznan/specjalista-w-obszarze-bankowosci-detalicznej-k-m/3121/47255013056"
       },
       {
-        "title": "Vendor Manager Technology",
-        "url": "https://careers.ing.com/en/job/amsterdam/vendor-manager-technology/3121/33898442560"
+        "title": "Contractor, Model Risk Management",
+        "url": "https://careers.ing.com/en/job/new-york/contractor-model-risk-management/3121/47462488000"
       },
       {
-        "title": "Service Desk Specialist @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/service-desk-specialist-ing-hubs-romania/3121/47291785024"
+        "title": "HR legal & social relations expert",
+        "url": "https://careers.ing.com/en/job/brussels/hr-legal-and-social-relations-expert/3121/44654552768"
       }
     ]
   },
@@ -1238,20 +1315,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Head of Property Claims Europe (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/munich/head-of-property-claims-europe-m-f-d/3342/46984126336"
+        "title": "Senior Property & Engineering Underwriter (m/f/d*) - Munich Re Specialty Global Markets (MRS-GM)",
+        "url": "https://www.munichre.com/en/job/milan/senior-property-and-engineering-underwriter-m-f-d-munich-re-specialty-global-markets-mrs-gm/3342/45141601088"
       },
       {
-        "title": "Senior Data Engineer (DBX)",
-        "url": "https://www.munichre.com/en/job/toronto/senior-data-engineer-dbx/3342/45071202112"
+        "title": "Inspector - Lawrence, MA",
+        "url": "https://www.munichre.com/en/job/lawrence/inspector-lawrence-ma/3342/40778566272"
       },
       {
-        "title": "Longevity Actuary",
-        "url": "https://www.munichre.com/en/job/london/longevity-actuary/3342/44901559168"
+        "title": "Insurance Risk Management Intern",
+        "url": "https://www.munichre.com/en/job/amelia/insurance-risk-management-intern/3342/44723358336"
       },
       {
-        "title": "Learning Coordinator 12 month FTC",
-        "url": "https://www.munichre.com/en/job/manchester/learning-coordinator-12-month-ftc/3342/47290958016"
+        "title": "Medical Consultant (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/medical-consultant-m-f-d/3342/47462761216"
       },
       {
         "title": "Find jobs",
@@ -1416,17 +1493,21 @@
   {
     "name": "Renault",
     "website": "https://www.renaultgroup.com/en",
-    "career_page_url": "https://www.renaultgroup.com/en/magazine/technology/how-the-jobs-of-tomorrow-are-shaping-todays-automotive-industry",
+    "career_page_url": "https://www.renaultgroup.com/en/careers/our-international-vacancies",
     "country_of_origin": "France",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "Skip to main content",
-        "url": "https://www.renaultgroup.com/en/magazine/technology/how-the-jobs-of-tomorrow-are-shaping-todays-automotive-industry"
+        "url": "https://www.renaultgroup.com/en/careers/our-international-vacancies"
       },
       {
-        "title": "Careers",
+        "title": "Working at Renault Group Join Renault Group and get involved in an exciting human and technological adventure. Become a key player in automotive innovation! Find out more",
         "url": "https://www.renaultgroup.com/en/careers"
+      },
+      {
+        "title": "ReKnow University Through our coporate university, our ambition is to provide training in the mobility skills of the future and to attract the best to our ranks. Find out more",
+        "url": "https://www.renaultgroup.com/en/careers/reknow-university"
       }
     ]
   },
@@ -1873,19 +1954,6 @@
       {
         "title": "Careers",
         "url": "https://www.talanx.com/en/talanx-group/careers"
-      }
-    ]
-  },
-  {
-    "name": "TotalEnergies",
-    "website": "https://www.totalenergies.com",
-    "career_page_url": "https://www.totalenergies.com/careers",
-    "country_of_origin": "France",
-    "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Main menu",
-        "url": "https://www.totalenergies.com/careers"
       }
     ]
   },
