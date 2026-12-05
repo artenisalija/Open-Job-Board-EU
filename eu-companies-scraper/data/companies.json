@@ -1011,13 +1011,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/fr/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/fr/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1093,6 +1093,10 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Contractor, Infrastructure Database Administrator",
+        "url": "https://careers.ing.com/en/job/new-york/contractor-infrastructure-database-administrator/3121/47498433216"
+      },
+      {
         "title": "Vice President, AI & Automation Lead",
         "url": "https://careers.ing.com/en/job/new-york/vice-president-ai-and-automation-lead/3121/47495202944"
       },
@@ -1123,10 +1127,6 @@
       {
         "title": "Test Automation Engineer",
         "url": "https://careers.ing.com/en/job/istanbul/test-automation-engineer/3121/47485032768"
-      },
-      {
-        "title": "Internship - Innovation - AI & Automation",
-        "url": "https://careers.ing.com/en/job/amsterdam/internship-innovation-ai-and-automation/3121/47490722944"
       }
     ]
   },
@@ -1315,6 +1315,10 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Director, Risk & Compliance",
+        "url": "https://www.munichre.com/en/job/toronto/director-risk-and-compliance/3342/46014252352"
+      },
+      {
         "title": "Loss Control Inspector Trainee - Moses Lake, Washington",
         "url": "https://www.munichre.com/en/job/seattle/loss-control-inspector-trainee-moses-lake-washington/3342/47205537600"
       },
@@ -1325,10 +1329,6 @@
       {
         "title": "Manager & Actuary, Corporate Actuarial (Valuation and Reporting)",
         "url": "https://www.munichre.com/en/job/toronto/manager-and-actuary-corporate-actuarial-valuation-and-reporting/3342/46565373952"
-      },
-      {
-        "title": "Product Owner - ED&A",
-        "url": "https://www.munichre.com/en/job/amelia/product-owner-ed-and-a/3342/47437113408"
       },
       {
         "title": "Find jobs",
