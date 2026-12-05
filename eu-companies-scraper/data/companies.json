@@ -1011,13 +1011,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/fr/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/hr/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/fr/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/hr/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1315,6 +1315,10 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Authorized Nuclear Inservice Inspector-Shippingport, PA",
+        "url": "https://www.munichre.com/en/job/pittsburgh/authorized-nuclear-inservice-inspector-shippingport-pa/3342/46487405440"
+      },
+      {
         "title": "Director, Risk & Compliance",
         "url": "https://www.munichre.com/en/job/toronto/director-risk-and-compliance/3342/46014252352"
       },
@@ -1325,10 +1329,6 @@
       {
         "title": "Business Analyst",
         "url": "https://www.munichre.com/en/job/amelia/business-analyst/3342/47471870784"
-      },
-      {
-        "title": "Manager & Actuary, Corporate Actuarial (Valuation and Reporting)",
-        "url": "https://www.munichre.com/en/job/toronto/manager-and-actuary-corporate-actuarial-valuation-and-reporting/3342/46565373952"
       },
       {
         "title": "Find jobs",
