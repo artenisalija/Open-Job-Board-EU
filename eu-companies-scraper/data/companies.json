@@ -1315,6 +1315,10 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Internship at Global Sales & Distribution | Client Services (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/internship-at-global-sales-and-distribution-client-services-m-f-d/3342/46988570112"
+      },
+      {
         "title": "Authorized Nuclear Inservice Inspector-Shippingport, PA",
         "url": "https://www.munichre.com/en/job/pittsburgh/authorized-nuclear-inservice-inspector-shippingport-pa/3342/46487405440"
       },
@@ -1325,10 +1329,6 @@
       {
         "title": "Loss Control Inspector Trainee - Moses Lake, Washington",
         "url": "https://www.munichre.com/en/job/seattle/loss-control-inspector-trainee-moses-lake-washington/3342/47205537600"
-      },
-      {
-        "title": "Business Analyst",
-        "url": "https://www.munichre.com/en/job/amelia/business-analyst/3342/47471870784"
       },
       {
         "title": "Find jobs",
@@ -2217,13 +2217,5 @@
         "url": "https://www.zf.com/mobile/en/careers/careers.html"
       }
     ]
-  },
-  {
-    "name": "Zurich Insurance Group",
-    "website": "https://www.zurich.com",
-    "career_page_url": "https://www.zurich.com/careers",
-    "country_of_origin": "Switzerland",
-    "source": "wikipedia",
-    "jobs": []
   }
 ]
