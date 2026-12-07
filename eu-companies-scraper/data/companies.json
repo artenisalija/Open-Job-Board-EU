@@ -1011,13 +1011,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/de/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/de/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1093,6 +1093,10 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Sourcing and Category Manager, Asia",
+        "url": "https://careers.ing.com/en/job/singapore/sourcing-and-category-manager-asia/3121/47556967808"
+      },
+      {
         "title": "Data Definition & Lineage Expert",
         "url": "https://careers.ing.com/en/job/makati-city/data-definition-and-lineage-expert/3121/47050049408"
       },
@@ -1123,10 +1127,6 @@
       {
         "title": "Customer Journey Expert – Mobile Banking platform",
         "url": "https://careers.ing.com/en/job/amsterdam/customer-journey-expert-mobile-banking-platform/3121/47456582336"
-      },
-      {
-        "title": "Product Area Lead Continuous Integration",
-        "url": "https://careers.ing.com/en/job/amsterdam/product-area-lead-continuous-integration/3121/47490723392"
       }
     ]
   },
