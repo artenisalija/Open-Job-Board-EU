@@ -1011,13 +1011,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/de/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/de/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1093,6 +1093,10 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Data Definition & Lineage Expert",
+        "url": "https://careers.ing.com/en/job/makati-city/data-definition-and-lineage-expert/3121/47050049408"
+      },
+      {
         "title": "Contractor, Infrastructure Database Administrator",
         "url": "https://careers.ing.com/en/job/new-york/contractor-infrastructure-database-administrator/3121/47498433216"
       },
@@ -1123,10 +1127,6 @@
       {
         "title": "Product Area Lead Continuous Integration",
         "url": "https://careers.ing.com/en/job/amsterdam/product-area-lead-continuous-integration/3121/47490723392"
-      },
-      {
-        "title": "Test Automation Engineer",
-        "url": "https://careers.ing.com/en/job/istanbul/test-automation-engineer/3121/47485032768"
       }
     ]
   },
@@ -1315,6 +1315,10 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Internship in Hydrological Risks (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/internship-in-hydrological-risks-m-f-d/3342/47287996544"
+      },
+      {
         "title": "Internship at Global Sales & Distribution | Client Services (m/f/d)*",
         "url": "https://www.munichre.com/en/job/munich/internship-at-global-sales-and-distribution-client-services-m-f-d/3342/46988570112"
       },
@@ -1325,10 +1329,6 @@
       {
         "title": "Director, Risk & Compliance",
         "url": "https://www.munichre.com/en/job/toronto/director-risk-and-compliance/3342/46014252352"
-      },
-      {
-        "title": "Loss Control Inspector Trainee - Moses Lake, Washington",
-        "url": "https://www.munichre.com/en/job/seattle/loss-control-inspector-trainee-moses-lake-washington/3342/47205537600"
       },
       {
         "title": "Find jobs",
@@ -2217,5 +2217,13 @@
         "url": "https://www.zf.com/mobile/en/careers/careers.html"
       }
     ]
+  },
+  {
+    "name": "Zurich Insurance Group",
+    "website": "https://www.zurich.com",
+    "career_page_url": "https://www.zurich.com/careers",
+    "country_of_origin": "Switzerland",
+    "source": "wikipedia",
+    "jobs": []
   }
 ]
