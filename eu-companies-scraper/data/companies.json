@@ -127,7 +127,7 @@
         "url": "https://www.airbus.com/en/careers/students-and-graduates/interns/internships-in-france"
       },
       {
-        "title": "Apprenticeships in the UK, applications open now! To support our growing business, we're hiring apprentices to join us in September 2027. Click here to find out more.",
+        "title": "Apprenticeships in the UK, applications open now! We're hiring apprentices to join us in September 2027 - application window closing soon. Click here to find out more.",
         "url": "https://www.airbus.com/en/careers/students-and-graduates/apprentices/apprenticeships-in-the-united-kingdom"
       },
       {
@@ -409,6 +409,10 @@
         "url": "https://careers.bp.com/job-description/RQ114991"
       },
       {
+        "title": "Full time RQ118046 Strategy Advisor United Kingdom | London, United Kingdom 2026-12-08 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ118046"
+      },
+      {
         "title": "Full time RQ118412 Retail Market Manager NSW Australia | Parramatta, Australia 2026-12-08 Save Job",
         "url": "https://careers.bp.com/job-description/RQ118412"
       },
@@ -423,10 +427,6 @@
       {
         "title": "Full time RQ118379 Senior Sustainability Manager - Water SME United Kingdom | Sunbury-On-Thames, United Kingdom 2026-12-07 Save Job",
         "url": "https://careers.bp.com/job-description/RQ118379"
-      },
-      {
-        "title": "Full time RQ118472 Site Marine Technician United Kingdom | North Sea, United Kingdom 2026-12-07 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ118472"
       },
       {
         "title": "Contact us",
@@ -1028,13 +1028,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/ru/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/ru/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1110,6 +1110,18 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Associate - Sourcing and Category, Asia",
+        "url": "https://careers.ing.com/en/job/singapore/associate-sourcing-and-category-asia/3121/47556967808"
+      },
+      {
+        "title": "Senior IT Auditor",
+        "url": "https://careers.ing.com/en/job/sydney/senior-it-auditor/3121/47590014976"
+      },
+      {
+        "title": "Java Backend Developer – Modelling Platform",
+        "url": "https://careers.ing.com/en/job/katowice/java-backend-developer-modelling-platform/3121/47590014784"
+      },
+      {
         "title": "Operational Resilience and Third-Party Risk Management Lead",
         "url": "https://careers.ing.com/en/job/london/operational-resilience-and-third-party-risk-management-lead/3121/47573857664"
       },
@@ -1132,18 +1144,6 @@
       {
         "title": "Lending Expert | Business Banking @ING Bank",
         "url": "https://careers.ing.com/en/job/bucharest/lending-expert-business-banking-ing-bank/3121/47573857024"
-      },
-      {
-        "title": "Senior Java Engineer - OMaaP - PSS @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/senior-java-engineer-omaap-pss-ing-hubs-romania/3121/43998316288"
-      },
-      {
-        "title": "Product Development Expert (w/m/d) KMU-Lending in Frankfurt / Berlin",
-        "url": "https://careers.ing.com/en/job/frankfurt-am-main/product-development-expert-w-m-d-kmu-lending-in-frankfurt-berlin/3121/47568114944"
-      },
-      {
-        "title": "Customer Journey Expert - Private Banking - Digital & AI",
-        "url": "https://careers.ing.com/en/job/brussels/customer-journey-expert-private-banking-digital-and-ai/3121/47173134848"
       }
     ]
   },
@@ -1332,20 +1332,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Category Manager - Real Estate & Office Services and Financial Services (15 month FTC)",
+        "url": "https://www.munichre.com/en/job/manchester/category-manager-real-estate-and-office-services-and-financial-services-15-month-ftc/3342/47592722112"
+      },
+      {
+        "title": "Category Manager - Professional Services, BPO and Mobility (24 month FTC)",
+        "url": "https://www.munichre.com/en/job/manchester/category-manager-professional-services-bpo-and-mobility-24-month-ftc/3342/47592721728"
+      },
+      {
+        "title": "Senior Consultant für Vorstandsangelegenheiten (m/w/d)*",
+        "url": "https://www.munichre.com/en/job/munich/senior-consultant-fur-vorstandsangelegenheiten-m-w-d/3342/47224247232"
+      },
+      {
         "title": "Senior Valuation Analyst",
         "url": "https://www.munichre.com/en/job/kuala-lumpur/senior-valuation-analyst/3342/47581825216"
-      },
-      {
-        "title": "Senior Business Development - Insurance Tech Solutions",
-        "url": "https://www.munichre.com/en/job/hartford/senior-business-development-insurance-tech-solutions/3342/45622317504"
-      },
-      {
-        "title": "Administrative Assistant",
-        "url": "https://www.munichre.com/en/job/princeton/administrative-assistant/3342/46970168640"
-      },
-      {
-        "title": "Principal Property Risk Specialist- Remote",
-        "url": "https://www.munichre.com/en/job/boise/principal-property-risk-specialist-remote/3342/46398209216"
       },
       {
         "title": "Find jobs",
@@ -2042,15 +2042,10 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/en/careers",
+    "career_page_url": "https://www.vinci.com/join-us",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Skip to main content",
-        "url": "https://www.vinci.com/en/careers"
-      }
-    ]
+    "jobs": []
   },
   {
     "name": "Vodafone",
