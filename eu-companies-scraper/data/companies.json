@@ -409,6 +409,10 @@
         "url": "https://careers.bp.com/job-description/RQ114991"
       },
       {
+        "title": "Full time RQ118412 Retail Market Manager NSW Australia | Parramatta, Australia 2026-12-08 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ118412"
+      },
+      {
         "title": "Full time RQ118829 Pipeline Controller United States of America | Tulsa, United States of America 2026-12-07 Save Job",
         "url": "https://careers.bp.com/job-description/RQ118829"
       },
@@ -423,10 +427,6 @@
       {
         "title": "Full time RQ118472 Site Marine Technician United Kingdom | North Sea, United Kingdom 2026-12-07 Save Job",
         "url": "https://careers.bp.com/job-description/RQ118472"
-      },
-      {
-        "title": "Full time RQ118816 CSIRT Specialist - CT&E (Operational Security Management Specialist) United Kingdom | Sunbury-On-Thames, United Kingdom 2026-12-07 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ118816"
       },
       {
         "title": "Contact us",
@@ -1028,13 +1028,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/fr/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/fr/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1110,10 +1110,6 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
-        "title": "Model Validator IRRBB & ICLAAP",
-        "url": "https://careers.ing.com/en/job/amsterdam/model-validator-irrbb-and-iclaap/3121/43288822976"
-      },
-      {
         "title": "Operational Resilience and Third-Party Risk Management Lead",
         "url": "https://careers.ing.com/en/job/london/operational-resilience-and-third-party-risk-management-lead/3121/47573857664"
       },
@@ -1144,6 +1140,10 @@
       {
         "title": "Product Development Expert (w/m/d) KMU-Lending in Frankfurt / Berlin",
         "url": "https://careers.ing.com/en/job/frankfurt-am-main/product-development-expert-w-m-d-kmu-lending-in-frankfurt-berlin/3121/47568114944"
+      },
+      {
+        "title": "Customer Journey Expert - Private Banking - Digital & AI",
+        "url": "https://careers.ing.com/en/job/brussels/customer-journey-expert-private-banking-digital-and-ai/3121/47173134848"
       }
     ]
   },
@@ -1332,6 +1332,10 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Senior Valuation Analyst",
+        "url": "https://www.munichre.com/en/job/kuala-lumpur/senior-valuation-analyst/3342/47581825216"
+      },
+      {
         "title": "Senior Business Development - Insurance Tech Solutions",
         "url": "https://www.munichre.com/en/job/hartford/senior-business-development-insurance-tech-solutions/3342/45622317504"
       },
@@ -1342,10 +1346,6 @@
       {
         "title": "Principal Property Risk Specialist- Remote",
         "url": "https://www.munichre.com/en/job/boise/principal-property-risk-specialist-remote/3342/46398209216"
-      },
-      {
-        "title": "Specialty Lines Underwriter Lead",
-        "url": "https://www.munichre.com/en/job/hartford/specialty-lines-underwriter-lead/3342/45022554816"
       },
       {
         "title": "Find jobs",
@@ -2042,10 +2042,15 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/join-us",
+    "career_page_url": "https://www.vinci.com/en/careers",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": []
+    "jobs": [
+      {
+        "title": "Skip to main content",
+        "url": "https://www.vinci.com/en/careers"
+      }
+    ]
   },
   {
     "name": "Vodafone",
