@@ -84,13 +84,17 @@
   {
     "name": "ACS Group",
     "website": "http://grupoacs.com",
-    "career_page_url": "http://grupoacs.com/careers",
+    "career_page_url": "https://pressroom.grupoacs.com/en/news/hyundai-ec-and-hochtief-and-turner-join-forces-nuclear-energy-opportunities",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
-        "title": "Skip to main content",
-        "url": "http://grupoacs.com/careers"
+        "title": "News Turner Completes Concourse at Washington Dulles International Airport Turner celebrated the opening of Concourse E at Washington Dulles International Airport (IAD), marking the airport’s first new concourse in nearly two decades. Delivered in partnership with the Metropolitan Washington Airports Authority and PGAL, the $745 million project recently welcomed its first… Dec 2, 2026 · 1 min read",
+        "url": "https://pressroom.grupoacs.com/en/news/turner-completes-concourse-at-washington-dulles-international-airport"
+      },
+      {
+        "title": "News ACS Group strengthens global leadership with the second edition of its Executive Leadership Program ACS Group has launched the second edition of its Executive Leadership Program, a strategic initiative designed to develop enterprise-level leadership, leverage expertise across its businesses and translate shared knowledge into new growth opportunities. The program brings together 37 senior… Nov 18, 2026 · 2 min read",
+        "url": "https://pressroom.grupoacs.com/en/news/acs-group-strengthens-global-leadership-with-the-second-edition-of-its-executive-leadership-program"
       }
     ]
   },
@@ -409,6 +413,10 @@
         "url": "https://careers.bp.com/job-description/RQ114991"
       },
       {
+        "title": "Full time RQ118553 Employee Insights Project Manager Malaysia | Kuala Lumpur, Malaysia 2026-12-09 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ118553"
+      },
+      {
         "title": "Full time RQ118525 Buying Group Development Lead NZ New Zealand | Auckland, New Zealand 2026-12-09 Save Job",
         "url": "https://careers.bp.com/job-description/RQ118525"
       },
@@ -421,12 +429,8 @@
         "url": "https://careers.bp.com/job-description/RQ118752"
       },
       {
-        "title": "Full time RQ116921 Software engineer United Kingdom | London, United Kingdom 2026-12-08 Save Job",
+        "title": "Full time RQ116921 Software engineer United Kingdom | London, United Kingdom 2026-12-09 Save Job",
         "url": "https://careers.bp.com/job-description/RQ116921"
-      },
-      {
-        "title": "Full time RQ118720 Communications Manager, Internal & Functions United Kingdom | London, United Kingdom 2026-12-08 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ118720"
       },
       {
         "title": "Contact us",
@@ -1028,13 +1032,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/de/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/de/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1110,6 +1114,22 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Intermediate Credit Analyst",
+        "url": "https://careers.ing.com/en/job/makati-city/intermediate-credit-analyst/3121/47613456896"
+      },
+      {
+        "title": "Esperanto Modeler",
+        "url": "https://careers.ing.com/en/job/makati-city/esperanto-modeler/3121/47613456320"
+      },
+      {
+        "title": "Vendor Manager - KYC - 6 month Contract",
+        "url": "https://careers.ing.com/en/job/sydney/vendor-manager-kyc-6-month-contract/3121/47279541952"
+      },
+      {
+        "title": "Domain Architect (Finance, Treasury & Wholesale Banking)",
+        "url": "https://careers.ing.com/en/job/sydney/domain-architect-finance-treasury-and-wholesale-banking/3121/44208259136"
+      },
+      {
         "title": "Private Asset Manager",
         "url": "https://careers.ing.com/en/job/zwolle/private-asset-manager/3121/45341212992"
       },
@@ -1128,22 +1148,6 @@
       {
         "title": "Internship - ING Financial Markets",
         "url": "https://careers.ing.com/en/job/amsterdam/internship-ing-financial-markets/3121/47602275200"
-      },
-      {
-        "title": "Sr. Tax Advisor | Finance @ING Bank",
-        "url": "https://careers.ing.com/en/job/bucharest/sr-tax-advisor-finance-ing-bank/3121/47602275136"
-      },
-      {
-        "title": "Senior Data Engineer (Google Cloud Platform, Python, SQL, PySpark, BigQuery)",
-        "url": "https://careers.ing.com/en/job/slovakia/senior-data-engineer-google-cloud-platform-python-sql-pyspark-bigquery/3121/46421136576"
-      },
-      {
-        "title": "Junior Paralegal - Customer Care",
-        "url": "https://careers.ing.com/en/job/luxembourg/junior-paralegal-customer-care/3121/47602274880"
-      },
-      {
-        "title": "Tech Service Level Manager | CIO Office @ ING Bank (temporary 1 year)",
-        "url": "https://careers.ing.com/en/job/bucharest/tech-service-level-manager-cio-office-ing-bank-temporary-1-year/3121/47602274816"
       }
     ]
   },
@@ -1332,20 +1336,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Intern, Underwriting",
-        "url": "https://www.munichre.com/en/job/kuala-lumpur/intern-underwriting/3342/47565424576"
+        "title": "Category Manager - Real Estate & Office Services and Financial Services (15 month FTC)",
+        "url": "https://www.munichre.com/en/job/manchester/category-manager-real-estate-and-office-services-and-financial-services-15-month-ftc/3342/47592722112"
       },
       {
-        "title": "Director & Actuary, FinRe",
-        "url": "https://www.munichre.com/en/job/new-york/director-and-actuary-finre/3342/39677295552"
+        "title": "Category Manager - Professional Services, BPO and Mobility (24 month FTC)",
+        "url": "https://www.munichre.com/en/job/manchester/category-manager-professional-services-bpo-and-mobility-24-month-ftc/3342/47592721728"
       },
       {
-        "title": "Cyber Underwriting Intern",
-        "url": "https://www.munichre.com/en/job/hartford/cyber-underwriting-intern/3342/47603599104"
+        "title": "Senior FP&A Accountant",
+        "url": "https://www.munichre.com/en/job/birkenhead/senior-fp-and-a-accountant/3342/47203798464"
       },
       {
-        "title": "Associate - HSB New Graduate Program",
-        "url": "https://www.munichre.com/en/job/hartford/associate-hsb-new-graduate-program/3342/47198558400"
+        "title": "Product Manager",
+        "url": "https://www.munichre.com/en/job/london/product-manager/3342/46414206720"
       },
       {
         "title": "Find jobs",
