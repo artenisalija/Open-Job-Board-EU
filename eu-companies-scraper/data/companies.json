@@ -409,6 +409,10 @@
         "url": "https://careers.bp.com/job-description/RQ114991"
       },
       {
+        "title": "Full time RQ118676 Mechanic United States of America | Whiting, United States of America 2026-12-08 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ118676"
+      },
+      {
         "title": "Full time RQ118752 Operations Technician United States of America | Chowchilla, United States of America 2026-12-08 Save Job",
         "url": "https://careers.bp.com/job-description/RQ118752"
       },
@@ -423,10 +427,6 @@
       {
         "title": "Full time RQ118858 Behavioural Scientist United Kingdom | Sunbury-On-Thames, United Kingdom 2026-12-08 Save Job",
         "url": "https://careers.bp.com/job-description/RQ118858"
-      },
-      {
-        "title": "Full time RQ118365 Transition Manager India | Pune, India 2026-12-08 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ118365"
       },
       {
         "title": "Contact us",
@@ -1028,13 +1028,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/tr/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/tr/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1099,7 +1099,7 @@
       },
       {
         "title": "Italiano Italian",
-        "url": "https://careers.ing.com/it"
+        "url": "https://careers.ing.com/it/lavori-di-ricerca"
       },
       {
         "title": "Română Romanian",
@@ -1110,40 +1110,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
-        "title": "Security Engineering and Threat Emulation Expert Lead",
-        "url": "https://careers.ing.com/en/job/amsterdam/security-engineering-and-threat-emulation-expert-lead/3121/47596284288"
-      },
-      {
-        "title": "Senior Business Control Specialist – Identity and Access Management",
-        "url": "https://careers.ing.com/en/job/amsterdam/senior-business-control-specialist-%c4%b1dentity-and-access-management/3121/47596284160"
-      },
-      {
-        "title": "Data analyst in ALM Data & Processing",
-        "url": "https://careers.ing.com/en/job/warsaw/data-analyst-in-alm-data-and-processing/3121/47596284032"
-      },
-      {
-        "title": "Internship Corporate Finance Mid-Market",
-        "url": "https://careers.ing.com/en/job/amsterdam/%c4%b1nternship-corporate-finance-mid-market/3121/47596283648"
-      },
-      {
-        "title": "Intern, Regional Finance Controls",
-        "url": "https://careers.ing.com/en/job/singapore/%c4%b1ntern-regional-finance-controls/3121/47596283264"
-      },
-      {
-        "title": "Performance marketing specialist ING Private Banking & Wealth Management",
-        "url": "https://careers.ing.com/en/job/amsterdam/performance-marketing-specialist-%c4%b1ng-private-banking-and-wealth-management/3121/46240514432"
-      },
-      {
-        "title": "Associate - Sourcing and Category, Asia",
-        "url": "https://careers.ing.com/en/job/singapore/associate-sourcing-and-category-asia/3121/47556967808"
-      },
-      {
-        "title": "Senior IT Auditor",
-        "url": "https://careers.ing.com/en/job/sydney/senior-%c4%b1t-auditor/3121/47590014976"
+        "title": "Private Asset Manager",
+        "url": "https://careers.ing.com/en/job/zwolle/private-asset-manager/3121/45341212992"
       },
       {
         "title": "Java Backend Developer – Modelling Platform",
         "url": "https://careers.ing.com/en/job/katowice/java-backend-developer-modelling-platform/3121/47590014784"
+      },
+      {
+        "title": "Media and Content Lead",
+        "url": "https://careers.ing.com/en/job/sydney/media-and-content-lead/3121/47602275328"
+      },
+      {
+        "title": "Paralegal - Customer Care",
+        "url": "https://careers.ing.com/en/job/luxembourg/paralegal-customer-care/3121/47602275264"
+      },
+      {
+        "title": "Internship - ING Financial Markets",
+        "url": "https://careers.ing.com/en/job/amsterdam/internship-ing-financial-markets/3121/47602275200"
+      },
+      {
+        "title": "Sr. Tax Advisor | Finance @ING Bank",
+        "url": "https://careers.ing.com/en/job/bucharest/sr-tax-advisor-finance-ing-bank/3121/47602275136"
+      },
+      {
+        "title": "Senior Data Engineer (Google Cloud Platform, Python, SQL, PySpark, BigQuery)",
+        "url": "https://careers.ing.com/en/job/slovakia/senior-data-engineer-google-cloud-platform-python-sql-pyspark-bigquery/3121/46421136576"
+      },
+      {
+        "title": "Junior Paralegal - Customer Care",
+        "url": "https://careers.ing.com/en/job/luxembourg/junior-paralegal-customer-care/3121/47602274880"
+      },
+      {
+        "title": "Tech Service Level Manager | CIO Office @ ING Bank (temporary 1 year)",
+        "url": "https://careers.ing.com/en/job/bucharest/tech-service-level-manager-cio-office-ing-bank-temporary-1-year/3121/47602274816"
       }
     ]
   },
@@ -1332,20 +1332,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Authorized Nuclear Inspector - Little America, WY",
-        "url": "https://www.munichre.com/en/job/billings/authorized-nuclear-inspector-little-america-wy/3342/47601521472"
+        "title": "Director & Actuary, FinRe",
+        "url": "https://www.munichre.com/en/job/new-york/director-and-actuary-finre/3342/39677295552"
       },
       {
-        "title": "Authorized Nuclear Inspector - Bellevue, WA",
-        "url": "https://www.munichre.com/en/job/bellevue/authorized-nuclear-inspector-bellevue-wa/3342/47601521216"
+        "title": "Cyber Underwriting Intern",
+        "url": "https://www.munichre.com/en/job/hartford/cyber-underwriting-intern/3342/47603599104"
+      },
+      {
+        "title": "Associate - HSB New Graduate Program",
+        "url": "https://www.munichre.com/en/job/hartford/associate-hsb-new-graduate-program/3342/47198558400"
       },
       {
         "title": "Underwriter Level 1 - Construction Liability",
         "url": "https://www.munichre.com/en/job/manchester/underwriter-level-1-construction-liability/3342/47599512960"
-      },
-      {
-        "title": "Inspector - Modesto, California",
-        "url": "https://www.munichre.com/en/job/sacramento/inspector-modesto-california/3342/46619584576"
       },
       {
         "title": "Find jobs",
