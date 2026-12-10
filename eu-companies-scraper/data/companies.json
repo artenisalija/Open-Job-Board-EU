@@ -481,6 +481,19 @@
     "jobs": []
   },
   {
+    "name": "Edeka",
+    "website": "https://www.edeka.de",
+    "career_page_url": "https://www.edeka.de/jobs",
+    "country_of_origin": "Germany",
+    "source": "wikipedia",
+    "jobs": [
+      {
+        "title": "Zum Hauptinhalt springen",
+        "url": "https://www.edeka.de/jobs"
+      }
+    ]
+  },
+  {
     "name": "Enel",
     "website": "https://www.enel.com",
     "career_page_url": "https://www.enel.com/careers/culture",
@@ -921,13 +934,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/it/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/it/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1003,6 +1016,10 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Complaints Coordinator",
+        "url": "https://careers.ing.com/en/job/milan/complaints-coordinator/3121/47652854528"
+      },
+      {
         "title": "IT Area Lead",
         "url": "https://careers.ing.com/en/job/makati-city/it-area-lead/3121/47646854656"
       },
@@ -1033,10 +1050,6 @@
       {
         "title": "Sr. Product Manager | Business Banking Lending @ING Bank",
         "url": "https://careers.ing.com/en/job/bucharest/sr-product-manager-business-banking-lending-ing-bank/3121/47485032256"
-      },
-      {
-        "title": "Customer Journey Expert – Business Insurance",
-        "url": "https://careers.ing.com/en/job/amsterdam/customer-journey-expert-business-insurance/3121/43927724800"
       }
     ]
   },
@@ -1212,20 +1225,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Risk Management Surveyor - North",
-        "url": "https://www.munichre.com/en/job/birkenhead/risk-management-surveyor-north/3342/45731878208"
+        "title": "Financial Systems Analyst",
+        "url": "https://www.munichre.com/en/job/amelia/financial-systems-analyst/3342/47624937280"
       },
       {
-        "title": "Risk Management Surveyor - Birmingham",
-        "url": "https://www.munichre.com/en/job/birmingham/risk-management-surveyor-birmingham/3342/46955416768"
+        "title": "Munich Re Markets GmbH: Business & Knowledge Development Manager (m/f/d)",
+        "url": "https://www.munichre.com/en/job/munich/munich-re-markets-gmbh-business-and-knowledge-development-manager-m-f-d/3342/47626493184"
       },
       {
-        "title": "Engineer Surveyor - Boiler Pressure",
-        "url": "https://www.munichre.com/en/job/london/engineer-surveyor-boiler-pressure/3342/47369674496"
+        "title": "Longevity Actuary",
+        "url": "https://www.munichre.com/en/job/london/longevity-actuary/3342/44901559168"
       },
       {
-        "title": "Marketing and Communications Intern",
-        "url": "https://www.munichre.com/en/job/singapore/marketing-and-communications-intern/3342/47361321984"
+        "title": "Senior Actuarial Analyst (Longevity Pricing)",
+        "url": "https://www.munichre.com/en/job/london/senior-actuarial-analyst-longevity-pricing/3342/42889988992"
       },
       {
         "title": "Find jobs",
@@ -2064,6 +2077,18 @@
     "country_of_origin": "Russia",
     "source": "wikipedia",
     "jobs": [
+      {
+        "title": "Чижик",
+        "url": "http://x5.ru/vacancies?business_units=13"
+      },
+      {
+        "title": "Пятерочка",
+        "url": "http://x5.ru/vacancies?business_units=1"
+      },
+      {
+        "title": "Перекресток",
+        "url": "http://x5.ru/vacancies?business_units=2"
+      },
       {
         "title": "Смотреть все вакансии →",
         "url": "http://x5.ru/vacancies"
