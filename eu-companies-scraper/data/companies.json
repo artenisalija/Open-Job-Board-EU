@@ -82,23 +82,6 @@
     ]
   },
   {
-    "name": "ACS Group",
-    "website": "http://grupoacs.com",
-    "career_page_url": "https://pressroom.grupoacs.com/en/news/hyundai-ec-and-hochtief-and-turner-join-forces-nuclear-energy-opportunities",
-    "country_of_origin": "Spain",
-    "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "News Turner Completes Concourse at Washington Dulles International Airport Turner celebrated the opening of Concourse E at Washington Dulles International Airport (IAD), marking the airport’s first new concourse in nearly two decades. Delivered in partnership with the Metropolitan Washington Airports Authority and PGAL, the $745 million project recently welcomed its first… Dec 2, 2026 · 1 min read",
-        "url": "https://pressroom.grupoacs.com/en/news/turner-completes-concourse-at-washington-dulles-international-airport"
-      },
-      {
-        "title": "News ACS Group strengthens global leadership with the second edition of its Executive Leadership Program ACS Group has launched the second edition of its Executive Leadership Program, a strategic initiative designed to develop enterprise-level leadership, leverage expertise across its businesses and translate shared knowledge into new growth opportunities. The program brings together 37 senior… Nov 18, 2026 · 2 min read",
-        "url": "https://pressroom.grupoacs.com/en/news/acs-group-strengthens-global-leadership-with-the-second-edition-of-its-executive-leadership-program"
-      }
-    ]
-  },
-  {
     "name": "Ahold Delhaize",
     "website": "https://www.aholddelhaize.com",
     "career_page_url": "https://www.aholddelhaize.com/careers",
@@ -362,87 +345,6 @@
     ]
   },
   {
-    "name": "BP",
-    "website": "https://bp.com",
-    "career_page_url": "https://careers.bp.com",
-    "country_of_origin": "United Kingdom",
-    "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Who we are",
-        "url": "https://careers.bp.com/about"
-      },
-      {
-        "title": "Professionals",
-        "url": "https://careers.bp.com/professional-careers"
-      },
-      {
-        "title": "Early careers",
-        "url": "https://careers.bp.com/early-careers"
-      },
-      {
-        "title": "Our locations",
-        "url": "https://careers.bp.com/locations"
-      },
-      {
-        "title": "Search jobs",
-        "url": "https://careers.bp.com/listing"
-      },
-      {
-        "title": "Candidate login",
-        "url": "https://bpinternational.wd3.myworkdayjobs.com/bpCareers"
-      },
-      {
-        "title": "Full time RQ118147 Senior Business Analyst Hungary | Budapest, Hungary 2026-12-02 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ118147"
-      },
-      {
-        "title": "Full time RQ117934 Senior Service Engineer Hungary | Budapest, Hungary 2026-11-19 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ117934"
-      },
-      {
-        "title": "Full time RQ117733 Network Planner- German Speaking Hungary | Budapest, Hungary 2026-11-23 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ117733"
-      },
-      {
-        "title": "Full time RQ114633 Site Reliability Engineer Hungary | Budapest, Hungary 2026-12-04 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ114633"
-      },
-      {
-        "title": "Full time RQ114991 Senior Site Reliability Engineer Hungary | Budapest, Hungary 2026-11-24 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ114991"
-      },
-      {
-        "title": "Full time RQ118749 HSE Advisor - Supply & Logistics United States of America | Chicago, United States of America | Houston, United States of America 2026-12-09 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ118749"
-      },
-      {
-        "title": "Full time RQ118836 Optimizer United States of America | Victoria, United States of America 2026-12-09 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ118836"
-      },
-      {
-        "title": "Full time RQ118899 Trainee Pensions Administrator United Kingdom | Sunbury-On-Thames, United Kingdom 2026-12-09 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ118899"
-      },
-      {
-        "title": "Full time RQ118492 Enterprise Technology Engineer India | Pune, India 2026-12-09 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ118492"
-      },
-      {
-        "title": "Full time RQ118553 Employee Insights Project Manager Malaysia | Kuala Lumpur, Malaysia 2026-12-09 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ118553"
-      },
-      {
-        "title": "Contact us",
-        "url": "https://careers.bp.com/contact-us"
-      },
-      {
-        "title": "Recruitment fraud",
-        "url": "https://careers.bp.com/recruitment-fraud"
-      }
-    ]
-  },
-  {
     "name": "Chubb",
     "website": "https://chubb.com",
     "career_page_url": "https://chubb.com/careers",
@@ -577,19 +479,6 @@
     "country_of_origin": "Germany",
     "source": "wikipedia",
     "jobs": []
-  },
-  {
-    "name": "Edeka",
-    "website": "https://www.edeka.de",
-    "career_page_url": "https://www.edeka.de/jobs",
-    "country_of_origin": "Germany",
-    "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Zum Hauptinhalt springen",
-        "url": "https://www.edeka.de/jobs"
-      }
-    ]
   },
   {
     "name": "Enel",
@@ -1114,6 +1003,22 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "IT Area Lead",
+        "url": "https://careers.ing.com/en/job/makati-city/it-area-lead/3121/47646854656"
+      },
+      {
+        "title": "Starszy Doradca Klienta Biznesowego (k/m)",
+        "url": "https://careers.ing.com/en/job/poznan/starszy-doradca-klienta-biznesowego-k-m/3121/47646854592"
+      },
+      {
+        "title": "Regional Tax Manager",
+        "url": "https://careers.ing.com/en/job/singapore/regional-tax-manager/3121/47646854464"
+      },
+      {
+        "title": "External Dispute Resolution Case Manager",
+        "url": "https://careers.ing.com/en/job/sydney/external-dispute-resolution-case-manager/3121/47646854272"
+      },
+      {
         "title": "Senior Credit Risk Portfolio Analyst",
         "url": "https://careers.ing.com/en/job/madrid/senior-credit-risk-portfolio-analyst/3121/44845992064"
       },
@@ -1132,22 +1037,6 @@
       {
         "title": "Customer Journey Expert – Business Insurance",
         "url": "https://careers.ing.com/en/job/amsterdam/customer-journey-expert-business-insurance/3121/43927724800"
-      },
-      {
-        "title": "Change Expert – Wholesale Banking Financial Markets/Group Treasury",
-        "url": "https://careers.ing.com/en/job/amsterdam/change-expert-wholesale-banking-financial-markets-group-treasury/3121/47630167232"
-      },
-      {
-        "title": "Design & Research - Internship",
-        "url": "https://careers.ing.com/en/job/brussels/design-and-research-internship/3121/47624319104"
-      },
-      {
-        "title": "Expert PPSS Intelligence Tactical/Operational",
-        "url": "https://careers.ing.com/en/job/makati-city/expert-ppss-intelligence-tactical-operational/3121/47624318976"
-      },
-      {
-        "title": "Cyber Security Risk Expert @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/cyber-security-risk-expert-ing-hubs-romania/3121/36448684288"
       }
     ]
   },
@@ -1191,19 +1080,6 @@
       {
         "title": "page",
         "url": "https://lbg.wd3.myworkdayjobs.com/lbg_Careers"
-      }
-    ]
-  },
-  {
-    "name": "Lukoil",
-    "website": "https://www.lukoil.com",
-    "career_page_url": "https://www.lukoil.com/Company/Career/Vacancies",
-    "country_of_origin": "Russia",
-    "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Vacancies",
-        "url": "https://www.lukoil.com/Company/Career/Vacancies"
       }
     ]
   },
@@ -1336,20 +1212,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Risk Management Surveyor - North",
+        "url": "https://www.munichre.com/en/job/birkenhead/risk-management-surveyor-north/3342/45731878208"
+      },
+      {
+        "title": "Risk Management Surveyor - Birmingham",
+        "url": "https://www.munichre.com/en/job/birmingham/risk-management-surveyor-birmingham/3342/46955416768"
+      },
+      {
+        "title": "Engineer Surveyor - Boiler Pressure",
+        "url": "https://www.munichre.com/en/job/london/engineer-surveyor-boiler-pressure/3342/47369674496"
+      },
+      {
         "title": "Marketing and Communications Intern",
         "url": "https://www.munichre.com/en/job/singapore/marketing-and-communications-intern/3342/47361321984"
-      },
-      {
-        "title": "Cyber Underwriting Intern",
-        "url": "https://www.munichre.com/en/job/hartford/cyber-underwriting-intern/3342/47603599104"
-      },
-      {
-        "title": "From Campus to Career: Insurance Info Session with Munich Re",
-        "url": "https://www.munichre.com/en/job/princeton/from-campus-to-career-insurance-info-session-with-munich-re/3342/46203909568"
-      },
-      {
-        "title": "Global Consultant HR Technology (m/f/d)* - 24-month fixed-term contract",
-        "url": "https://www.munichre.com/en/job/munich/global-consultant-hr-technology-m-f-d-24-month-fixed-term-contract/3342/47633165568"
       },
       {
         "title": "Find jobs",
@@ -2180,6 +2056,39 @@
     "country_of_origin": "Sweden",
     "source": "wikipedia",
     "jobs": []
+  },
+  {
+    "name": "X5 Group",
+    "website": "http://x5.ru/en",
+    "career_page_url": "http://x5.ru/en/career",
+    "country_of_origin": "Russia",
+    "source": "wikipedia",
+    "jobs": [
+      {
+        "title": "Смотреть все вакансии →",
+        "url": "http://x5.ru/vacancies"
+      },
+      {
+        "title": "Розничная торговля",
+        "url": "http://x5.ru/vacancies?vacancy_categories=магазиныидарксторы"
+      },
+      {
+        "title": "Логистика и РЦ",
+        "url": "http://x5.ru/vacancies?vacancy_categories=логистика,распределительныйцентр"
+      },
+      {
+        "title": "IT и разработка",
+        "url": "http://x5.ru/vacancies?vacancy_categories=it"
+      },
+      {
+        "title": "Офис",
+        "url": "http://x5.ru/vacancies?vacancy_categories=офис"
+      },
+      {
+        "title": "Доставка",
+        "url": "http://x5.ru/vacancies?vacancy_categories=курьеры"
+      }
+    ]
   },
   {
     "name": "ZF Friedrichshafen",

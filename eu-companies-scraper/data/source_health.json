@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T06:03:46.645972+00:00",
+  "generated_at_utc": "2026-12-10T12:03:44.648888+00:00",
   "candidates": {
     "wikipedia": 100,
     "wikipedia_global": 7,
@@ -9,11 +9,11 @@
     "total_raw": 107,
     "total_deduped": 102
   },
-  "enriched_with_careers": 59,
-  "final_merged": 58,
+  "enriched_with_careers": 56,
+  "final_merged": 55,
   "final_by_source": {
-    "wikipedia": 58
+    "wikipedia": 55
   },
-  "previous_published": 59,
+  "previous_published": 58,
   "status": "ok"
 }
