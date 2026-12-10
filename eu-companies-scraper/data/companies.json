@@ -413,6 +413,14 @@
         "url": "https://careers.bp.com/job-description/RQ114991"
       },
       {
+        "title": "Full time RQ118749 HSE Advisor - Supply & Logistics United States of America | Chicago, United States of America | Houston, United States of America 2026-12-09 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ118749"
+      },
+      {
+        "title": "Full time RQ118836 Optimizer United States of America | Victoria, United States of America 2026-12-09 Save Job",
+        "url": "https://careers.bp.com/job-description/RQ118836"
+      },
+      {
         "title": "Full time RQ118899 Trainee Pensions Administrator United Kingdom | Sunbury-On-Thames, United Kingdom 2026-12-09 Save Job",
         "url": "https://careers.bp.com/job-description/RQ118899"
       },
@@ -423,14 +431,6 @@
       {
         "title": "Full time RQ118553 Employee Insights Project Manager Malaysia | Kuala Lumpur, Malaysia 2026-12-09 Save Job",
         "url": "https://careers.bp.com/job-description/RQ118553"
-      },
-      {
-        "title": "Full time RQ118525 Buying Group Development Lead NZ New Zealand | Auckland, New Zealand 2026-12-09 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ118525"
-      },
-      {
-        "title": "Full time RQ118676 Mechanic United States of America | Whiting, United States of America 2026-12-08 Save Job",
-        "url": "https://careers.bp.com/job-description/RQ118676"
       },
       {
         "title": "Contact us",
@@ -1107,11 +1107,19 @@
       },
       {
         "title": "Română Romanian",
-        "url": "https://careers.ing.com/ro"
+        "url": "https://careers.ing.com/ro/căutare-posturi-vacante"
       },
       {
         "title": "Polski Polish",
         "url": "https://careers.ing.com/pl/szukanie-pracy"
+      },
+      {
+        "title": "Senior Credit Risk Portfolio Analyst",
+        "url": "https://careers.ing.com/en/job/madrid/senior-credit-risk-portfolio-analyst/3121/44845992064"
+      },
+      {
+        "title": "Sales Manager Wealth Experts",
+        "url": "https://careers.ing.com/en/job/brussels/sales-manager-wealth-experts/3121/47634910272"
       },
       {
         "title": "IT Area Lead Global Martech Data & Foundation",
@@ -1140,14 +1148,6 @@
       {
         "title": "Cyber Security Risk Expert @ING Hubs Romania",
         "url": "https://careers.ing.com/en/job/bucharest/cyber-security-risk-expert-ing-hubs-romania/3121/36448684288"
-      },
-      {
-        "title": "Intern, Compliance (Wholesale Banking, Manila Branch)",
-        "url": "https://careers.ing.com/en/job/city-of-taguig/intern-compliance-wholesale-banking-manila-branch/3121/47624318720"
-      },
-      {
-        "title": "Finanzierungsbetreuer Vertrieb II – Baufinanzierung (w/m/d)",
-        "url": "https://careers.ing.com/en/job/frankfurt-am-main/finanzierungsbetreuer-vertrieb-ii-baufinanzierung-w-m-d/3121/47624318592"
       }
     ]
   },
@@ -1336,20 +1336,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Binding Authority Technician",
-        "url": "https://www.munichre.com/en/job/london/binding-authority-technician/3342/47201687872"
+        "title": "From Campus to Career: Insurance Info Session with Munich Re",
+        "url": "https://www.munichre.com/en/job/princeton/from-campus-to-career-insurance-info-session-with-munich-re/3342/46203909568"
       },
       {
-        "title": "Risk Management Surveyor - Birmingham",
-        "url": "https://www.munichre.com/en/job/birmingham/risk-management-surveyor-birmingham/3342/46955416768"
+        "title": "Global Consultant HR Technology (m/f/d)* - 24-month fixed-term contract",
+        "url": "https://www.munichre.com/en/job/munich/global-consultant-hr-technology-m-f-d-24-month-fixed-term-contract/3342/47633165568"
       },
       {
-        "title": "Inspector - Lawrence, MA",
-        "url": "https://www.munichre.com/en/job/lawrence/inspector-lawrence-ma/3342/40778566272"
+        "title": "Inspector",
+        "url": "https://www.munichre.com/en/job/new-haven/inspector/3342/46854157952"
       },
       {
-        "title": "Munich Re Markets GmbH: Business & Knowledge Development Manager (m/f/d)",
-        "url": "https://www.munichre.com/en/job/munich/munich-re-markets-gmbh-business-and-knowledge-development-manager-m-f-d/3342/47626493184"
+        "title": "Authorized Nuclear Inservice Inspector - Quincy, IL",
+        "url": "https://www.munichre.com/en/job/quincy/authorized-nuclear-inservice-inspector-quincy-il/3342/47054341760"
       },
       {
         "title": "Find jobs",
@@ -2046,15 +2046,10 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/en/careers",
+    "career_page_url": "https://www.vinci.com/join-us",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Skip to main content",
-        "url": "https://www.vinci.com/en/careers"
-      }
-    ]
+    "jobs": []
   },
   {
     "name": "Vodafone",
@@ -2183,6 +2178,14 @@
     "website": "https://volvogroup.com",
     "career_page_url": "https://volvogroup.com/careers",
     "country_of_origin": "Sweden",
+    "source": "wikipedia",
+    "jobs": []
+  },
+  {
+    "name": "X5 Group",
+    "website": "http://x5.ru/en",
+    "career_page_url": "http://x5.ru/en/career",
+    "country_of_origin": "Russia",
     "source": "wikipedia",
     "jobs": []
   },
