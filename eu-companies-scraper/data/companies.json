@@ -930,13 +930,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/de/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/de/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1012,40 +1012,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Business Analyst / Customer Journey Expert – Custody and Depositary Banking",
+        "url": "https://careers.ing.com/en/job/luxembourg/business-analyst-customer-journey-expert-custody-and-depositary-banking/3121/47681518528"
+      },
+      {
+        "title": "Internship - Innovation - AI & Automation",
+        "url": "https://careers.ing.com/en/job/amsterdam/internship-innovation-ai-and-automation/3121/47490722944"
+      },
+      {
+        "title": "Młodszy Specjalista - Wsparcie Biznesu (k/m)",
+        "url": "https://careers.ing.com/en/job/krakow/m%c5%82odszy-specjalista-wsparcie-biznesu-k-m/3121/47681518208"
+      },
+      {
+        "title": "Product Owner | Investments @ING Bank",
+        "url": "https://careers.ing.com/en/job/bucharest/product-owner-investments-ing-bank/3121/47681518080"
+      },
+      {
+        "title": "Internship - Innovation - Process Optimisation",
+        "url": "https://careers.ing.com/en/job/amsterdam/internship-innovation-process-optimisation/3121/47681517696"
+      },
+      {
+        "title": "Praktikant Relationship Management – Wholesale Banking (w/m/d)",
+        "url": "https://careers.ing.com/en/job/munchen/praktikant-relationship-management-wholesale-banking-w-m-d/3121/26223890816"
+      },
+      {
+        "title": "Private Banker – Local Market",
+        "url": "https://careers.ing.com/en/job/luxembourg/private-banker-local-market/3121/47291783040"
+      },
+      {
         "title": "Data Modeler",
         "url": "https://careers.ing.com/en/job/makati-city/data-modeler/3121/47613456320"
       },
       {
         "title": "Compliance Officer",
         "url": "https://careers.ing.com/en/job/makati-city/compliance-officer/3121/47243129152"
-      },
-      {
-        "title": "Management Assistant - Risk",
-        "url": "https://careers.ing.com/en/job/sydney/management-assistant-risk/3121/47675585728"
-      },
-      {
-        "title": "Intern, Acquisition Finance",
-        "url": "https://careers.ing.com/en/job/singapore/intern-acquisition-finance/3121/43882417408"
-      },
-      {
-        "title": "Technology Risk Manager",
-        "url": "https://careers.ing.com/en/job/sydney/technology-risk-manager/3121/47666568832"
-      },
-      {
-        "title": "Change Portfolio Consultant",
-        "url": "https://careers.ing.com/en/job/amsterdam/change-portfolio-consultant/3121/47658755456"
-      },
-      {
-        "title": "Chapter Lead Engineer | Data Warehouse @ING Bank",
-        "url": "https://careers.ing.com/en/job/bucharest/chapter-lead-engineer-data-warehouse-ing-bank/3121/47658755392"
-      },
-      {
-        "title": "Retail Advice Expert / Branch Lead | Embourg",
-        "url": "https://careers.ing.com/en/job/liege/retail-advice-expert-branch-lead-embourg/3121/47658755200"
-      },
-      {
-        "title": "Marketing Lead - Private Banking, Wealth Management & Investment",
-        "url": "https://careers.ing.com/en/job/milan/marketing-lead-private-banking-wealth-management-and-investment/3121/47658755136"
       }
     ]
   },
@@ -1221,20 +1221,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Engineer Surveyor - Belfast",
-        "url": "https://www.munichre.com/en/job/belfast/engineer-surveyor-belfast/3342/47367620416"
+        "title": "Senior FP&A Accountant",
+        "url": "https://www.munichre.com/en/job/birkenhead/senior-fp-and-a-accountant/3342/47203798464"
       },
       {
-        "title": "Compliance Manager",
-        "url": "https://www.munichre.com/en/job/london/compliance-manager/3342/39233366976"
+        "title": "Head of Benefits & Retirement Savings NA- Princeton, NJ",
+        "url": "https://www.munichre.com/en/job/princeton/head-of-benefits-and-retirement-savings-na-princeton-nj/3342/47654892288"
       },
       {
-        "title": "Surety Underwriter Germany (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/frankfurt-am-main/surety-underwriter-germany-m-f-d/3342/44283374656"
+        "title": "Risk Management Surveyor - North",
+        "url": "https://www.munichre.com/en/job/birkenhead/risk-management-surveyor-north/3342/45731878208"
       },
       {
-        "title": "Engineer Surveyor - Surrey / West Sussex",
-        "url": "https://www.munichre.com/en/job/redhill/engineer-surveyor-surrey-west-sussex/3342/47371802176"
+        "title": "Building Project Manager",
+        "url": "https://www.munichre.com/en/job/princeton/building-project-manager/3342/47662476224"
       },
       {
         "title": "Find jobs",
