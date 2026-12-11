@@ -699,12 +699,8 @@
         "url": "https://www.eni.com/en-IT/careers/educational-career-guidance.html"
       },
       {
-        "title": "HIGHLIGHT Master EXA Intelligence: turn AI and supercomputing into solutions for energy",
-        "url": "https://www.eni.com/en-IT/careers/training/master/artificial-intelligence.html"
-      },
-      {
-        "title": "PROTECT YOURSELF",
-        "url": "https://www.eni.com/en-IT/careers/job-offers-fraud.html"
+        "title": "HIGHLIGHT Eni Master’s programmes: develop your skills for the energy sector",
+        "url": "https://www.eni.com/en-IT/careers/training/master.html"
       },
       {
         "title": "Guidelines for Spontaneous Applications",
@@ -934,13 +930,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1016,6 +1012,22 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Data Modeler",
+        "url": "https://careers.ing.com/en/job/makati-city/data-modeler/3121/47613456320"
+      },
+      {
+        "title": "Compliance Officer",
+        "url": "https://careers.ing.com/en/job/makati-city/compliance-officer/3121/47243129152"
+      },
+      {
+        "title": "Management Assistant - Risk",
+        "url": "https://careers.ing.com/en/job/sydney/management-assistant-risk/3121/47675585728"
+      },
+      {
+        "title": "Intern, Acquisition Finance",
+        "url": "https://careers.ing.com/en/job/singapore/intern-acquisition-finance/3121/43882417408"
+      },
+      {
         "title": "Technology Risk Manager",
         "url": "https://careers.ing.com/en/job/sydney/technology-risk-manager/3121/47666568832"
       },
@@ -1034,22 +1046,6 @@
       {
         "title": "Marketing Lead - Private Banking, Wealth Management & Investment",
         "url": "https://careers.ing.com/en/job/milan/marketing-lead-private-banking-wealth-management-and-investment/3121/47658755136"
-      },
-      {
-        "title": "Fraud Management Product Senior Specialist/Expert",
-        "url": "https://careers.ing.com/en/job/katowice/fraud-management-product-senior-specialist-expert/3121/47658755072"
-      },
-      {
-        "title": "Complaints Coordinator",
-        "url": "https://careers.ing.com/en/job/milan/complaints-coordinator/3121/47652854528"
-      },
-      {
-        "title": "IT Area Lead",
-        "url": "https://careers.ing.com/en/job/makati-city/it-area-lead/3121/47646854656"
-      },
-      {
-        "title": "Starszy Doradca Klienta Biznesowego (k/m)",
-        "url": "https://careers.ing.com/en/job/poznan/starszy-doradca-klienta-biznesowego-k-m/3121/47646854592"
       }
     ]
   },
@@ -1225,20 +1221,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Building Project Manager",
-        "url": "https://www.munichre.com/en/job/princeton/building-project-manager/3342/47662476224"
+        "title": "Engineer Surveyor - Belfast",
+        "url": "https://www.munichre.com/en/job/belfast/engineer-surveyor-belfast/3342/47367620416"
       },
       {
-        "title": "Assistant Underwriter",
-        "url": "https://www.munichre.com/en/job/birkenhead/assistant-underwriter/3342/47659081088"
+        "title": "Compliance Manager",
+        "url": "https://www.munichre.com/en/job/london/compliance-manager/3342/39233366976"
       },
       {
-        "title": "Financial Systems Analyst",
-        "url": "https://www.munichre.com/en/job/amelia/financial-systems-analyst/3342/47624937280"
+        "title": "Surety Underwriter Germany (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/frankfurt-am-main/surety-underwriter-germany-m-f-d/3342/44283374656"
       },
       {
-        "title": "Munich Re Markets GmbH: Business & Knowledge Development Manager (m/f/d)",
-        "url": "https://www.munichre.com/en/job/munich/munich-re-markets-gmbh-business-and-knowledge-development-manager-m-f-d/3342/47626493184"
+        "title": "Engineer Surveyor - Surrey / West Sussex",
+        "url": "https://www.munichre.com/en/job/redhill/engineer-surveyor-surrey-west-sussex/3342/47371802176"
       },
       {
         "title": "Find jobs",
@@ -1791,6 +1787,14 @@
         "url": "https://www.omterra.com/global/en/home/careers/graduate-program.html"
       }
     ]
+  },
+  {
+    "name": "Société Générale",
+    "website": "https://www.societegenerale.com/en",
+    "career_page_url": "https://www.societegenerale.com/en/news-and-documentation/news/economic-research/riskopportunities-reports-prepared-our-experts",
+    "country_of_origin": "France",
+    "source": "wikipedia",
+    "jobs": []
   },
   {
     "name": "Stellantis",
