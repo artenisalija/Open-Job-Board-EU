@@ -934,13 +934,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/it/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/it/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1016,6 +1016,30 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Change Portfolio Consultant",
+        "url": "https://careers.ing.com/en/job/amsterdam/change-portfolio-consultant/3121/47658755456"
+      },
+      {
+        "title": "Chapter Lead Engineer | Data Warehouse @ING Bank",
+        "url": "https://careers.ing.com/en/job/bucharest/chapter-lead-engineer-data-warehouse-ing-bank/3121/47658755392"
+      },
+      {
+        "title": "Change Expert",
+        "url": "https://careers.ing.com/en/job/amsterdam/change-expert/3121/47658755328"
+      },
+      {
+        "title": "Retail Advice Expert / Branch Lead | Embourg",
+        "url": "https://careers.ing.com/en/job/liege/retail-advice-expert-branch-lead-embourg/3121/47658755200"
+      },
+      {
+        "title": "Marketing Lead - Private Banking, Wealth Management & Investment",
+        "url": "https://careers.ing.com/en/job/milan/marketing-lead-private-banking-wealth-management-and-investment/3121/47658755136"
+      },
+      {
+        "title": "Fraud Management Product Senior Specialist/Expert",
+        "url": "https://careers.ing.com/en/job/katowice/fraud-management-product-senior-specialist-expert/3121/47658755072"
+      },
+      {
         "title": "Complaints Coordinator",
         "url": "https://careers.ing.com/en/job/milan/complaints-coordinator/3121/47652854528"
       },
@@ -1026,30 +1050,6 @@
       {
         "title": "Starszy Doradca Klienta Biznesowego (k/m)",
         "url": "https://careers.ing.com/en/job/poznan/starszy-doradca-klienta-biznesowego-k-m/3121/47646854592"
-      },
-      {
-        "title": "Regional Tax Manager",
-        "url": "https://careers.ing.com/en/job/singapore/regional-tax-manager/3121/47646854464"
-      },
-      {
-        "title": "External Dispute Resolution Case Manager",
-        "url": "https://careers.ing.com/en/job/sydney/external-dispute-resolution-case-manager/3121/47646854272"
-      },
-      {
-        "title": "Senior Credit Risk Portfolio Analyst",
-        "url": "https://careers.ing.com/en/job/madrid/senior-credit-risk-portfolio-analyst/3121/44845992064"
-      },
-      {
-        "title": "Sales Manager Wealth Experts",
-        "url": "https://careers.ing.com/en/job/brussels/sales-manager-wealth-experts/3121/47634910272"
-      },
-      {
-        "title": "IT Area Lead Global Martech Data & Foundation",
-        "url": "https://careers.ing.com/en/job/amsterdam/it-area-lead-global-martech-data-and-foundation/3121/47399447104"
-      },
-      {
-        "title": "Sr. Product Manager | Business Banking Lending @ING Bank",
-        "url": "https://careers.ing.com/en/job/bucharest/sr-product-manager-business-banking-lending-ing-bank/3121/47485032256"
       }
     ]
   },
@@ -1225,20 +1225,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Building Project Manager",
+        "url": "https://www.munichre.com/en/job/princeton/building-project-manager/3342/47662476224"
+      },
+      {
+        "title": "Assistant Underwriter",
+        "url": "https://www.munichre.com/en/job/birkenhead/assistant-underwriter/3342/47659081088"
+      },
+      {
         "title": "Financial Systems Analyst",
         "url": "https://www.munichre.com/en/job/amelia/financial-systems-analyst/3342/47624937280"
       },
       {
         "title": "Munich Re Markets GmbH: Business & Knowledge Development Manager (m/f/d)",
         "url": "https://www.munichre.com/en/job/munich/munich-re-markets-gmbh-business-and-knowledge-development-manager-m-f-d/3342/47626493184"
-      },
-      {
-        "title": "Longevity Actuary",
-        "url": "https://www.munichre.com/en/job/london/longevity-actuary/3342/44901559168"
-      },
-      {
-        "title": "Senior Actuarial Analyst (Longevity Pricing)",
-        "url": "https://www.munichre.com/en/job/london/senior-actuarial-analyst-longevity-pricing/3342/42889988992"
       },
       {
         "title": "Find jobs",
