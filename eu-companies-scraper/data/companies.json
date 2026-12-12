@@ -930,13 +930,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1001,7 +1001,7 @@
       },
       {
         "title": "Italiano Italian",
-        "url": "https://careers.ing.com/it/lavori-di-ricerca"
+        "url": "https://careers.ing.com/it"
       },
       {
         "title": "Română Romanian",
@@ -1013,7 +1013,7 @@
       },
       {
         "title": "IT Security Engineer | BMG @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/it-security-engineer-bmg-ing-hubs-romania/3121/47692091456"
+        "url": "https://careers.ing.com/en/job/bucharest/%c4%b1t-security-engineer-bmg-%c4%b1ng-hubs-romania/3121/47692091456"
       },
       {
         "title": "Customer Journey Expert Current Accounts & Packs",
@@ -1021,11 +1021,11 @@
       },
       {
         "title": "Data Analyst / Data Modeler | GKYC @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/data-analyst-data-modeler-gkyc-ing-hubs-romania/3121/47692091328"
+        "url": "https://careers.ing.com/en/job/bucharest/data-analyst-data-modeler-gkyc-%c4%b1ng-hubs-romania/3121/47692091328"
       },
       {
         "title": "INTERNSHIP - Commercial Support",
-        "url": "https://careers.ing.com/en/job/luxembourg/internship-commercial-support/3121/47692090944"
+        "url": "https://careers.ing.com/en/job/luxembourg/%c4%b1nternsh%c4%b1p-commercial-support/3121/47692090944"
       },
       {
         "title": "Staż z Lwem w Centrum Bankowości Biznesowej",
@@ -1037,7 +1037,7 @@
       },
       {
         "title": "Director, Transaction Services Sales - Financial Institutions",
-        "url": "https://careers.ing.com/en/job/new-york/director-transaction-services-sales-financial-institutions/3121/47687431936"
+        "url": "https://careers.ing.com/en/job/new-york/director-transaction-services-sales-financial-%c4%b1nstitutions/3121/47687431936"
       },
       {
         "title": "Junior Credit Analyst",
@@ -1045,7 +1045,7 @@
       },
       {
         "title": "Internship CoE Pricing Mortgages NL",
-        "url": "https://careers.ing.com/en/job/amsterdam/internship-coe-pricing-mortgages-nl/3121/47687431808"
+        "url": "https://careers.ing.com/en/job/amsterdam/%c4%b1nternship-coe-pricing-mortgages-nl/3121/47687431808"
       }
     ]
   },
@@ -2143,13 +2143,5 @@
         "url": "https://www.zf.com/mobile/en/careers/careers.html"
       }
     ]
-  },
-  {
-    "name": "Zurich Insurance Group",
-    "website": "https://www.zurich.com",
-    "career_page_url": "https://www.zurich.com/careers",
-    "country_of_origin": "Switzerland",
-    "source": "wikipedia",
-    "jobs": []
   }
 ]
