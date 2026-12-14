@@ -353,27 +353,6 @@
     "jobs": []
   },
   {
-    "name": "Compass Group",
-    "website": "https://www.compass-group.com",
-    "career_page_url": "https://www.compass-group.com/en/careers",
-    "country_of_origin": "United Kingdom",
-    "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Skip to main content",
-        "url": "https://www.compass-group.com/en/careers"
-      },
-      {
-        "title": "Life at Compass",
-        "url": "https://www.compass-group.com/en/careers/life-at-compass"
-      },
-      {
-        "title": "Find Jobs",
-        "url": "https://www.compass-group.com/en/careers/find-jobs"
-      }
-    ]
-  },
-  {
     "name": "Crédit Agricole",
     "website": "http://credit-agricole.com",
     "career_page_url": "http://credit-agricole.com/en/careers",
@@ -815,6 +794,10 @@
       {
         "title": "Transparency in Coverage",
         "url": "https://jobs.heraeus.com/en/transparency-in-coverage"
+      },
+      {
+        "title": "Facts",
+        "url": "https://jobs.heraeus.com/en/facts"
       }
     ]
   },
@@ -1012,40 +995,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
-        "title": "IT OpsRisk Engineer @ ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/it-opsrisk-engineer-ing-hubs-romania/3121/47758803008"
+        "title": "Senior Fraud Prevention Business Expert @ING Hubs Romania",
+        "url": "https://careers.ing.com/en/job/bucharest/senior-fraud-prevention-business-expert-ing-hubs-romania/3121/46162965824"
       },
       {
-        "title": "AVP, Local Regulatory Advice & Reporting Lead",
-        "url": "https://careers.ing.com/en/job/city-of-taguig/avp-local-regulatory-advice-and-reporting-lead/3121/47753916032"
+        "title": "Data Protection Expert @ING Hubs Romania",
+        "url": "https://careers.ing.com/en/job/bucharest/data-protection-expert-ing-hubs-romania/3121/47764893696"
       },
       {
-        "title": "Functional App Manager",
-        "url": "https://careers.ing.com/en/job/istanbul/functional-app-manager/3121/46651024448"
+        "title": "Principal Devops Engineer",
+        "url": "https://careers.ing.com/en/job/silesia/principal-devops-engineer/3121/47568114816"
       },
       {
-        "title": "IT Security Engineer | BMG @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/it-security-engineer-bmg-ing-hubs-romania/3121/47692091456"
+        "title": "Branch Manager Madrid Acacias",
+        "url": "https://careers.ing.com/en/job/madrid/branch-manager-madrid-acacias/3121/46824251264"
       },
       {
-        "title": "Customer Journey Expert Current Accounts & Packs",
-        "url": "https://careers.ing.com/en/job/brussels/customer-journey-expert-current-accounts-and-packs/3121/47166504832"
+        "title": "Java Dev Engineer OneGate @ING Hubs Romania",
+        "url": "https://careers.ing.com/en/job/bucharest/java-dev-engineer-onegate-ing-hubs-romania/3121/47764893120"
       },
       {
-        "title": "Data Analyst / Data Modeler | GKYC @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/data-analyst-data-modeler-gkyc-ing-hubs-romania/3121/47692091328"
+        "title": "Senior Software Engineer – Filtering Automation",
+        "url": "https://careers.ing.com/en/job/amsterdam/senior-software-engineer-filtering-automation/3121/46645045568"
       },
       {
-        "title": "INTERNSHIP - Commercial Support",
-        "url": "https://careers.ing.com/en/job/luxembourg/internship-commercial-support/3121/47692090944"
+        "title": "Ekspert ds. Walidacji Modeli Ryzyka Kredytowego (k/m)",
+        "url": "https://careers.ing.com/en/job/warsaw/ekspert-ds-walidacji-modeli-ryzyka-kredytowego-k-m/3121/47764892544"
       },
       {
-        "title": "Staż z Lwem w Centrum Bankowości Biznesowej",
-        "url": "https://careers.ing.com/en/job/silesia/staz-z-lwem-w-centrum-bankowosci-biznesowej/3121/47687432064"
+        "title": "Internship ING Investments",
+        "url": "https://careers.ing.com/en/job/amsterdam/internship-ing-investments/3121/47764892224"
       },
       {
-        "title": "Murex Front Office BA",
-        "url": "https://careers.ing.com/en/job/madrid/murex-front-office-ba/3121/47687432000"
+        "title": "Internship - Global Capital Markets",
+        "url": "https://careers.ing.com/en/job/amsterdam/internship-global-capital-markets/3121/47764892032"
       }
     ]
   },
@@ -1234,20 +1217,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Legal Counsel (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/munich/legal-counsel-m-f-d/3342/47253178880"
-      },
-      {
-        "title": "Category Manager - Real Estate & Office Services and Financial Services (15 month FTC)",
-        "url": "https://www.munichre.com/en/job/manchester/category-manager-real-estate-and-office-services-and-financial-services-15-month-ftc/3342/47592722112"
+        "title": "Director Cyber Claims",
+        "url": "https://www.munichre.com/en/job/princeton/director-cyber-claims/3342/47768273728"
       },
       {
         "title": "Senior Surety Underwriter Germany (m/f/d)*",
         "url": "https://www.munichre.com/en/job/frankfurt-am-main/senior-surety-underwriter-germany-m-f-d/3342/47683742528"
       },
       {
-        "title": "Product Manager",
-        "url": "https://www.munichre.com/en/job/london/product-manager/3342/46414206720"
+        "title": "Category Manager - Professional Services, BPO and Mobility (24 month FTC)",
+        "url": "https://www.munichre.com/en/job/manchester/category-manager-professional-services-bpo-and-mobility-24-month-ftc/3342/47592721728"
+      },
+      {
+        "title": "Complaints Team Leader",
+        "url": "https://www.munichre.com/en/job/birkenhead/complaints-team-leader/3342/47255531648"
       },
       {
         "title": "Find jobs",
