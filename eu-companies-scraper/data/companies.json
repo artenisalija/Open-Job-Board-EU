@@ -930,13 +930,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/nl/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/nl/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1012,6 +1012,10 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Functional App Manager",
+        "url": "https://careers.ing.com/en/job/istanbul/functional-app-manager/3121/46651024448"
+      },
+      {
         "title": "IT Security Engineer | BMG @ING Hubs Romania",
         "url": "https://careers.ing.com/en/job/bucharest/it-security-engineer-bmg-ing-hubs-romania/3121/47692091456"
       },
@@ -1042,10 +1046,6 @@
       {
         "title": "Junior Credit Analyst",
         "url": "https://careers.ing.com/en/job/makati-city/junior-credit-analyst/3121/47687431872"
-      },
-      {
-        "title": "Internship CoE Pricing Mortgages NL",
-        "url": "https://careers.ing.com/en/job/amsterdam/internship-coe-pricing-mortgages-nl/3121/47687431808"
       }
     ]
   },
@@ -1234,6 +1234,10 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Senior Project Manager",
+        "url": "https://www.munichre.com/en/job/london/senior-project-manager/3342/41186128384"
+      },
+      {
         "title": "AVP & Marketing Actuary",
         "url": "https://www.munichre.com/en/job/new-york/avp-and-marketing-actuary/3342/46163588288"
       },
@@ -1244,10 +1248,6 @@
       {
         "title": "Business Analyst",
         "url": "https://www.munichre.com/en/job/amelia/business-analyst/3342/47471870784"
-      },
-      {
-        "title": "Tax Accountant Intern",
-        "url": "https://www.munichre.com/en/job/princeton/tax-accountant-intern/3342/46885161920"
       },
       {
         "title": "Find jobs",
@@ -1952,15 +1952,10 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/en/careers",
+    "career_page_url": "https://www.vinci.com/join-us",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Skip to main content",
-        "url": "https://www.vinci.com/en/careers"
-      }
-    ]
+    "jobs": []
   },
   {
     "name": "Vodafone",
