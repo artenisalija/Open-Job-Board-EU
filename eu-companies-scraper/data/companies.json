@@ -930,13 +930,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/nl/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/nl/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1012,6 +1012,10 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "AVP, Local Regulatory Advice & Reporting Lead",
+        "url": "https://careers.ing.com/en/job/city-of-taguig/avp-local-regulatory-advice-and-reporting-lead/3121/47753916032"
+      },
+      {
         "title": "Functional App Manager",
         "url": "https://careers.ing.com/en/job/istanbul/functional-app-manager/3121/46651024448"
       },
@@ -1042,10 +1046,6 @@
       {
         "title": "Director, Transaction Services Sales - Financial Institutions",
         "url": "https://careers.ing.com/en/job/new-york/director-transaction-services-sales-financial-institutions/3121/47687431936"
-      },
-      {
-        "title": "Junior Credit Analyst",
-        "url": "https://careers.ing.com/en/job/makati-city/junior-credit-analyst/3121/47687431872"
       }
     ]
   },
@@ -1234,20 +1234,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Actuarial Analyst",
+        "url": "https://www.munichre.com/en/job/sydney/actuarial-analyst/3342/47752095936"
+      },
+      {
+        "title": "Group Pricing Actuary (Contract)",
+        "url": "https://www.munichre.com/en/job/sydney/group-pricing-actuary-contract/3342/47752095744"
+      },
+      {
         "title": "Senior Project Manager",
         "url": "https://www.munichre.com/en/job/london/senior-project-manager/3342/41186128384"
       },
       {
         "title": "AVP & Marketing Actuary",
         "url": "https://www.munichre.com/en/job/new-york/avp-and-marketing-actuary/3342/46163588288"
-      },
-      {
-        "title": "Sr. Market Research Analyst",
-        "url": "https://www.munichre.com/en/job/amelia/sr-market-research-analyst/3342/47691178816"
-      },
-      {
-        "title": "Business Analyst",
-        "url": "https://www.munichre.com/en/job/amelia/business-analyst/3342/47471870784"
       },
       {
         "title": "Find jobs",
