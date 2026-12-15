@@ -182,10 +182,6 @@
         "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Subang/Product-Support-Manager_JR10448324?workerSubType=f5811cef9cb501a69768a71d470a6d15&locationCountry=972dc4ba8d454bc0b893ff84b1529077"
       },
       {
-        "title": "A330MRTT Fleet Performance Monitoring Engineer Getafe, Spain 25 November 2026",
-        "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe-Area/MRTT-Fleet-performance-monitoring-engineer_JR10441900-1?workerSubType=f5811cef9cb501a69768a71d470a6d15&locationCountry=bd34c524a6a04ae6915f5d96fa086199"
-      },
-      {
         "title": "Quality Inspector Grand Prairie, TX 17 November 2026",
         "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Grand-Prairie-TX/Quality-Inspector-B--2nd-Shift_JR10454164?locationCountry=bc33aa3152ec42d4995f4791a106ed09"
       },
@@ -196,6 +192,10 @@
       {
         "title": "Browse all jobs",
         "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus"
+      },
+      {
+        "title": "Jumpstart your career",
+        "url": "https://airbus.com/en/careers/students-and-graduates"
       }
     ]
   },
@@ -913,13 +913,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/fr/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/fr/en/talent/life-at-inditex"
       }
     ]
   },
@@ -995,40 +995,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
-        "title": "Specjalista w obszarze bankowości detalicznej (k/m) - inwestycje",
-        "url": "https://careers.ing.com/en/job/lubin/specjalista-w-obszarze-bankowosci-detalicznej-k-m-inwestycje/3121/47787975040"
+        "title": "Senior Expert - Radca Prawny (k/m)",
+        "url": "https://careers.ing.com/en/job/warsaw/senior-expert-radca-prawny-k-m/3121/47792745792"
       },
       {
-        "title": "Product Lead - Credit Risk Systems",
-        "url": "https://careers.ing.com/en/job/makati-city/product-lead-credit-risk-systems/3121/47787344448"
+        "title": "Staż z lwem w obszarze analizy danych",
+        "url": "https://careers.ing.com/en/job/silesia/staz-z-lwem-w-obszarze-analizy-danych/3121/47792745664"
       },
       {
-        "title": "Service Management Expert",
-        "url": "https://careers.ing.com/en/job/katowice/service-management-expert/3121/47787344192"
+        "title": "Senior Specialist - Data Analyst",
+        "url": "https://careers.ing.com/en/job/silesia/senior-specialist-data-analyst/3121/47792745536"
       },
       {
-        "title": "Senior Manager, Treasury - Balance Sheet and Capital Management",
-        "url": "https://careers.ing.com/en/job/sydney/senior-manager-treasury-balance-sheet-and-capital-management/3121/47782357952"
+        "title": "Meewerkstage Fraude",
+        "url": "https://careers.ing.com/en/job/leeuwarden/meewerkstage-fraude/3121/47792745408"
       },
       {
-        "title": "Project Manager - Risk",
-        "url": "https://careers.ing.com/en/job/sydney/project-manager-risk/3121/47782357824"
+        "title": "Stagiaire Fraude NL-5",
+        "url": "https://careers.ing.com/en/job/leeuwarden/stagiaire-fraude-nl-5/3121/47792745344"
       },
       {
-        "title": "Senior Manager - Interest Rates, Investments and Liquidity Management",
-        "url": "https://careers.ing.com/en/job/sydney/senior-manager-interest-rates-investments-and-liquidity-management/3121/47782357760"
+        "title": "Relationship Banker - Affluent Clients",
+        "url": "https://careers.ing.com/en/job/luxembourg/relationship-banker-affluent-clients/3121/47792745088"
       },
       {
-        "title": "Director, Transaction Services Sales - Financial Institutions",
-        "url": "https://careers.ing.com/en/job/new-york/director-transaction-services-sales-financial-institutions/3121/47687431936"
+        "title": "Product Manager – Physical Workplace & Physical Security Services",
+        "url": "https://careers.ing.com/en/job/amsterdam/product-manager-physical-workplace-and-physical-security-services/3121/47236555904"
       },
       {
-        "title": "Director Transaction Services Sales – Card Sales (w/m/d)",
-        "url": "https://careers.ing.com/en/job/frankfurt-am-main/director-transaction-services-sales-card-sales-w-m-d/3121/43278542528"
+        "title": "IT Area Lead Global Martech Data & Foundation",
+        "url": "https://careers.ing.com/en/job/amsterdam/it-area-lead-global-martech-data-and-foundation/3121/47399447104"
       },
       {
-        "title": "Director Trade Solution Sales – Wholesale Banking (w/m/d)",
-        "url": "https://careers.ing.com/en/job/frankfurt-am-main/director-trade-solution-sales-wholesale-banking-w-m-d/3121/43602739072"
+        "title": "AI Transformation Lead Global Martech",
+        "url": "https://careers.ing.com/en/job/amsterdam/ai-transformation-lead-global-martech/3121/47399447552"
       }
     ]
   },
@@ -1221,16 +1221,16 @@
         "url": "https://www.munichre.com/en/job/london/longevity-actuary/3342/44901559168"
       },
       {
-        "title": "Compliance Manager (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/munich/compliance-manager-m-f-d/3342/47789580160"
+        "title": "Field Risk Inspector Trainee",
+        "url": "https://www.munichre.com/en/job/toronto/field-risk-inspector-trainee/3342/47797534080"
       },
       {
-        "title": "Head of Casualty Underwriting, Ireland",
-        "url": "https://www.munichre.com/en/job/dublin/head-of-casualty-underwriting-ireland/3342/46840872064"
+        "title": "Senior ML Ops Engineer",
+        "url": "https://www.munichre.com/en/job/toronto/senior-ml-ops-engineer/3342/47795573952"
       },
       {
-        "title": "Surety Legal Counsel (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/frankfurt-am-main/surety-legal-counsel-m-f-d/3342/47222955904"
+        "title": "Engineer Surveyor - London",
+        "url": "https://www.munichre.com/en/job/london/engineer-surveyor-london/3342/47159672000"
       },
       {
         "title": "Find jobs",
@@ -1938,12 +1938,7 @@
     "career_page_url": "https://www.vinci.com/en/careers",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Skip to main content",
-        "url": "https://www.vinci.com/en/careers"
-      }
-    ]
+    "jobs": []
   },
   {
     "name": "Vodafone",
@@ -2050,7 +2045,7 @@
       },
       {
         "title": "Graduates",
-        "url": "https://careers.vodafone.com/students-graduates/graduates"
+        "url": "https://careers.vodafone.com/early-careers/graduates"
       }
     ]
   },
