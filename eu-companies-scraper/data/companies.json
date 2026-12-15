@@ -913,13 +913,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -995,6 +995,10 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Director, Transaction Services Sales - Financial Institutions",
+        "url": "https://careers.ing.com/en/job/new-york/director-transaction-services-sales-financial-institutions/3121/47687431936"
+      },
+      {
         "title": "Director Transaction Services Sales – Card Sales (w/m/d)",
         "url": "https://careers.ing.com/en/job/frankfurt-am-main/director-transaction-services-sales-card-sales-w-m-d/3121/43278542528"
       },
@@ -1025,10 +1029,6 @@
       {
         "title": "Personal Banker Wavre",
         "url": "https://careers.ing.com/en/job/nivelles/personal-banker-wavre/3121/47770959872"
-      },
-      {
-        "title": "Test Coordinator",
-        "url": "https://careers.ing.com/en/job/istanbul/test-coordinator/3121/47770959808"
       }
     ]
   },
@@ -1217,6 +1217,10 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Cyber Consultant",
+        "url": "https://www.munichre.com/en/job/mumbai/cyber-consultant/3342/46445065024"
+      },
+      {
         "title": "Advisor Senior, Shale Oil and Gas Production 1",
         "url": "https://www.munichre.com/en/job/houston/advisor-senior-shale-oil-and-gas-production-1/3342/47776650944"
       },
@@ -1227,10 +1231,6 @@
       {
         "title": "Director Cyber Claims",
         "url": "https://www.munichre.com/en/job/princeton/director-cyber-claims/3342/47768273728"
-      },
-      {
-        "title": "Inspector",
-        "url": "https://www.munichre.com/en/job/lawrence/inspector/3342/40778566272"
       },
       {
         "title": "Find jobs",
@@ -1935,15 +1935,10 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/en/careers",
+    "career_page_url": "https://www.vinci.com/join-us",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Skip to main content",
-        "url": "https://www.vinci.com/en/careers"
-      }
-    ]
+    "jobs": []
   },
   {
     "name": "Vodafone",
