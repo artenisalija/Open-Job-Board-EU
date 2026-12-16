@@ -913,13 +913,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/fr/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/fr/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -995,40 +995,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Internship ING Global Events & Experiences - Global Communications, Brand and MarCom",
+        "url": "https://careers.ing.com/en/job/amsterdam/internship-ing-global-events-and-experiences-global-communications-brand-and-marcom/3121/47802569984"
+      },
+      {
+        "title": "IT Risk Champion",
+        "url": "https://careers.ing.com/en/job/madrid/it-risk-champion/3121/47798313408"
+      },
+      {
+        "title": "Cybersecurity Programme Specialist",
+        "url": "https://careers.ing.com/en/job/madrid/cybersecurity-programme-specialist/3121/47798313344"
+      },
+      {
+        "title": "Product Lead Sales & Personalization",
+        "url": "https://careers.ing.com/en/job/brussels/product-lead-sales-and-personalization/3121/47798313280"
+      },
+      {
+        "title": "Internship - Innovation - AI & Automation",
+        "url": "https://careers.ing.com/en/job/amsterdam/internship-innovation-ai-and-automation/3121/47490722944"
+      },
+      {
+        "title": "HR Talent Data Analyst",
+        "url": "https://careers.ing.com/en/job/amsterdam/hr-talent-data-analyst/3121/47798313024"
+      },
+      {
+        "title": "Expert - Customer Operations",
+        "url": "https://careers.ing.com/en/job/warsaw/expert-customer-operations/3121/47798312960"
+      },
+      {
+        "title": "Senior Software Engineer – Filtering Automation",
+        "url": "https://careers.ing.com/en/job/amsterdam/senior-software-engineer-filtering-automation/3121/46645045568"
+      },
+      {
         "title": "Senior Expert - Radca Prawny (k/m)",
         "url": "https://careers.ing.com/en/job/warsaw/senior-expert-radca-prawny-k-m/3121/47792745792"
-      },
-      {
-        "title": "Staż z lwem w obszarze analizy danych",
-        "url": "https://careers.ing.com/en/job/silesia/staz-z-lwem-w-obszarze-analizy-danych/3121/47792745664"
-      },
-      {
-        "title": "Senior Specialist - Data Analyst",
-        "url": "https://careers.ing.com/en/job/silesia/senior-specialist-data-analyst/3121/47792745536"
-      },
-      {
-        "title": "Meewerkstage Fraude",
-        "url": "https://careers.ing.com/en/job/leeuwarden/meewerkstage-fraude/3121/47792745408"
-      },
-      {
-        "title": "Stagiaire Fraude NL-5",
-        "url": "https://careers.ing.com/en/job/leeuwarden/stagiaire-fraude-nl-5/3121/47792745344"
-      },
-      {
-        "title": "Relationship Banker - Affluent Clients",
-        "url": "https://careers.ing.com/en/job/luxembourg/relationship-banker-affluent-clients/3121/47792745088"
-      },
-      {
-        "title": "Product Manager – Physical Workplace & Physical Security Services",
-        "url": "https://careers.ing.com/en/job/amsterdam/product-manager-physical-workplace-and-physical-security-services/3121/47236555904"
-      },
-      {
-        "title": "IT Area Lead Global Martech Data & Foundation",
-        "url": "https://careers.ing.com/en/job/amsterdam/it-area-lead-global-martech-data-and-foundation/3121/47399447104"
-      },
-      {
-        "title": "AI Transformation Lead Global Martech",
-        "url": "https://careers.ing.com/en/job/amsterdam/ai-transformation-lead-global-martech/3121/47399447552"
       }
     ]
   },
@@ -1217,20 +1217,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "E&S Casualty Underwriter, AVP",
+        "url": "https://www.munichre.com/en/job/new-york/e-and-s-casualty-underwriter-avp/3342/45069185408"
+      },
+      {
+        "title": "Inspector - Modesto, California",
+        "url": "https://www.munichre.com/en/job/sacramento/inspector-modesto-california/3342/46619584576"
+      },
+      {
+        "title": "Inspector - Medford, Wisconsin",
+        "url": "https://www.munichre.com/en/job/la-crosse/inspector-medford-wisconsin/3342/47799652416"
+      },
+      {
         "title": "Longevity Actuary",
         "url": "https://www.munichre.com/en/job/london/longevity-actuary/3342/44901559168"
-      },
-      {
-        "title": "Field Risk Inspector Trainee",
-        "url": "https://www.munichre.com/en/job/toronto/field-risk-inspector-trainee/3342/47797534080"
-      },
-      {
-        "title": "Senior ML Ops Engineer",
-        "url": "https://www.munichre.com/en/job/toronto/senior-ml-ops-engineer/3342/47795573952"
-      },
-      {
-        "title": "Engineer Surveyor - London",
-        "url": "https://www.munichre.com/en/job/london/engineer-surveyor-london/3342/47159672000"
       },
       {
         "title": "Find jobs",
@@ -1935,7 +1935,7 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/en/careers",
+    "career_page_url": "https://www.vinci.com/join-us",
     "country_of_origin": "France",
     "source": "wikipedia",
     "jobs": []
