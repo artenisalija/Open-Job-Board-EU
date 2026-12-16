@@ -913,13 +913,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/de/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/de/en/talent/life-at-inditex"
       }
     ]
   },
@@ -995,40 +995,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
-        "title": "Infrastructure Platform Engineer",
-        "url": "https://careers.ing.com/en/job/makati-city/infrastructure-platform-engineer/3121/47813601664"
+        "title": "Internship Portfoliomanagement Business Banking",
+        "url": "https://careers.ing.com/en/job/amsterdam/internship-portfoliomanagement-business-banking/3121/47825003328"
       },
       {
-        "title": "FM Equity and Commodity Derivatives Operations Specialist",
-        "url": "https://careers.ing.com/en/job/brussels/fm-equity-and-commodity-derivatives-operations-specialist/3121/47813601536"
+        "title": "Personal Banker Agence de Uccle Fort Jaco",
+        "url": "https://careers.ing.com/en/job/brussels/personal-banker-agence-de-uccle-fort-jaco/3121/47490722688"
       },
       {
-        "title": "Personal Banker région Liège",
-        "url": "https://careers.ing.com/en/job/liege/personal-banker-region-liege/3121/47687431680"
+        "title": "Threat Engineer in Threat Management",
+        "url": "https://careers.ing.com/en/job/amsterdam/threat-engineer-in-threat-management/3121/47226064128"
       },
       {
-        "title": "Financial Crime Compliance Specialist",
-        "url": "https://careers.ing.com/en/job/makati-city/financial-crime-compliance-specialist/3121/47813601280"
+        "title": "Fraud Management Product Expert - Requirements Management",
+        "url": "https://careers.ing.com/en/job/katowice/fraud-management-product-expert-requirements-management/3121/47825002944"
       },
       {
-        "title": "Management Assistant - Finance - 3 Month Contract",
-        "url": "https://careers.ing.com/en/job/sydney/management-assistant-finance-3-month-contract/3121/47813601216"
+        "title": "Customer Journey Expert | Global Fraud Process Management",
+        "url": "https://careers.ing.com/en/job/katowice/customer-journey-expert-global-fraud-process-management/3121/47825002816"
       },
       {
-        "title": "Data Analyst (w/m/d) für Tribe Growth",
-        "url": "https://careers.ing.com/en/job/frankfurt-am-main/data-analyst-w-m-d-fur-tribe-growth/3121/45969152768"
+        "title": "Workday HCM Specialist",
+        "url": "https://careers.ing.com/en/job/katowice/workday-hcm-specialist/3121/47825002688"
       },
       {
-        "title": "Senior Data Analyst (Data Modelling)",
-        "url": "https://careers.ing.com/en/job/makati-city/senior-data-analyst-data-modelling/3121/46281037632"
+        "title": "INTERNSHIP - Lending Specialist – Private Banking",
+        "url": "https://careers.ing.com/en/job/luxembourg/internship-lending-specialist-private-banking/3121/47825002560"
       },
       {
-        "title": "Workday Reporting Senior Specialist",
-        "url": "https://careers.ing.com/en/job/makati-city/workday-reporting-senior-specialist/3121/47042360960"
+        "title": "AI Risk & Model Risk Governance Expert",
+        "url": "https://careers.ing.com/en/job/istanbul/ai-risk-and-model-risk-governance-expert/3121/47825002368"
       },
       {
-        "title": "Private Banker voor Entrepreneurs & Executives – regio Aalst / Sint-Niklaas",
-        "url": "https://careers.ing.com/en/job/aalst/private-banker-voor-entrepreneurs-and-executives-regio-aalst-sint-niklaas/3121/44898280448"
+        "title": "Expert Legal Advisor | Corporate Products (temporary 2 years) @ING Bank",
+        "url": "https://careers.ing.com/en/job/bucharest/expert-legal-advisor-corporate-products-temporary-2-years-ing-bank/3121/47226063424"
       }
     ]
   },
@@ -1217,20 +1217,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Head of Capital",
-        "url": "https://www.munichre.com/en/job/london/head-of-capital/3342/40468114816"
+        "title": "Business Operations Co-ordinator",
+        "url": "https://www.munichre.com/en/job/birkenhead/business-operations-co-ordinator/3342/47452950400"
       },
       {
-        "title": "Binding Authority Technician",
-        "url": "https://www.munichre.com/en/job/london/binding-authority-technician/3342/47201687872"
+        "title": "Senior Claims Specialist",
+        "url": "https://www.munichre.com/en/job/london/senior-claims-specialist/3342/46445979584"
       },
       {
-        "title": "Senior Catastrophe Risk Analyst, Non-Nat Cat",
-        "url": "https://www.munichre.com/en/job/london/senior-catastrophe-risk-analyst-non-nat-cat/3342/47815756032"
+        "title": "Associate Delegated Authority Business Manager",
+        "url": "https://www.munichre.com/en/job/london/associate-delegated-authority-business-manager/3342/47819728576"
       },
       {
-        "title": "Business Analytics Intern - Multinational Clients",
-        "url": "https://www.munichre.com/en/job/hong-kong/business-analytics-intern-multinational-clients/3342/47815674560"
+        "title": "Head of Valuation",
+        "url": "https://www.munichre.com/en/job/new-york/head-of-valuation/3342/46115726976"
       },
       {
         "title": "Find jobs",
@@ -2069,51 +2069,6 @@
     "country_of_origin": "Sweden",
     "source": "wikipedia",
     "jobs": []
-  },
-  {
-    "name": "X5 Group",
-    "website": "http://x5.ru/en",
-    "career_page_url": "http://x5.ru/en/career",
-    "country_of_origin": "Russia",
-    "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Чижик",
-        "url": "http://x5.ru/vacancies?business_units=13"
-      },
-      {
-        "title": "Пятерочка",
-        "url": "http://x5.ru/vacancies?business_units=1"
-      },
-      {
-        "title": "Перекресток",
-        "url": "http://x5.ru/vacancies?business_units=2"
-      },
-      {
-        "title": "Смотреть все вакансии →",
-        "url": "http://x5.ru/vacancies"
-      },
-      {
-        "title": "Розничная торговля",
-        "url": "http://x5.ru/vacancies?vacancy_categories=магазиныидарксторы"
-      },
-      {
-        "title": "Логистика и РЦ",
-        "url": "http://x5.ru/vacancies?vacancy_categories=логистика,распределительныйцентр"
-      },
-      {
-        "title": "IT и разработка",
-        "url": "http://x5.ru/vacancies?vacancy_categories=it"
-      },
-      {
-        "title": "Офис",
-        "url": "http://x5.ru/vacancies?vacancy_categories=офис"
-      },
-      {
-        "title": "Доставка",
-        "url": "http://x5.ru/vacancies?vacancy_categories=курьеры"
-      }
-    ]
   },
   {
     "name": "ZF Friedrichshafen",
