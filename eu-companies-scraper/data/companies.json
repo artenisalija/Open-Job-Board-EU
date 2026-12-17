@@ -995,6 +995,10 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Content manager",
+        "url": "https://careers.ing.com/en/job/amsterdam/content-manager/3121/47832562944"
+      },
+      {
         "title": "Voice Customer Care Energic Adviser@ ING Bank",
         "url": "https://careers.ing.com/en/job/bucharest/voice-customer-care-energic-adviser-ing-bank/3121/47829349440"
       },
@@ -1025,10 +1029,6 @@
       {
         "title": "Customer Journey Expert | Global Fraud Process Management",
         "url": "https://careers.ing.com/en/job/katowice/customer-journey-expert-global-fraud-process-management/3121/47825002816"
-      },
-      {
-        "title": "Workday HCM Specialist",
-        "url": "https://careers.ing.com/en/job/katowice/workday-hcm-specialist/3121/47825002688"
       }
     ]
   },
@@ -1217,6 +1217,10 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Actuarial Manager",
+        "url": "https://www.munichre.com/en/job/singapore/actuarial-manager/3342/47388592704"
+      },
+      {
         "title": "From Campus to Career: Insurance Info Session with Munich Re",
         "url": "https://www.munichre.com/en/job/princeton/from-campus-to-career-insurance-info-session-with-munich-re/3342/46203909568"
       },
@@ -1227,10 +1231,6 @@
       {
         "title": "Business Operations Co-ordinator",
         "url": "https://www.munichre.com/en/job/birkenhead/business-operations-co-ordinator/3342/47452950400"
-      },
-      {
-        "title": "Senior Claims Specialist",
-        "url": "https://www.munichre.com/en/job/london/senior-claims-specialist/3342/46445979584"
       },
       {
         "title": "Find jobs",
@@ -1935,10 +1935,15 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/join-us",
+    "career_page_url": "https://www.vinci.com/en/careers",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": []
+    "jobs": [
+      {
+        "title": "Skip to main content",
+        "url": "https://www.vinci.com/en/careers"
+      }
+    ]
   },
   {
     "name": "Vodafone",
@@ -2069,51 +2074,6 @@
     "country_of_origin": "Sweden",
     "source": "wikipedia",
     "jobs": []
-  },
-  {
-    "name": "X5 Group",
-    "website": "http://x5.ru/en",
-    "career_page_url": "http://x5.ru/en/career",
-    "country_of_origin": "Russia",
-    "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Чижик",
-        "url": "http://x5.ru/vacancies?business_units=13"
-      },
-      {
-        "title": "Пятерочка",
-        "url": "http://x5.ru/vacancies?business_units=1"
-      },
-      {
-        "title": "Перекресток",
-        "url": "http://x5.ru/vacancies?business_units=2"
-      },
-      {
-        "title": "Смотреть все вакансии →",
-        "url": "http://x5.ru/vacancies"
-      },
-      {
-        "title": "Розничная торговля",
-        "url": "http://x5.ru/vacancies?vacancy_categories=магазиныидарксторы"
-      },
-      {
-        "title": "Логистика и РЦ",
-        "url": "http://x5.ru/vacancies?vacancy_categories=логистика,распределительныйцентр"
-      },
-      {
-        "title": "IT и разработка",
-        "url": "http://x5.ru/vacancies?vacancy_categories=it"
-      },
-      {
-        "title": "Офис",
-        "url": "http://x5.ru/vacancies?vacancy_categories=офис"
-      },
-      {
-        "title": "Доставка",
-        "url": "http://x5.ru/vacancies?vacancy_categories=курьеры"
-      }
-    ]
   },
   {
     "name": "ZF Friedrichshafen",
