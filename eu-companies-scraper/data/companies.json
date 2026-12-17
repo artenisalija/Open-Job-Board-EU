@@ -353,6 +353,23 @@
     "jobs": []
   },
   {
+    "name": "Crédit Agricole",
+    "website": "http://credit-agricole.com",
+    "career_page_url": "http://credit-agricole.com/en/careers",
+    "country_of_origin": "France",
+    "source": "wikipedia",
+    "jobs": [
+      {
+        "title": "Aller au contenu",
+        "url": "http://credit-agricole.com/en/careers"
+      },
+      {
+        "title": "Careers",
+        "url": "http://credit-agricole.com/en/working-credit-agricole"
+      }
+    ]
+  },
+  {
     "name": "Daimler Truck",
     "website": "https://www.daimlertruck.com/en",
     "career_page_url": "https://www.daimlertruck.com/en/career",
@@ -967,7 +984,7 @@
       },
       {
         "title": "Italiano Italian",
-        "url": "https://careers.ing.com/it"
+        "url": "https://careers.ing.com/it/lavori-di-ricerca"
       },
       {
         "title": "Română Romanian",
@@ -978,40 +995,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
-        "title": "Cloud Data Engineer",
-        "url": "https://careers.ing.com/en/job/makati-city/cloud-data-engineer/3121/47840644288"
+        "title": "IT Area Lead - Core FRIDA",
+        "url": "https://careers.ing.com/en/job/amsterdam/it-area-lead-core-frida/3121/47819169728"
+      },
+      {
+        "title": "Internship: AI adoption consultant",
+        "url": "https://careers.ing.com/en/job/amsterdam/internship-ai-adoption-consultant/3121/47846552064"
+      },
+      {
+        "title": "Intern Blik Vooruit program ING NL",
+        "url": "https://careers.ing.com/en/job/amsterdam/intern-blik-vooruit-program-ing-nl/3121/47846551872"
+      },
+      {
+        "title": "Senior Frontend Engineer",
+        "url": "https://careers.ing.com/en/job/makati-city/senior-frontend-engineer/3121/47846551616"
+      },
+      {
+        "title": "Service Management Expert",
+        "url": "https://careers.ing.com/en/job/katowice/service-management-expert/3121/46000071744"
+      },
+      {
+        "title": "Senior Researcher (m/w/d)",
+        "url": "https://careers.ing.com/en/job/frankfurt-am-main/senior-researcher-m-w-d/3121/45574994816"
+      },
+      {
+        "title": "Internship - Global Capital Markets",
+        "url": "https://careers.ing.com/en/job/amsterdam/internship-global-capital-markets/3121/47764892032"
       },
       {
         "title": "Internship CoE Pricing Mortgages NL",
-        "url": "https://careers.ing.com/en/job/amsterdam/%c4%b1nternship-coe-pricing-mortgages-nl/3121/47687431808"
+        "url": "https://careers.ing.com/en/job/amsterdam/internship-coe-pricing-mortgages-nl/3121/47687431808"
       },
       {
-        "title": "Financial Accountant - 14 month fixed term contract",
-        "url": "https://careers.ing.com/en/job/sydney/financial-accountant-14-month-fixed-term-contract/3121/47037281408"
-      },
-      {
-        "title": "Senior Analyst, Balance Sheet and Capital Management",
-        "url": "https://careers.ing.com/en/job/sydney/senior-analyst-balance-sheet-and-capital-management/3121/47835844992"
-      },
-      {
-        "title": "Data Protection Professional",
-        "url": "https://careers.ing.com/en/job/makati-city/data-protection-professional/3121/47835844928"
-      },
-      {
-        "title": "Content manager",
-        "url": "https://careers.ing.com/en/job/amsterdam/content-manager/3121/47832562944"
-      },
-      {
-        "title": "Voice Customer Care Energic Adviser@ ING Bank",
-        "url": "https://careers.ing.com/en/job/bucharest/voice-customer-care-energic-adviser-%c4%b1ng-bank/3121/47829349440"
-      },
-      {
-        "title": "INTERNSHIP - IT Infrastructure, Cybersecurity & Project Management",
-        "url": "https://careers.ing.com/en/job/luxembourg/%c4%b1nternsh%c4%b1p-%c4%b1t-%c4%b1nfrastructure-cybersecurity-and-project-management/3121/47829349312"
-      },
-      {
-        "title": "GESTOR COMERCIAL INDEFINIDO OF. SABADELL",
-        "url": "https://careers.ing.com/en/job/barcelona/gestor-comerc%c4%b1al-%c4%b1ndef%c4%b1n%c4%b1do-of-sabadell/3121/47829348736"
+        "title": "Cloud Data Engineer",
+        "url": "https://careers.ing.com/en/job/makati-city/cloud-data-engineer/3121/47840644288"
       }
     ]
   },
@@ -1200,20 +1217,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Assistant Underwriter, Property",
-        "url": "https://www.munichre.com/en/job/dublin/assistant-underwriter-property/3342/47402333376"
+        "title": "Complaints Team Leader",
+        "url": "https://www.munichre.com/en/job/birkenhead/complaints-team-leader/3342/47255531648"
       },
       {
-        "title": "Underwriter, General and Construction Liability",
-        "url": "https://www.munichre.com/en/job/dublin/underwriter-general-and-construction-liability/3342/47402333312"
+        "title": "Senior Casualty Treaty Underwriter",
+        "url": "https://www.munichre.com/en/job/new-york/senior-casualty-treaty-underwriter/3342/46131830144"
       },
       {
-        "title": "Head of Surety Spain",
-        "url": "https://www.munichre.com/en/job/madrid/head-of-surety-spain/3342/46398207168"
+        "title": "Senior IT Risk Officer",
+        "url": "https://www.munichre.com/en/job/toronto/senior-it-risk-officer/3342/47487018240"
       },
       {
-        "title": "Head of Marine UW",
-        "url": "https://www.munichre.com/en/job/madrid/head-of-marine-uw/3342/47395790272"
+        "title": "Senior Claims Specialist",
+        "url": "https://www.munichre.com/en/job/london/senior-claims-specialist/3342/46445979584"
       },
       {
         "title": "Find jobs",
@@ -1222,111 +1239,6 @@
       {
         "title": "Find your job",
         "url": "https://www.munichre.com/en/munichre-opportunities"
-      }
-    ]
-  },
-  {
-    "name": "Novartis",
-    "website": "https://novartis.com",
-    "career_page_url": "https://novartis.com/careers",
-    "country_of_origin": "Switzerland",
-    "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Skip to main content",
-        "url": "https://novartis.com/careers"
-      },
-      {
-        "title": "Career search",
-        "url": "https://novartis.com/careers/career-search"
-      },
-      {
-        "title": "Our business functions",
-        "url": "https://novartis.com/careers/our-business-functions"
-      },
-      {
-        "title": "Careers in research and development",
-        "url": "https://novartis.com/careers/our-business-functions/careers-research-and-development"
-      },
-      {
-        "title": "Careers in operations",
-        "url": "https://novartis.com/careers/our-business-functions/careers-operations"
-      },
-      {
-        "title": "Careers in commercial and sales",
-        "url": "https://novartis.com/careers/our-business-functions/careers-commercial-and-sales"
-      },
-      {
-        "title": "Careers in global functions",
-        "url": "https://novartis.com/careers/our-business-functions/careers-global-functions"
-      },
-      {
-        "title": "Why Novartis",
-        "url": "https://novartis.com/careers/why-novartis"
-      },
-      {
-        "title": "Career hub",
-        "url": "https://novartis.com/careers/career-hub"
-      },
-      {
-        "title": "Early careers",
-        "url": "https://novartis.com/careers/early-careers"
-      },
-      {
-        "title": "Graduates",
-        "url": "https://novartis.com/careers/early-careers/graduates"
-      },
-      {
-        "title": "Students",
-        "url": "https://novartis.com/careers/early-careers/students"
-      },
-      {
-        "title": "US Biomedical Research internship programs",
-        "url": "https://novartis.com/careers/early-careers/us-biomedical-research-internship-programs"
-      },
-      {
-        "title": "Community exploration and learning lab (CELL)",
-        "url": "https://novartis.com/careers/early-careers/community-exploration-and-learning-lab-cell"
-      },
-      {
-        "title": "All",
-        "url": "https://novartis.com/careers/career-search?field_job_posted_date=All"
-      },
-      {
-        "title": "Today",
-        "url": "https://novartis.com/careers/career-search?field_job_posted_date=1"
-      },
-      {
-        "title": "This Week",
-        "url": "https://novartis.com/careers/career-search?field_job_posted_date=2"
-      },
-      {
-        "title": "Last Two Weeks",
-        "url": "https://novartis.com/careers/career-search?field_job_posted_date=3"
-      },
-      {
-        "title": "This Month",
-        "url": "https://novartis.com/careers/career-search?field_job_posted_date=4"
-      },
-      {
-        "title": "Job search Explore our opportunities and see where you could make the biggest impact.",
-        "url": "https://www.novartis.com/careers/career-search"
-      },
-      {
-        "title": "Sign up",
-        "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/page/66a0bef41f73100012bc75b3b5a80000"
-      },
-      {
-        "title": "Turning personal experience into purpose-driven careers What drives someone to dedicate their career to reimagining medicine? Three women at Novartis share their deeply personal and unique stories.",
-        "url": "https://novartis.com/stories/turning-personal-experience-purpose-driven-careers"
-      },
-      {
-        "title": "Science in Motion: Autumn and Sabrina's Noteworthy Novartis Adventure In the ever-evolving world of STEM, where innovation and discovery are to the forefront, the stories of women who have made their mark are both inspiring and essential. Today, we're shining a spotlight on two dedicated Novartis employees who have chosen to begin their careers in manufacturing operations, paving the way for others to follow.",
-        "url": "https://novartis.com/stories/science-motion-autumn-and-sabrinas-noteworthy-novartis-adventure"
-      },
-      {
-        "title": "Every number has a story – my journey to Novartis as a Refugee The current refugee crisis is one of the world's greatest humanitarian challenges. Svitlana shares her story of her journey to Novartis and how her work as part of the Giving and Volunteering team is opening the doors to refugees and other marginalized groups and allowing our people to make a difference by helping those who are most vulnerable.",
-        "url": "https://novartis.com/stories/every-number-has-story-my-journey-novartis-refugee"
       }
     ]
   },
@@ -2077,5 +1989,13 @@
         "url": "https://www.zf.com/mobile/en/careers/careers.html"
       }
     ]
+  },
+  {
+    "name": "Zurich Insurance Group",
+    "website": "https://www.zurich.com",
+    "career_page_url": "https://www.zurich.com/careers",
+    "country_of_origin": "Switzerland",
+    "source": "wikipedia",
+    "jobs": []
   }
 ]
