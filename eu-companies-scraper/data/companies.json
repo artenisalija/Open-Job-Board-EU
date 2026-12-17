@@ -353,23 +353,6 @@
     "jobs": []
   },
   {
-    "name": "Crédit Agricole",
-    "website": "http://credit-agricole.com",
-    "career_page_url": "http://credit-agricole.com/en/careers",
-    "country_of_origin": "France",
-    "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Aller au contenu",
-        "url": "http://credit-agricole.com/en/careers"
-      },
-      {
-        "title": "Careers",
-        "url": "http://credit-agricole.com/en/working-credit-agricole"
-      }
-    ]
-  },
-  {
     "name": "Daimler Truck",
     "website": "https://www.daimlertruck.com/en",
     "career_page_url": "https://www.daimlertruck.com/en/career",
@@ -984,7 +967,7 @@
       },
       {
         "title": "Italiano Italian",
-        "url": "https://careers.ing.com/it/lavori-di-ricerca"
+        "url": "https://careers.ing.com/it"
       },
       {
         "title": "Română Romanian",
@@ -995,40 +978,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Cloud Data Engineer",
+        "url": "https://careers.ing.com/en/job/makati-city/cloud-data-engineer/3121/47840644288"
+      },
+      {
+        "title": "Internship CoE Pricing Mortgages NL",
+        "url": "https://careers.ing.com/en/job/amsterdam/%c4%b1nternship-coe-pricing-mortgages-nl/3121/47687431808"
+      },
+      {
+        "title": "Financial Accountant - 14 month fixed term contract",
+        "url": "https://careers.ing.com/en/job/sydney/financial-accountant-14-month-fixed-term-contract/3121/47037281408"
+      },
+      {
+        "title": "Senior Analyst, Balance Sheet and Capital Management",
+        "url": "https://careers.ing.com/en/job/sydney/senior-analyst-balance-sheet-and-capital-management/3121/47835844992"
+      },
+      {
+        "title": "Data Protection Professional",
+        "url": "https://careers.ing.com/en/job/makati-city/data-protection-professional/3121/47835844928"
+      },
+      {
         "title": "Content manager",
         "url": "https://careers.ing.com/en/job/amsterdam/content-manager/3121/47832562944"
       },
       {
         "title": "Voice Customer Care Energic Adviser@ ING Bank",
-        "url": "https://careers.ing.com/en/job/bucharest/voice-customer-care-energic-adviser-ing-bank/3121/47829349440"
+        "url": "https://careers.ing.com/en/job/bucharest/voice-customer-care-energic-adviser-%c4%b1ng-bank/3121/47829349440"
       },
       {
         "title": "INTERNSHIP - IT Infrastructure, Cybersecurity & Project Management",
-        "url": "https://careers.ing.com/en/job/luxembourg/internship-it-infrastructure-cybersecurity-and-project-management/3121/47829349312"
+        "url": "https://careers.ing.com/en/job/luxembourg/%c4%b1nternsh%c4%b1p-%c4%b1t-%c4%b1nfrastructure-cybersecurity-and-project-management/3121/47829349312"
       },
       {
         "title": "GESTOR COMERCIAL INDEFINIDO OF. SABADELL",
-        "url": "https://careers.ing.com/en/job/barcelona/gestor-comercial-indefinido-of-sabadell/3121/47829348736"
-      },
-      {
-        "title": "Internship Portfoliomanagement Business Banking",
-        "url": "https://careers.ing.com/en/job/amsterdam/internship-portfoliomanagement-business-banking/3121/47825003328"
-      },
-      {
-        "title": "Personal Banker Agence de Uccle Fort Jaco",
-        "url": "https://careers.ing.com/en/job/brussels/personal-banker-agence-de-uccle-fort-jaco/3121/47490722688"
-      },
-      {
-        "title": "Threat Engineer in Threat Management",
-        "url": "https://careers.ing.com/en/job/amsterdam/threat-engineer-in-threat-management/3121/47226064128"
-      },
-      {
-        "title": "Fraud Management Product Expert - Requirements Management",
-        "url": "https://careers.ing.com/en/job/katowice/fraud-management-product-expert-requirements-management/3121/47825002944"
-      },
-      {
-        "title": "Customer Journey Expert | Global Fraud Process Management",
-        "url": "https://careers.ing.com/en/job/katowice/customer-journey-expert-global-fraud-process-management/3121/47825002816"
+        "url": "https://careers.ing.com/en/job/barcelona/gestor-comerc%c4%b1al-%c4%b1ndef%c4%b1n%c4%b1do-of-sabadell/3121/47829348736"
       }
     ]
   },
@@ -1217,20 +1200,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Actuarial Manager",
-        "url": "https://www.munichre.com/en/job/singapore/actuarial-manager/3342/47388592704"
+        "title": "Assistant Underwriter, Property",
+        "url": "https://www.munichre.com/en/job/dublin/assistant-underwriter-property/3342/47402333376"
       },
       {
-        "title": "From Campus to Career: Insurance Info Session with Munich Re",
-        "url": "https://www.munichre.com/en/job/princeton/from-campus-to-career-insurance-info-session-with-munich-re/3342/46203909568"
+        "title": "Underwriter, General and Construction Liability",
+        "url": "https://www.munichre.com/en/job/dublin/underwriter-general-and-construction-liability/3342/47402333312"
       },
       {
-        "title": "Senior Casualty Treaty Underwriter",
-        "url": "https://www.munichre.com/en/job/new-york/senior-casualty-treaty-underwriter/3342/46131830144"
+        "title": "Head of Surety Spain",
+        "url": "https://www.munichre.com/en/job/madrid/head-of-surety-spain/3342/46398207168"
       },
       {
-        "title": "Business Operations Co-ordinator",
-        "url": "https://www.munichre.com/en/job/birkenhead/business-operations-co-ordinator/3342/47452950400"
+        "title": "Head of Marine UW",
+        "url": "https://www.munichre.com/en/job/madrid/head-of-marine-uw/3342/47395790272"
       },
       {
         "title": "Find jobs",
@@ -1935,15 +1918,10 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/en/careers",
+    "career_page_url": "https://www.vinci.com/join-us",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Skip to main content",
-        "url": "https://www.vinci.com/en/careers"
-      }
-    ]
+    "jobs": []
   },
   {
     "name": "Vodafone",
@@ -2099,13 +2077,5 @@
         "url": "https://www.zf.com/mobile/en/careers/careers.html"
       }
     ]
-  },
-  {
-    "name": "Zurich Insurance Group",
-    "website": "https://www.zurich.com",
-    "career_page_url": "https://www.zurich.com/careers",
-    "country_of_origin": "Switzerland",
-    "source": "wikipedia",
-    "jobs": []
   }
 ]
