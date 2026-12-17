@@ -913,13 +913,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/de/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/de/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -995,6 +995,18 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Voice Customer Care Energic Adviser@ ING Bank",
+        "url": "https://careers.ing.com/en/job/bucharest/voice-customer-care-energic-adviser-ing-bank/3121/47829349440"
+      },
+      {
+        "title": "INTERNSHIP - IT Infrastructure, Cybersecurity & Project Management",
+        "url": "https://careers.ing.com/en/job/luxembourg/internship-it-infrastructure-cybersecurity-and-project-management/3121/47829349312"
+      },
+      {
+        "title": "GESTOR COMERCIAL INDEFINIDO OF. SABADELL",
+        "url": "https://careers.ing.com/en/job/barcelona/gestor-comercial-indefinido-of-sabadell/3121/47829348736"
+      },
+      {
         "title": "Internship Portfoliomanagement Business Banking",
         "url": "https://careers.ing.com/en/job/amsterdam/internship-portfoliomanagement-business-banking/3121/47825003328"
       },
@@ -1017,18 +1029,6 @@
       {
         "title": "Workday HCM Specialist",
         "url": "https://careers.ing.com/en/job/katowice/workday-hcm-specialist/3121/47825002688"
-      },
-      {
-        "title": "INTERNSHIP - Lending Specialist – Private Banking",
-        "url": "https://careers.ing.com/en/job/luxembourg/internship-lending-specialist-private-banking/3121/47825002560"
-      },
-      {
-        "title": "AI Risk & Model Risk Governance Expert",
-        "url": "https://careers.ing.com/en/job/istanbul/ai-risk-and-model-risk-governance-expert/3121/47825002368"
-      },
-      {
-        "title": "Expert Legal Advisor | Corporate Products (temporary 2 years) @ING Bank",
-        "url": "https://careers.ing.com/en/job/bucharest/expert-legal-advisor-corporate-products-temporary-2-years-ing-bank/3121/47226063424"
       }
     ]
   },
@@ -1217,20 +1217,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "From Campus to Career: Insurance Info Session with Munich Re",
+        "url": "https://www.munichre.com/en/job/princeton/from-campus-to-career-insurance-info-session-with-munich-re/3342/46203909568"
+      },
+      {
+        "title": "Senior Casualty Treaty Underwriter",
+        "url": "https://www.munichre.com/en/job/new-york/senior-casualty-treaty-underwriter/3342/46131830144"
+      },
+      {
         "title": "Business Operations Co-ordinator",
         "url": "https://www.munichre.com/en/job/birkenhead/business-operations-co-ordinator/3342/47452950400"
       },
       {
         "title": "Senior Claims Specialist",
         "url": "https://www.munichre.com/en/job/london/senior-claims-specialist/3342/46445979584"
-      },
-      {
-        "title": "Associate Delegated Authority Business Manager",
-        "url": "https://www.munichre.com/en/job/london/associate-delegated-authority-business-manager/3342/47819728576"
-      },
-      {
-        "title": "Head of Valuation",
-        "url": "https://www.munichre.com/en/job/new-york/head-of-valuation/3342/46115726976"
       },
       {
         "title": "Find jobs",
@@ -2069,6 +2069,51 @@
     "country_of_origin": "Sweden",
     "source": "wikipedia",
     "jobs": []
+  },
+  {
+    "name": "X5 Group",
+    "website": "http://x5.ru/en",
+    "career_page_url": "http://x5.ru/en/career",
+    "country_of_origin": "Russia",
+    "source": "wikipedia",
+    "jobs": [
+      {
+        "title": "Чижик",
+        "url": "http://x5.ru/vacancies?business_units=13"
+      },
+      {
+        "title": "Пятерочка",
+        "url": "http://x5.ru/vacancies?business_units=1"
+      },
+      {
+        "title": "Перекресток",
+        "url": "http://x5.ru/vacancies?business_units=2"
+      },
+      {
+        "title": "Смотреть все вакансии →",
+        "url": "http://x5.ru/vacancies"
+      },
+      {
+        "title": "Розничная торговля",
+        "url": "http://x5.ru/vacancies?vacancy_categories=магазиныидарксторы"
+      },
+      {
+        "title": "Логистика и РЦ",
+        "url": "http://x5.ru/vacancies?vacancy_categories=логистика,распределительныйцентр"
+      },
+      {
+        "title": "IT и разработка",
+        "url": "http://x5.ru/vacancies?vacancy_categories=it"
+      },
+      {
+        "title": "Офис",
+        "url": "http://x5.ru/vacancies?vacancy_categories=офис"
+      },
+      {
+        "title": "Доставка",
+        "url": "http://x5.ru/vacancies?vacancy_categories=курьеры"
+      }
+    ]
   },
   {
     "name": "ZF Friedrichshafen",
