@@ -913,13 +913,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/ge/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/ge/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -995,40 +995,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Compliance Framework & Policies Specialist @ING Hubs Romania",
+        "url": "https://careers.ing.com/en/job/bucharest/compliance-framework-and-policies-specialist-ing-hubs-romania/3121/45356777600"
+      },
+      {
+        "title": "Data Analyst - DE Brokerage and Custody",
+        "url": "https://careers.ing.com/en/job/makati-city/data-analyst-de-brokerage-and-custody/3121/47867636544"
+      },
+      {
         "title": "Product Owner for Savings",
         "url": "https://careers.ing.com/en/job/amsterdam/product-owner-for-savings/3121/47856244864"
       },
       {
-        "title": "Market Intelligence Internship",
-        "url": "https://careers.ing.com/en/job/brussels/market-intelligence-internship/3121/47852039872"
+        "title": "Staż z lwem w obszarze analizy danych",
+        "url": "https://careers.ing.com/en/job/katowice/staz-z-lwem-w-obszarze-analizy-danych/3121/47792745664"
       },
       {
-        "title": "IT Business Analyst @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/it-business-analyst-ing-hubs-romania/3121/45426024576"
+        "title": "Senior Specialist - Data Analyst",
+        "url": "https://careers.ing.com/en/job/katowice/senior-specialist-data-analyst/3121/47792745536"
       },
       {
-        "title": "Private Banker Entrepreneurs & Executives - Kortrijk",
-        "url": "https://careers.ing.com/en/job/kortrijk/private-banker-entrepreneurs-and-executives-kortrijk/3121/47852039744"
+        "title": "Staż z Lwem w Centrum Bankowości Biznesowej",
+        "url": "https://careers.ing.com/en/job/katowice/staz-z-lwem-w-centrum-bankowosci-biznesowej/3121/47770959552"
       },
       {
-        "title": "IT Area Lead III - Business Lending",
-        "url": "https://careers.ing.com/en/job/amsterdam/it-area-lead-iii-business-lending/3121/47852039680"
+        "title": "Principal Devops Engineer",
+        "url": "https://careers.ing.com/en/job/katowice/principal-devops-engineer/3121/47568114816"
       },
       {
-        "title": "Product Owner – Operational Excellence | Collections",
-        "url": "https://careers.ing.com/en/job/amsterdam/product-owner-operational-excellence-collections/3121/47852039616"
+        "title": "Doradca Klienta Biznesowego (k/m)",
+        "url": "https://careers.ing.com/en/job/katowice/doradca-klienta-biznesowego-k-m/3121/47485032192"
       },
       {
-        "title": "Transaction Monitoring & Screening Intern",
-        "url": "https://careers.ing.com/en/job/brussels/transaction-monitoring-and-screening-intern/3121/47852039424"
-      },
-      {
-        "title": "Private Banker",
-        "url": "https://careers.ing.com/en/job/venlo/private-banker/3121/45314692160"
-      },
-      {
-        "title": "IT Area Lead - Core FRIDA",
-        "url": "https://careers.ing.com/en/job/amsterdam/it-area-lead-core-frida/3121/47819169728"
+        "title": "Ekspert - Ryzyko Operacyjne (k/m)",
+        "url": "https://careers.ing.com/en/job/katowice/ekspert-ryzyko-operacyjne-k-m/3121/47365168640"
       }
     ]
   },
@@ -1217,20 +1217,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Field Risk Inspector Trainee",
-        "url": "https://www.munichre.com/en/job/toronto/field-risk-inspector-trainee/3342/47797534080"
+        "title": "Compliance Analyst",
+        "url": "https://www.munichre.com/en/job/malta/compliance-analyst/3342/47867937856"
       },
       {
-        "title": "Advisor Senior, Offshore",
-        "url": "https://www.munichre.com/en/job/houston/advisor-senior-offshore/3342/35012359808"
+        "title": "Intern Consultant AI Governance & Strategy (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/intern-consultant-ai-governance-and-strategy-m-f-d/3342/41632975104"
       },
       {
-        "title": "Advisor Upstream LNG",
-        "url": "https://www.munichre.com/en/job/houston/advisor-upstream-lng/3342/47855430336"
+        "title": "Senior DA Pricing & Analytics Manager",
+        "url": "https://www.munichre.com/en/job/london/senior-da-pricing-and-analytics-manager/3342/43477016704"
       },
       {
-        "title": "Senior Technical Architect - Digital & AI",
-        "url": "https://www.munichre.com/en/job/toronto/senior-technical-architect-digital-and-ai/3342/47855430272"
+        "title": "Internship in Data and AI Strategy and Portfolio (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/internship-in-data-and-ai-strategy-and-portfolio-m-f-d/3342/47845150976"
       },
       {
         "title": "Find jobs",
@@ -1842,15 +1842,10 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/en/careers",
+    "career_page_url": "https://www.vinci.com/join-us",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Skip to main content",
-        "url": "https://www.vinci.com/en/careers"
-      }
-    ]
+    "jobs": []
   },
   {
     "name": "Vodafone",
@@ -1981,6 +1976,51 @@
     "country_of_origin": "Sweden",
     "source": "wikipedia",
     "jobs": []
+  },
+  {
+    "name": "X5 Group",
+    "website": "http://x5.ru/en",
+    "career_page_url": "http://x5.ru/en/career",
+    "country_of_origin": "Russia",
+    "source": "wikipedia",
+    "jobs": [
+      {
+        "title": "Чижик",
+        "url": "http://x5.ru/vacancies?business_units=13"
+      },
+      {
+        "title": "Пятерочка",
+        "url": "http://x5.ru/vacancies?business_units=1"
+      },
+      {
+        "title": "Перекресток",
+        "url": "http://x5.ru/vacancies?business_units=2"
+      },
+      {
+        "title": "Смотреть все вакансии →",
+        "url": "http://x5.ru/vacancies"
+      },
+      {
+        "title": "Розничная торговля",
+        "url": "http://x5.ru/vacancies?vacancy_categories=магазиныидарксторы"
+      },
+      {
+        "title": "Логистика и РЦ",
+        "url": "http://x5.ru/vacancies?vacancy_categories=логистика,распределительныйцентр"
+      },
+      {
+        "title": "IT и разработка",
+        "url": "http://x5.ru/vacancies?vacancy_categories=it"
+      },
+      {
+        "title": "Офис",
+        "url": "http://x5.ru/vacancies?vacancy_categories=офис"
+      },
+      {
+        "title": "Доставка",
+        "url": "http://x5.ru/vacancies?vacancy_categories=курьеры"
+      }
+    ]
   },
   {
     "name": "ZF Friedrichshafen",
