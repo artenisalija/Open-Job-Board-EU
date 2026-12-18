@@ -913,13 +913,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/ch/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/ch/en/talent/life-at-inditex"
       }
     ]
   },
@@ -995,40 +995,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Product Owner for Savings",
+        "url": "https://careers.ing.com/en/job/amsterdam/product-owner-for-savings/3121/47856244864"
+      },
+      {
+        "title": "Market Intelligence Internship",
+        "url": "https://careers.ing.com/en/job/brussels/market-intelligence-internship/3121/47852039872"
+      },
+      {
+        "title": "IT Business Analyst @ING Hubs Romania",
+        "url": "https://careers.ing.com/en/job/bucharest/it-business-analyst-ing-hubs-romania/3121/45426024576"
+      },
+      {
+        "title": "Private Banker Entrepreneurs & Executives - Kortrijk",
+        "url": "https://careers.ing.com/en/job/kortrijk/private-banker-entrepreneurs-and-executives-kortrijk/3121/47852039744"
+      },
+      {
+        "title": "IT Area Lead III - Business Lending",
+        "url": "https://careers.ing.com/en/job/amsterdam/it-area-lead-iii-business-lending/3121/47852039680"
+      },
+      {
+        "title": "Product Owner – Operational Excellence | Collections",
+        "url": "https://careers.ing.com/en/job/amsterdam/product-owner-operational-excellence-collections/3121/47852039616"
+      },
+      {
+        "title": "Transaction Monitoring & Screening Intern",
+        "url": "https://careers.ing.com/en/job/brussels/transaction-monitoring-and-screening-intern/3121/47852039424"
+      },
+      {
+        "title": "Private Banker",
+        "url": "https://careers.ing.com/en/job/venlo/private-banker/3121/45314692160"
+      },
+      {
         "title": "IT Area Lead - Core FRIDA",
         "url": "https://careers.ing.com/en/job/amsterdam/it-area-lead-core-frida/3121/47819169728"
-      },
-      {
-        "title": "Internship: AI adoption consultant",
-        "url": "https://careers.ing.com/en/job/amsterdam/internship-ai-adoption-consultant/3121/47846552064"
-      },
-      {
-        "title": "Intern Blik Vooruit program ING NL",
-        "url": "https://careers.ing.com/en/job/amsterdam/intern-blik-vooruit-program-ing-nl/3121/47846551872"
-      },
-      {
-        "title": "Senior Frontend Engineer",
-        "url": "https://careers.ing.com/en/job/makati-city/senior-frontend-engineer/3121/47846551616"
-      },
-      {
-        "title": "Service Management Expert",
-        "url": "https://careers.ing.com/en/job/katowice/service-management-expert/3121/46000071744"
-      },
-      {
-        "title": "Senior Researcher (m/w/d)",
-        "url": "https://careers.ing.com/en/job/frankfurt-am-main/senior-researcher-m-w-d/3121/45574994816"
-      },
-      {
-        "title": "Internship - Global Capital Markets",
-        "url": "https://careers.ing.com/en/job/amsterdam/internship-global-capital-markets/3121/47764892032"
-      },
-      {
-        "title": "Internship CoE Pricing Mortgages NL",
-        "url": "https://careers.ing.com/en/job/amsterdam/internship-coe-pricing-mortgages-nl/3121/47687431808"
-      },
-      {
-        "title": "Cloud Data Engineer",
-        "url": "https://careers.ing.com/en/job/makati-city/cloud-data-engineer/3121/47840644288"
       }
     ]
   },
@@ -1217,20 +1217,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Complaints Team Leader",
-        "url": "https://www.munichre.com/en/job/birkenhead/complaints-team-leader/3342/47255531648"
+        "title": "Field Risk Inspector Trainee",
+        "url": "https://www.munichre.com/en/job/toronto/field-risk-inspector-trainee/3342/47797534080"
       },
       {
-        "title": "Senior Casualty Treaty Underwriter",
-        "url": "https://www.munichre.com/en/job/new-york/senior-casualty-treaty-underwriter/3342/46131830144"
+        "title": "Advisor Senior, Offshore",
+        "url": "https://www.munichre.com/en/job/houston/advisor-senior-offshore/3342/35012359808"
       },
       {
-        "title": "Senior IT Risk Officer",
-        "url": "https://www.munichre.com/en/job/toronto/senior-it-risk-officer/3342/47487018240"
+        "title": "Advisor Upstream LNG",
+        "url": "https://www.munichre.com/en/job/houston/advisor-upstream-lng/3342/47855430336"
       },
       {
-        "title": "Senior Claims Specialist",
-        "url": "https://www.munichre.com/en/job/london/senior-claims-specialist/3342/46445979584"
+        "title": "Senior Technical Architect - Digital & AI",
+        "url": "https://www.munichre.com/en/job/toronto/senior-technical-architect-digital-and-ai/3342/47855430272"
       },
       {
         "title": "Find jobs",
@@ -1750,6 +1750,18 @@
       {
         "title": "Data and Technology",
         "url": "https://www.swissre.com/careers/it-careers.html"
+      },
+      {
+        "title": "Read More about: Meet Tammy, IP Counsel, contributing to Swiss Re's success and building the resilience through collaboration.",
+        "url": "https://www.swissre.com/dam/jcr:a1b15b75-9958-4536-991d-9e1db50b3bee/2026-12-sr-careers-storiesofresilience-tammy.4d753875e9b0e528cba67663dee9d84d.mp4"
+      },
+      {
+        "title": "Read More about: See how Andreas, Senior Claims & Key Case Expert, is helping clients navigate challenges and build resilience.",
+        "url": "https://www.swissre.com/dam/jcr:ce833382-57a7-4561-a3f0-93510caf7cf5/2026-12-sr-careers-storiesofresilience-andreas.1bc735c23df8bced6ef261de80b54fa3.mp4"
+      },
+      {
+        "title": "Read More about: Watch how Iga, Senior Finance Transformation Manager, is driving transformation and shaping the future at Swiss Re.",
+        "url": "https://www.swissre.com/dam/jcr:d2212d2c-10ab-42ae-ad7e-b48a431f0840/2026-12-sr-careers-storiesofresilience-ida.6e67a0af02429bb955ffa704df824cfb.mp4"
       }
     ]
   },
@@ -1964,6 +1976,51 @@
     "country_of_origin": "Sweden",
     "source": "wikipedia",
     "jobs": []
+  },
+  {
+    "name": "X5 Group",
+    "website": "http://x5.ru/en",
+    "career_page_url": "http://x5.ru/en/career",
+    "country_of_origin": "Russia",
+    "source": "wikipedia",
+    "jobs": [
+      {
+        "title": "Чижик",
+        "url": "http://x5.ru/vacancies?business_units=13"
+      },
+      {
+        "title": "Пятерочка",
+        "url": "http://x5.ru/vacancies?business_units=1"
+      },
+      {
+        "title": "Перекресток",
+        "url": "http://x5.ru/vacancies?business_units=2"
+      },
+      {
+        "title": "Смотреть все вакансии →",
+        "url": "http://x5.ru/vacancies"
+      },
+      {
+        "title": "Розничная торговля",
+        "url": "http://x5.ru/vacancies?vacancy_categories=магазиныидарксторы"
+      },
+      {
+        "title": "Логистика и РЦ",
+        "url": "http://x5.ru/vacancies?vacancy_categories=логистика,распределительныйцентр"
+      },
+      {
+        "title": "IT и разработка",
+        "url": "http://x5.ru/vacancies?vacancy_categories=it"
+      },
+      {
+        "title": "Офис",
+        "url": "http://x5.ru/vacancies?vacancy_categories=офис"
+      },
+      {
+        "title": "Доставка",
+        "url": "http://x5.ru/vacancies?vacancy_categories=курьеры"
+      }
+    ]
   },
   {
     "name": "ZF Friedrichshafen",
