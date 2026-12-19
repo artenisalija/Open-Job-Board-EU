@@ -447,19 +447,6 @@
     "jobs": []
   },
   {
-    "name": "Edeka",
-    "website": "https://www.edeka.de",
-    "career_page_url": "https://www.edeka.de/jobs",
-    "country_of_origin": "Germany",
-    "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Zum Hauptinhalt springen",
-        "url": "https://www.edeka.de/jobs"
-      }
-    ]
-  },
-  {
     "name": "Enel",
     "website": "https://www.enel.com",
     "career_page_url": "https://www.enel.com/careers/culture",
