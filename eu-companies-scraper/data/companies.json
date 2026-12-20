@@ -1827,6 +1827,14 @@
     ]
   },
   {
+    "name": "Vinci",
+    "website": "https://www.vinci.com",
+    "career_page_url": "https://www.vinci.com/join-us",
+    "country_of_origin": "France",
+    "source": "wikipedia",
+    "jobs": []
+  },
+  {
     "name": "Vodafone",
     "website": "https://vodafone.com",
     "career_page_url": "https://careers.vodafone.com",
