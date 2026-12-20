@@ -447,6 +447,19 @@
     "jobs": []
   },
   {
+    "name": "Edeka",
+    "website": "https://www.edeka.de",
+    "career_page_url": "https://www.edeka.de/jobs",
+    "country_of_origin": "Germany",
+    "source": "wikipedia",
+    "jobs": [
+      {
+        "title": "Zum Hauptinhalt springen",
+        "url": "https://www.edeka.de/jobs"
+      }
+    ]
+  },
+  {
     "name": "Enel",
     "website": "https://www.enel.com",
     "career_page_url": "https://www.enel.com/careers/culture",
@@ -1812,14 +1825,6 @@
         "url": "https://www.ubs.com/global/en/careers/about-us/employer-awards.html"
       }
     ]
-  },
-  {
-    "name": "Vinci",
-    "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/join-us",
-    "country_of_origin": "France",
-    "source": "wikipedia",
-    "jobs": []
   },
   {
     "name": "Vodafone",
