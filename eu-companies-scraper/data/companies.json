@@ -900,13 +900,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/it/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/it/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1204,6 +1204,10 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Senior Surety Underwriter Germany (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/frankfurt-am-main/senior-surety-underwriter-germany-m-f-d/3342/47683742528"
+      },
+      {
         "title": "Management Liability Underwriter",
         "url": "https://www.munichre.com/en/job/chicago/management-liability-underwriter/3342/46972031104"
       },
@@ -1214,10 +1218,6 @@
       {
         "title": "E&S Casualty Underwriter, AVP",
         "url": "https://www.munichre.com/en/job/chicago/e-and-s-casualty-underwriter-avp/3342/45069185152"
-      },
-      {
-        "title": "Authorized Nuclear Inservice Inspector - Quincy, IL",
-        "url": "https://www.munichre.com/en/job/quincy/authorized-nuclear-inservice-inspector-quincy-il/3342/47054341760"
       },
       {
         "title": "Find jobs",
@@ -1961,6 +1961,14 @@
     "website": "https://volvogroup.com",
     "career_page_url": "https://volvogroup.com/careers",
     "country_of_origin": "Sweden",
+    "source": "wikipedia",
+    "jobs": []
+  },
+  {
+    "name": "X5 Group",
+    "website": "http://x5.ru/en",
+    "career_page_url": "http://x5.ru/en/career",
+    "country_of_origin": "Russia",
     "source": "wikipedia",
     "jobs": []
   },
