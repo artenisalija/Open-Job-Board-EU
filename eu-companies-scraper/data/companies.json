@@ -971,7 +971,7 @@
       },
       {
         "title": "Italiano Italian",
-        "url": "https://careers.ing.com/it"
+        "url": "https://careers.ing.com/it/lavori-di-ricerca"
       },
       {
         "title": "Română Romanian",
@@ -983,11 +983,11 @@
       },
       {
         "title": "Intern for Client Services UK team",
-        "url": "https://careers.ing.com/en/job/slovakia/%c4%b1ntern-for-client-services-uk-team/3121/47885142400"
+        "url": "https://careers.ing.com/en/job/slovakia/intern-for-client-services-uk-team/3121/47885142400"
       },
       {
         "title": "MSc Internship Financial Markets | Quantitative Analytics",
-        "url": "https://careers.ing.com/en/job/amsterdam/msc-%c4%b1nternship-financial-markets-quantitative-analytics/3121/47885142272"
+        "url": "https://careers.ing.com/en/job/amsterdam/msc-internship-financial-markets-quantitative-analytics/3121/47885142272"
       },
       {
         "title": "Consultant Business Development (w/m/d)",
@@ -995,7 +995,7 @@
       },
       {
         "title": "FEC &I Internship",
-        "url": "https://careers.ing.com/en/job/brussels/fec-and-%c4%b1-%c4%b1nternship/3121/47880263680"
+        "url": "https://careers.ing.com/en/job/brussels/fec-and-i-internship/3121/47880263680"
       },
       {
         "title": "Starszy Doradca Klienta Korporacyjnego (k/m)",
@@ -1015,7 +1015,7 @@
       },
       {
         "title": "Agentic automation & AI Consultant",
-        "url": "https://careers.ing.com/en/job/amsterdam/agentic-automation-and-a%c4%b1-consultant/3121/42373877568"
+        "url": "https://careers.ing.com/en/job/amsterdam/agentic-automation-and-ai-consultant/3121/42373877568"
       }
     ]
   },
@@ -1970,44 +1970,7 @@
     "career_page_url": "http://x5.ru/en/career",
     "country_of_origin": "Russia",
     "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Чижик",
-        "url": "http://x5.ru/vacancies?business_units=13"
-      },
-      {
-        "title": "Пятерочка",
-        "url": "http://x5.ru/vacancies?business_units=1"
-      },
-      {
-        "title": "Перекресток",
-        "url": "http://x5.ru/vacancies?business_units=2"
-      },
-      {
-        "title": "Смотреть все вакансии →",
-        "url": "http://x5.ru/vacancies"
-      },
-      {
-        "title": "Розничная торговля",
-        "url": "http://x5.ru/vacancies?vacancy_categories=магазиныидарксторы"
-      },
-      {
-        "title": "Логистика и РЦ",
-        "url": "http://x5.ru/vacancies?vacancy_categories=логистика,распределительныйцентр"
-      },
-      {
-        "title": "IT и разработка",
-        "url": "http://x5.ru/vacancies?vacancy_categories=it"
-      },
-      {
-        "title": "Офис",
-        "url": "http://x5.ru/vacancies?vacancy_categories=офис"
-      },
-      {
-        "title": "Доставка",
-        "url": "http://x5.ru/vacancies?vacancy_categories=курьеры"
-      }
-    ]
+    "jobs": []
   },
   {
     "name": "ZF Friedrichshafen",
