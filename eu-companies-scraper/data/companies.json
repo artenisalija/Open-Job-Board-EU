@@ -134,20 +134,12 @@
         "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/jobs?q=%27certifying+staff%27+OR+%27LMA%27+OR+%27TMA%27"
       },
       {
-        "title": "Principal Stress Engineer Wichita, KS or Mobile, AL (USA) 06 October 2026",
-        "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Wichita-KS/Principal-Stress-Engineer_JR10447399-1?workerSubType=f5811cef9cb501a69768a71d470a6d15&locationCountry=bc33aa3152ec42d4995f4791a106ed09"
-      },
-      {
         "title": "Training Product Support Engineer Bangalore, India 06 October 2026",
         "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/Training-Product-Support-Engineer_JR10446378?workerSubType=f5811cef9cb501a69768a71d470a6d15&locationCountry=c4f78be1a8f14da0ab49ce1162348a5e"
       },
       {
         "title": "Optical Architect (d/f/m) for Optical Instruments Munich or Immenstaad am Bodensee, Germany 06 October 2026",
         "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Mnchen-Area/Optical-Architect--d-f-m--for-Optical-Instruments_JR10430570-1?workerSubType=f5811cef9cb501a69768a71d470a6d15&locationCountry=dcc5b7608d8644b3a93716604e78e995"
-      },
-      {
-        "title": "Finance Controlling Manager Kinston, NC 25 November 2026",
-        "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Kinston-NC/Finance-Controlling-Manager_JR10405895-1?locationCountry=bc33aa3152ec42d4995f4791a106ed09"
       },
       {
         "title": "Data Scientist Lisbon OR Coimbra, Portugal 25 November 2026",
@@ -196,6 +188,14 @@
       {
         "title": "Jumpstart your career",
         "url": "https://airbus.com/en/careers/students-and-graduates"
+      },
+      {
+        "title": "Explore our professions",
+        "url": "https://airbus.com/en/careers/professionals"
+      },
+      {
+        "title": "Explore our locations",
+        "url": "https://airbus.com/en/careers/life-at-airbus/working-here"
       }
     ]
   },
@@ -254,6 +254,19 @@
       {
         "title": "Careers hub",
         "url": "http://home.barclays/careers"
+      }
+    ]
+  },
+  {
+    "name": "BASF",
+    "website": "http://basf.com",
+    "career_page_url": "http://basf.com/global/en",
+    "country_of_origin": "Germany",
+    "source": "wikipedia",
+    "jobs": [
+      {
+        "title": "Careers at BASF",
+        "url": "http://basf.com/global/en"
       }
     ]
   },
@@ -982,40 +995,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
-        "title": "Intern for Client Services UK team",
-        "url": "https://careers.ing.com/en/job/slovakia/intern-for-client-services-uk-team/3121/47885142400"
+        "title": "Senior MSSQL Developer",
+        "url": "https://careers.ing.com/en/job/warsaw/senior-mssql-developer/3121/47955422272"
       },
       {
-        "title": "MSc Internship Financial Markets | Quantitative Analytics",
-        "url": "https://careers.ing.com/en/job/amsterdam/msc-internship-financial-markets-quantitative-analytics/3121/47885142272"
+        "title": "Technology Risk Manager",
+        "url": "https://careers.ing.com/en/job/sydney/technology-risk-manager/3121/47950353792"
       },
       {
-        "title": "Consultant Business Development (w/m/d)",
-        "url": "https://careers.ing.com/en/job/frankfurt-am-main/consultant-business-development-w-m-d/3121/47880263744"
+        "title": "Analyst",
+        "url": "https://careers.ing.com/en/job/makati-city/analyst/3121/47950353728"
       },
       {
-        "title": "FEC &I Internship",
-        "url": "https://careers.ing.com/en/job/brussels/fec-and-i-internship/3121/47880263680"
+        "title": "Senior Analyst",
+        "url": "https://careers.ing.com/en/job/makati-city/senior-analyst/3121/47950353664"
       },
       {
-        "title": "Starszy Doradca Klienta Korporacyjnego (k/m)",
-        "url": "https://careers.ing.com/en/job/warsaw/starszy-doradca-klienta-korporacyjnego-k-m/3121/47880263616"
+        "title": "Project Manager - Risk",
+        "url": "https://careers.ing.com/en/job/sydney/project-manager-risk/3121/47950353600"
       },
       {
-        "title": "Stagiaire Leveraged Finance H/F/X",
-        "url": "https://careers.ing.com/en/job/paris/stagiaire-leveraged-finance-h-f-x/3121/44835281664"
+        "title": "LMI - Senior Analyst",
+        "url": "https://careers.ing.com/en/job/makati-city/lmi-senior-analyst/3121/47950353536"
       },
       {
-        "title": "Młodszy Specjalista - Wsparcie Biznesu (k/m)",
-        "url": "https://careers.ing.com/en/job/katowice/m%c5%82odszy-specjalista-wsparcie-biznesu-k-m/3121/47880263488"
+        "title": "Lending NY - Senior Analyst",
+        "url": "https://careers.ing.com/en/job/city-of-taguig/lending-ny-senior-analyst/3121/47950353472"
       },
       {
-        "title": "Staż z Lwem w Zespole HR Controlling",
-        "url": "https://careers.ing.com/en/job/katowice/staz-z-lwem-w-zespole-hr-controlling/3121/47880263296"
+        "title": "Senior Analyst",
+        "url": "https://careers.ing.com/en/job/city-of-taguig/senior-analyst/3121/47422471488"
       },
       {
-        "title": "Agentic automation & AI Consultant",
-        "url": "https://careers.ing.com/en/job/amsterdam/agentic-automation-and-ai-consultant/3121/42373877568"
+        "title": "Product Owner - TFS",
+        "url": "https://careers.ing.com/en/job/makati-city/product-owner-tfs/3121/46616432512"
       }
     ]
   },
@@ -1204,20 +1217,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Senior Surety Underwriter Germany (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/frankfurt-am-main/senior-surety-underwriter-germany-m-f-d/3342/47683742528"
+        "title": "Product Manager",
+        "url": "https://www.munichre.com/en/job/london/product-manager/3342/46414206720"
       },
       {
-        "title": "Management Liability Underwriter",
-        "url": "https://www.munichre.com/en/job/chicago/management-liability-underwriter/3342/46972031104"
+        "title": "Underwriting Assistant (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/frankfurt-am-main/underwriting-assistant-m-f-d/3342/46269279232"
       },
       {
-        "title": "Business Operations Intern",
-        "url": "https://www.munichre.com/en/job/hartford/business-operations-intern/3342/47886381504"
+        "title": "Praktikant Tax Technology, Data Analytics & AI (m/w/d)*",
+        "url": "https://www.munichre.com/en/job/munich/praktikant-tax-technology-data-analytics-and-ai-m-w-d/3342/47957753600"
       },
       {
-        "title": "E&S Casualty Underwriter, AVP",
-        "url": "https://www.munichre.com/en/job/chicago/e-and-s-casualty-underwriter-avp/3342/45069185152"
+        "title": "Senior Catastrophe Risk Analyst, Non-Nat Cat",
+        "url": "https://www.munichre.com/en/job/london/senior-catastrophe-risk-analyst-non-nat-cat/3342/47815756032"
       },
       {
         "title": "Find jobs",
@@ -1677,12 +1690,16 @@
   {
     "name": "Stellantis",
     "website": "https://www.stellantis.com",
-    "career_page_url": "https://www.stellantis.com/en/careers",
+    "career_page_url": "https://www.stellantis.com/content/stellantis-corporate/sites/en/careers",
     "country_of_origin": "Netherlands",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "Skip to main content",
+        "url": "https://www.stellantis.com/content/stellantis-corporate/sites/en/careers"
+      },
+      {
+        "title": "EN",
         "url": "https://www.stellantis.com/en/careers"
       },
       {
@@ -1961,14 +1978,6 @@
     "website": "https://volvogroup.com",
     "career_page_url": "https://volvogroup.com/careers",
     "country_of_origin": "Sweden",
-    "source": "wikipedia",
-    "jobs": []
-  },
-  {
-    "name": "X5 Group",
-    "website": "http://x5.ru/en",
-    "career_page_url": "http://x5.ru/en/career",
-    "country_of_origin": "Russia",
     "source": "wikipedia",
     "jobs": []
   },
