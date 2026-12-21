@@ -126,6 +126,26 @@
         "url": "https://airbus.com/en/careers/professionals/manufacturing-quality-careers"
       },
       {
+        "title": "Optical Instruments Performance Engineer Munich, Germany 21 December 2026",
+        "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Mnchen-Area/Optical-Instruments-Performance-Engineer--d-f-m-_JR10454124-1"
+      },
+      {
+        "title": "Nacelle Stress Integration Specialist Krakow, Poland 21 December 2026",
+        "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Krakow/Nacelle-Stress-Integration-Specialist-f-m_JR10450686?locationCountry=131d5ac7e3ee4d7b962bdc96e498e412"
+      },
+      {
+        "title": "Supply Chain Quality Manager Mexico City, Mexico 15 December 2026",
+        "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Ciudad-de-Mexico/Supply-Chain-Quality-Manager--Cabin_JR10465750-1?locationCountry=e2adff9272454660ac4fdb56fc70bb51"
+      },
+      {
+        "title": "Airline Marketing Manager Singapore 16 December 2026",
+        "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Singapore-Area/Airline-Marketing-Manager_JR10434505-1?locationCountry=80938777cac5440fab50d729f9634969"
+      },
+      {
+        "title": "SATCOM Antenna System and RF Engineer Rome, Italy 10 December 2026",
+        "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Roma-Space/SATCOM-Antenna-System-and-RF-Engineer_JR10465112?locationCountry=8cd04a563fd94da7b06857a79faaf815"
+      },
+      {
         "title": "Safety & Reliability Engineer Bristol 20 October 2026",
         "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bristol-Area/Safety---Reliability-Engineer_JR10451843?workerSubType=f5811cef9cb501a69768a71d470a6d15&locationCountry=29247e57dbaf46fb855b224e03170bc7"
       },
@@ -176,26 +196,6 @@
       {
         "title": "Quality Inspector Grand Prairie, TX 17 November 2026",
         "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Grand-Prairie-TX/Quality-Inspector-B--2nd-Shift_JR10454164?locationCountry=bc33aa3152ec42d4995f4791a106ed09"
-      },
-      {
-        "title": "Simulation Modelling Engineer Bangalore, India 25 November 2026",
-        "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/Simulation-Modelling-Engineer_JR10461172?workerSubType=f5811cef9cb501a69768a71d470a6d15&locationCountry=c4f78be1a8f14da0ab49ce1162348a5e"
-      },
-      {
-        "title": "Browse all jobs",
-        "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus"
-      },
-      {
-        "title": "Jumpstart your career",
-        "url": "https://airbus.com/en/careers/students-and-graduates"
-      },
-      {
-        "title": "Explore our professions",
-        "url": "https://airbus.com/en/careers/professionals"
-      },
-      {
-        "title": "Explore our locations",
-        "url": "https://airbus.com/en/careers/life-at-airbus/working-here"
       }
     ]
   },
@@ -913,13 +913,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex"
       }
     ]
   },
@@ -995,40 +995,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Unisys Internship-1",
+        "url": "https://careers.ing.com/en/job/brussels/unisys-internship-1/3121/47961593984"
+      },
+      {
+        "title": "Specjalista w obszarze bankowości detalicznej (k/m)",
+        "url": "https://careers.ing.com/en/job/lubin/specjalista-w-obszarze-bankowosci-detalicznej-k-m/3121/47787975040"
+      },
+      {
+        "title": "Senior Integrator",
+        "url": "https://careers.ing.com/en/job/katowice/senior-integrator/3121/47961592576"
+      },
+      {
+        "title": "Praktikant Transaction Service Sales – Wholesale Banking (w/m/d)",
+        "url": "https://careers.ing.com/en/job/frankfurt-am-main/praktikant-transaction-service-sales-wholesale-banking-w-m-d/3121/43201372352"
+      },
+      {
+        "title": "Account Manager - Wholesale Banking",
+        "url": "https://careers.ing.com/en/job/luxembourg/account-manager-wholesale-banking/3121/47961590656"
+      },
+      {
+        "title": "Internship - Mechanical Engineering - AI-Ready Data Centre Cooling",
+        "url": "https://careers.ing.com/en/job/rotterdam/internship-mechanical-engineering-ai-ready-data-centre-cooling/3121/47961590528"
+      },
+      {
+        "title": "Change & Growth Consultant",
+        "url": "https://careers.ing.com/en/job/amsterdam/change-and-growth-consultant/3121/47961589312"
+      },
+      {
         "title": "Senior MSSQL Developer",
         "url": "https://careers.ing.com/en/job/warsaw/senior-mssql-developer/3121/47955422272"
       },
       {
         "title": "Technology Risk Manager",
         "url": "https://careers.ing.com/en/job/sydney/technology-risk-manager/3121/47950353792"
-      },
-      {
-        "title": "Analyst",
-        "url": "https://careers.ing.com/en/job/makati-city/analyst/3121/47950353728"
-      },
-      {
-        "title": "Senior Analyst",
-        "url": "https://careers.ing.com/en/job/makati-city/senior-analyst/3121/47950353664"
-      },
-      {
-        "title": "Project Manager - Risk",
-        "url": "https://careers.ing.com/en/job/sydney/project-manager-risk/3121/47950353600"
-      },
-      {
-        "title": "LMI - Senior Analyst",
-        "url": "https://careers.ing.com/en/job/makati-city/lmi-senior-analyst/3121/47950353536"
-      },
-      {
-        "title": "Lending NY - Senior Analyst",
-        "url": "https://careers.ing.com/en/job/city-of-taguig/lending-ny-senior-analyst/3121/47950353472"
-      },
-      {
-        "title": "Senior Analyst",
-        "url": "https://careers.ing.com/en/job/city-of-taguig/senior-analyst/3121/47422471488"
-      },
-      {
-        "title": "Product Owner - TFS",
-        "url": "https://careers.ing.com/en/job/makati-city/product-owner-tfs/3121/46616432512"
       }
     ]
   },
@@ -1217,20 +1217,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Product Manager",
-        "url": "https://www.munichre.com/en/job/london/product-manager/3342/46414206720"
+        "title": "Data Business Analyst",
+        "url": "https://www.munichre.com/en/job/london/data-business-analyst/3342/46426175168"
       },
       {
-        "title": "Underwriting Assistant (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/frankfurt-am-main/underwriting-assistant-m-f-d/3342/46269279232"
+        "title": "E&S Casualty Underwriter, AVP",
+        "url": "https://www.munichre.com/en/job/new-york/e-and-s-casualty-underwriter-avp/3342/45069185408"
       },
       {
-        "title": "Praktikant Tax Technology, Data Analytics & AI (m/w/d)*",
-        "url": "https://www.munichre.com/en/job/munich/praktikant-tax-technology-data-analytics-and-ai-m-w-d/3342/47957753600"
+        "title": "E&S Casualty Underwriter, AVP",
+        "url": "https://www.munichre.com/en/job/chicago/e-and-s-casualty-underwriter-avp/3342/45069185152"
       },
       {
-        "title": "Senior Catastrophe Risk Analyst, Non-Nat Cat",
-        "url": "https://www.munichre.com/en/job/london/senior-catastrophe-risk-analyst-non-nat-cat/3342/47815756032"
+        "title": "Senior Actuarial Associate, North America Model Development",
+        "url": "https://www.munichre.com/en/job/toronto/senior-actuarial-associate-north-america-model-development/3342/44719802240"
       },
       {
         "title": "Find jobs",
@@ -1980,6 +1980,51 @@
     "country_of_origin": "Sweden",
     "source": "wikipedia",
     "jobs": []
+  },
+  {
+    "name": "X5 Group",
+    "website": "http://x5.ru/en",
+    "career_page_url": "http://x5.ru/en/career",
+    "country_of_origin": "Russia",
+    "source": "wikipedia",
+    "jobs": [
+      {
+        "title": "Чижик",
+        "url": "http://x5.ru/vacancies?business_units=13"
+      },
+      {
+        "title": "Пятерочка",
+        "url": "http://x5.ru/vacancies?business_units=1"
+      },
+      {
+        "title": "Перекресток",
+        "url": "http://x5.ru/vacancies?business_units=2"
+      },
+      {
+        "title": "Смотреть все вакансии →",
+        "url": "http://x5.ru/vacancies"
+      },
+      {
+        "title": "Розничная торговля",
+        "url": "http://x5.ru/vacancies?vacancy_categories=магазиныидарксторы"
+      },
+      {
+        "title": "Логистика и РЦ",
+        "url": "http://x5.ru/vacancies?vacancy_categories=логистика,распределительныйцентр"
+      },
+      {
+        "title": "IT и разработка",
+        "url": "http://x5.ru/vacancies?vacancy_categories=it"
+      },
+      {
+        "title": "Офис",
+        "url": "http://x5.ru/vacancies?vacancy_categories=офис"
+      },
+      {
+        "title": "Доставка",
+        "url": "http://x5.ru/vacancies?vacancy_categories=курьеры"
+      }
+    ]
   },
   {
     "name": "ZF Friedrichshafen",
