@@ -913,13 +913,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/tr/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/tr/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1217,20 +1217,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Facultative Property Senior Underwriter",
+        "url": "https://www.munichre.com/en/job/new-york/facultative-property-senior-underwriter/3342/46133629376"
+      },
+      {
+        "title": "Product Intern",
+        "url": "https://www.munichre.com/en/job/hartford/product-intern/3342/47974611136"
+      },
+      {
         "title": "Cyber Claims Manager",
         "url": "https://www.munichre.com/en/job/princeton/cyber-claims-manager/3342/47970332736"
       },
       {
         "title": "Engineering Intern (Robotics)",
         "url": "https://www.munichre.com/en/job/hartford/engineering-intern-robotics/3342/47973418368"
-      },
-      {
-        "title": "Inspector - St. Louis, Missouri",
-        "url": "https://www.munichre.com/en/job/st-louis/inspector-st-louis-missouri/3342/47968756352"
-      },
-      {
-        "title": "Director Cyber Claims",
-        "url": "https://www.munichre.com/en/job/princeton/director-cyber-claims/3342/47768273728"
       },
       {
         "title": "Find jobs",
@@ -1286,6 +1286,27 @@
     "country_of_origin": "France",
     "source": "wikipedia",
     "jobs": []
+  },
+  {
+    "name": "Renault",
+    "website": "https://www.renaultgroup.com/en",
+    "career_page_url": "https://www.renaultgroup.com/en/careers/our-international-vacancies",
+    "country_of_origin": "France",
+    "source": "wikipedia",
+    "jobs": [
+      {
+        "title": "Skip to main content",
+        "url": "https://www.renaultgroup.com/en/careers/our-international-vacancies"
+      },
+      {
+        "title": "Working at Renault Group Join Renault Group and get involved in an exciting human and technological adventure. Become a key player in automotive innovation! Find out more",
+        "url": "https://www.renaultgroup.com/en/careers"
+      },
+      {
+        "title": "ReKnow University Through our coporate university, our ambition is to provide training in the mobility skills of the future and to attract the best to our ranks. Find out more",
+        "url": "https://www.renaultgroup.com/en/careers/reknow-university"
+      }
+    ]
   },
   {
     "name": "Repsol",
@@ -1991,31 +2012,6 @@
     "career_page_url": "https://www.zurich.com/careers",
     "country_of_origin": "Switzerland",
     "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Skip to main content",
-        "url": "https://www.zurich.com/careers"
-      },
-      {
-        "title": "Learn more",
-        "url": "https://www.zurich.com/careers/experienced-hires"
-      },
-      {
-        "title": "Learn more",
-        "url": "https://www.zurich.com/careers/nextgen-tech"
-      },
-      {
-        "title": "Learn more",
-        "url": "https://www.zurich.com/careers/students-and-early-careers"
-      },
-      {
-        "title": "See more FAQs",
-        "url": "https://www.zurich.com/careers/frequently-asked-questions"
-      },
-      {
-        "title": "Read more",
-        "url": "https://www.zurich.com/careers/hiring-process"
-      }
-    ]
+    "jobs": []
   }
 ]
