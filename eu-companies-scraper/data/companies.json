@@ -202,10 +202,19 @@
   {
     "name": "Axa",
     "website": "https://www.axa.com",
-    "career_page_url": "https://www.axa.com/careers",
+    "career_page_url": "https://www.axa.com/en/page/careers",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": []
+    "jobs": [
+      {
+        "title": "Skip to main content",
+        "url": "https://www.axa.com/page/careers"
+      },
+      {
+        "title": "Careers",
+        "url": "https://www.axa.com/en/page/careers"
+      }
+    ]
   },
   {
     "name": "Banco Santander",
@@ -995,6 +1004,18 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Model Validator / Financial Risk IRRBB",
+        "url": "https://careers.ing.com/en/job/warsaw/model-validator-financial-risk-irrbb/3121/46638889920"
+      },
+      {
+        "title": "Liquidity Reporting Specialist",
+        "url": "https://careers.ing.com/en/job/sydney/liquidity-reporting-specialist/3121/47985068224"
+      },
+      {
+        "title": "Project Manager - Risk",
+        "url": "https://careers.ing.com/en/job/sydney/project-manager-risk/3121/47950353600"
+      },
+      {
         "title": "Product Owner / Product Manager for Savings",
         "url": "https://careers.ing.com/en/job/amsterdam/product-owner-product-manager-for-savings/3121/47856244864"
       },
@@ -1017,18 +1038,6 @@
       {
         "title": "Vulnerability Analyst",
         "url": "https://careers.ing.com/en/job/madrid/vulnerability-analyst/3121/47967441664"
-      },
-      {
-        "title": "Talent Acquisition Intern",
-        "url": "https://careers.ing.com/en/job/milan/talent-acquisition-intern/3121/47967441600"
-      },
-      {
-        "title": "Internship - Robust and Stable Evidence Retrieval in Retrieval-Augmented Generation",
-        "url": "https://careers.ing.com/en/job/amsterdam/internship-robust-and-stable-evidence-retrieval-in-retrieval-augmented-generation/3121/47967441536"
-      },
-      {
-        "title": "Expert - Customer Operations",
-        "url": "https://careers.ing.com/en/job/warsaw/expert-customer-operations/3121/47798312960"
       }
     ]
   },
@@ -1217,20 +1226,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Engineer Surveyor - Warrington",
+        "url": "https://www.munichre.com/en/job/warrington/engineer-surveyor-warrington/3342/47794781952"
+      },
+      {
+        "title": "Risk Management Surveyor - Birmingham",
+        "url": "https://www.munichre.com/en/job/birmingham/risk-management-surveyor-birmingham/3342/46955416768"
+      },
+      {
+        "title": "Financial Accountant",
+        "url": "https://www.munichre.com/en/job/mumbai/financial-accountant/3342/47980099008"
+      },
+      {
         "title": "Facultative Property Senior Underwriter",
         "url": "https://www.munichre.com/en/job/new-york/facultative-property-senior-underwriter/3342/46133629376"
-      },
-      {
-        "title": "Product Intern",
-        "url": "https://www.munichre.com/en/job/hartford/product-intern/3342/47974611136"
-      },
-      {
-        "title": "Cyber Claims Manager",
-        "url": "https://www.munichre.com/en/job/princeton/cyber-claims-manager/3342/47970332736"
-      },
-      {
-        "title": "Engineering Intern (Robotics)",
-        "url": "https://www.munichre.com/en/job/hartford/engineering-intern-robotics/3342/47973418368"
       },
       {
         "title": "Find jobs",
