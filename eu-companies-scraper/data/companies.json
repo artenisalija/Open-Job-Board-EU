@@ -1004,6 +1004,30 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Staż z Lwem w Centrum Bankowości Korporacyjnej",
+        "url": "https://careers.ing.com/en/job/katowice/staz-z-lwem-w-centrum-bankowosci-korporacyjnej/3121/48014371136"
+      },
+      {
+        "title": "Młodszy Specjalista - Wsparcie Biznesu (k/m)",
+        "url": "https://careers.ing.com/en/job/katowice/m%c5%82odszy-specjalista-wsparcie-biznesu-k-m/3121/47880263488"
+      },
+      {
+        "title": "Workday HCM Specialist",
+        "url": "https://careers.ing.com/en/job/katowice/workday-hcm-specialist/3121/47825002688"
+      },
+      {
+        "title": "Stage Klantcommunicatie Jeugd & Beleggen",
+        "url": "https://careers.ing.com/en/job/amsterdam/stage-klantcommunicatie-jeugd-and-beleggen/3121/41138339968"
+      },
+      {
+        "title": "Staż z Lwem w Centrum Bankowości Biznesowej",
+        "url": "https://careers.ing.com/en/job/katowice/staz-z-lwem-w-centrum-bankowosci-biznesowej/3121/47770959552"
+      },
+      {
+        "title": "Associate - Product Control",
+        "url": "https://careers.ing.com/en/job/singapore/associate-product-control/3121/48009249216"
+      },
+      {
         "title": "Senior Finance Process Engineer (Lean & Automation) @ING Hubs Romania",
         "url": "https://careers.ing.com/en/job/bucharest/senior-finance-process-engineer-lean-and-automation-ing-hubs-romania/3121/48005480896"
       },
@@ -1014,30 +1038,6 @@
       {
         "title": "Finance Transformation Delivery Lead @ING Hubs Romania",
         "url": "https://careers.ing.com/en/job/bucharest/finance-transformation-delivery-lead-ing-hubs-romania/3121/48005480320"
-      },
-      {
-        "title": "Intern ITP Trainee Manager Team NL",
-        "url": "https://careers.ing.com/en/job/amsterdam/intern-itp-trainee-manager-team-nl/3121/47997022720"
-      },
-      {
-        "title": "Internship - HR People Analytics",
-        "url": "https://careers.ing.com/en/job/amsterdam/internship-hr-people-analytics/3121/47997022656"
-      },
-      {
-        "title": "Change Expert Fraud Management",
-        "url": "https://careers.ing.com/en/job/leeuwarden/change-expert-fraud-management/3121/47997022592"
-      },
-      {
-        "title": "Meewerkstage Event Management",
-        "url": "https://careers.ing.com/en/job/amsterdam/meewerkstage-event-management/3121/47025687936"
-      },
-      {
-        "title": "Contact Center Professional - Hypotheken",
-        "url": "https://careers.ing.com/en/job/leeuwarden/contact-center-professional-hypotheken/3121/47997022464"
-      },
-      {
-        "title": "Legal Intern",
-        "url": "https://careers.ing.com/en/job/milan/legal-intern/3121/47997022400"
       }
     ]
   },
@@ -1226,20 +1226,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Underwriting Associate - 2027 New Graduate Program",
-        "url": "https://www.munichre.com/en/job/toronto/underwriting-associate-2027-new-graduate-program/3342/47177887296"
+        "title": "Praktikum \"Analyse von ANDEX Portfolio Daten\" (m/w/d)*",
+        "url": "https://www.munichre.com/en/job/munich/praktikum-analyse-von-andex-portfolio-daten-m-w-d/3342/47675916736"
       },
       {
-        "title": "Inspector - Modesto, California",
-        "url": "https://www.munichre.com/en/job/sacramento/inspector-modesto-california/3342/46619584576"
+        "title": "Workplace Specialist (m/w/d) - Möblierungsplanung & Inventarmanagement - befristet",
+        "url": "https://www.munichre.com/en/job/munich/workplace-specialist-m-w-d-moblierungsplanung-and-inventarmanagement-befristet/3342/47991574336"
       },
       {
-        "title": "Pricing Actuary, Life & Health",
-        "url": "https://www.munichre.com/en/job/tokyo/pricing-actuary-life-and-health/3342/34560088448"
+        "title": "Senior Actuarial Analyst (Longevity Pricing)",
+        "url": "https://www.munichre.com/en/job/london/senior-actuarial-analyst-longevity-pricing/3342/42889988992"
       },
       {
-        "title": "Structurer, In-Force Solutions",
-        "url": "https://www.munichre.com/en/job/tokyo/structurer-in-force-solutions/3342/32599418112"
+        "title": "Facultative Engineering Underwriter",
+        "url": "https://www.munichre.com/en/job/mumbai/facultative-engineering-underwriter/3342/46984125952"
       },
       {
         "title": "Find jobs",
@@ -1855,10 +1855,15 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/join-us",
+    "career_page_url": "https://www.vinci.com/en/careers",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": []
+    "jobs": [
+      {
+        "title": "Skip to main content",
+        "url": "https://www.vinci.com/en/careers"
+      }
+    ]
   },
   {
     "name": "Vodafone",
@@ -1989,6 +1994,51 @@
     "country_of_origin": "Sweden",
     "source": "wikipedia",
     "jobs": []
+  },
+  {
+    "name": "X5 Group",
+    "website": "http://x5.ru/en",
+    "career_page_url": "http://x5.ru/en/career",
+    "country_of_origin": "Russia",
+    "source": "wikipedia",
+    "jobs": [
+      {
+        "title": "Чижик",
+        "url": "http://x5.ru/vacancies?business_units=13"
+      },
+      {
+        "title": "Пятерочка",
+        "url": "http://x5.ru/vacancies?business_units=1"
+      },
+      {
+        "title": "Перекресток",
+        "url": "http://x5.ru/vacancies?business_units=2"
+      },
+      {
+        "title": "Смотреть все вакансии →",
+        "url": "http://x5.ru/vacancies"
+      },
+      {
+        "title": "Розничная торговля",
+        "url": "http://x5.ru/vacancies?vacancy_categories=магазиныидарксторы"
+      },
+      {
+        "title": "Логистика и РЦ",
+        "url": "http://x5.ru/vacancies?vacancy_categories=логистика,распределительныйцентр"
+      },
+      {
+        "title": "IT и разработка",
+        "url": "http://x5.ru/vacancies?vacancy_categories=it"
+      },
+      {
+        "title": "Офис",
+        "url": "http://x5.ru/vacancies?vacancy_categories=офис"
+      },
+      {
+        "title": "Доставка",
+        "url": "http://x5.ru/vacancies?vacancy_categories=курьеры"
+      }
+    ]
   },
   {
     "name": "ZF Friedrichshafen",
