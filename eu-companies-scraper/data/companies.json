@@ -1004,6 +1004,14 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Intern ITP Trainee Manager Team NL",
+        "url": "https://careers.ing.com/en/job/amsterdam/intern-itp-trainee-manager-team-nl/3121/47997022720"
+      },
+      {
+        "title": "Data Management Expert - GDPR Focus",
+        "url": "https://careers.ing.com/en/job/luxembourg/data-management-expert-gdpr-focus/3121/47371322176"
+      },
+      {
         "title": "Staż z Lwem w Centrum Bankowości Korporacyjnej",
         "url": "https://careers.ing.com/en/job/katowice/staz-z-lwem-w-centrum-bankowosci-korporacyjnej/3121/48014371136"
       },
@@ -1030,14 +1038,6 @@
       {
         "title": "Senior Finance Process Engineer (Lean & Automation) @ING Hubs Romania",
         "url": "https://careers.ing.com/en/job/bucharest/senior-finance-process-engineer-lean-and-automation-ing-hubs-romania/3121/48005480896"
-      },
-      {
-        "title": "Finance Systems Product Lead @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/finance-systems-product-lead-ing-hubs-romania/3121/48005480768"
-      },
-      {
-        "title": "Finance Transformation Delivery Lead @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/finance-transformation-delivery-lead-ing-hubs-romania/3121/48005480320"
       }
     ]
   },
@@ -1226,20 +1226,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Praktikum \"Analyse von ANDEX Portfolio Daten\" (m/w/d)*",
-        "url": "https://www.munichre.com/en/job/munich/praktikum-analyse-von-andex-portfolio-daten-m-w-d/3342/47675916736"
+        "title": "Senior Underwriter",
+        "url": "https://www.munichre.com/en/job/singapore/senior-underwriter/3342/48026338944"
       },
       {
-        "title": "Workplace Specialist (m/w/d) - Möblierungsplanung & Inventarmanagement - befristet",
-        "url": "https://www.munichre.com/en/job/munich/workplace-specialist-m-w-d-moblierungsplanung-and-inventarmanagement-befristet/3342/47991574336"
+        "title": "MRSGM NA Sales & Service Intern",
+        "url": "https://www.munichre.com/en/job/schaumburg/mrsgm-na-sales-and-service-intern/3342/48026338880"
       },
       {
-        "title": "Senior Actuarial Analyst (Longevity Pricing)",
-        "url": "https://www.munichre.com/en/job/london/senior-actuarial-analyst-longevity-pricing/3342/42889988992"
+        "title": "MRSGM NA Finance Intern",
+        "url": "https://www.munichre.com/en/job/schaumburg/mrsgm-na-finance-intern/3342/48025304384"
       },
       {
-        "title": "Facultative Engineering Underwriter",
-        "url": "https://www.munichre.com/en/job/mumbai/facultative-engineering-underwriter/3342/46984125952"
+        "title": "MRSGM NA Marine Claims Intern",
+        "url": "https://www.munichre.com/en/job/schaumburg/mrsgm-na-marine-claims-intern/3342/48025304256"
       },
       {
         "title": "Find jobs",
@@ -1855,15 +1855,10 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/en/careers",
+    "career_page_url": "https://www.vinci.com/join-us",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Skip to main content",
-        "url": "https://www.vinci.com/en/careers"
-      }
-    ]
+    "jobs": []
   },
   {
     "name": "Vodafone",
