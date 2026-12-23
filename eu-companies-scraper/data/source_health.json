@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T18:03:03.180991+00:00",
+  "generated_at_utc": "2026-12-23T00:03:00.509494+00:00",
   "candidates": {
     "wikipedia": 100,
     "wikipedia_global": 7,
@@ -14,6 +14,6 @@
   "final_by_source": {
     "wikipedia": 56
   },
-  "previous_published": 55,
+  "previous_published": 56,
   "status": "ok"
 }
