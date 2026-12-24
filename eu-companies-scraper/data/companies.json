@@ -1004,40 +1004,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Lead FBA Wholesale Banking ING NL",
+        "url": "https://careers.ing.com/en/job/amsterdam/lead-fba-wholesale-banking-ing-nl/3121/46015339776"
+      },
+      {
+        "title": "Product Owner for Savings",
+        "url": "https://careers.ing.com/en/job/amsterdam/product-owner-for-savings/3121/47856244864"
+      },
+      {
+        "title": "Marketing Lead | Growth Team @ING Bank",
+        "url": "https://careers.ing.com/en/job/bucharest/marketing-lead-growth-team-ing-bank/3121/44008552896"
+      },
+      {
+        "title": "Internship Model Validation, Agentic AI & Data Science Research",
+        "url": "https://careers.ing.com/en/job/amsterdam/internship-model-validation-agentic-ai-and-data-science-research/3121/48026135744"
+      },
+      {
+        "title": "Research Expert",
+        "url": "https://careers.ing.com/en/job/madrid/research-expert/3121/48026135680"
+      },
+      {
+        "title": "Sourcing and Category manager Professional Services",
+        "url": "https://careers.ing.com/en/job/amsterdam/sourcing-and-category-manager-professional-services/3121/48026135616"
+      },
+      {
+        "title": "Customer Loyalty Intern with English II @ING Hubs Romania",
+        "url": "https://careers.ing.com/en/job/bucharest/customer-loyalty-intern-with-english-ii-ing-hubs-romania/3121/48026135232"
+      },
+      {
+        "title": "Manager Zespołu Doradców Klienta Biznesowego (k/m)",
+        "url": "https://careers.ing.com/en/job/kielce/manager-zespo%c5%82u-doradcow-klienta-biznesowego-k-m/3121/48026135168"
+      },
+      {
         "title": "Intern ITP Trainee Manager Team NL",
         "url": "https://careers.ing.com/en/job/amsterdam/intern-itp-trainee-manager-team-nl/3121/47997022720"
-      },
-      {
-        "title": "Data Management Expert - GDPR Focus",
-        "url": "https://careers.ing.com/en/job/luxembourg/data-management-expert-gdpr-focus/3121/47371322176"
-      },
-      {
-        "title": "Staż z Lwem w Centrum Bankowości Korporacyjnej",
-        "url": "https://careers.ing.com/en/job/katowice/staz-z-lwem-w-centrum-bankowosci-korporacyjnej/3121/48014371136"
-      },
-      {
-        "title": "Młodszy Specjalista - Wsparcie Biznesu (k/m)",
-        "url": "https://careers.ing.com/en/job/katowice/m%c5%82odszy-specjalista-wsparcie-biznesu-k-m/3121/47880263488"
-      },
-      {
-        "title": "Workday HCM Specialist",
-        "url": "https://careers.ing.com/en/job/katowice/workday-hcm-specialist/3121/47825002688"
-      },
-      {
-        "title": "Stage Klantcommunicatie Jeugd & Beleggen",
-        "url": "https://careers.ing.com/en/job/amsterdam/stage-klantcommunicatie-jeugd-and-beleggen/3121/41138339968"
-      },
-      {
-        "title": "Staż z Lwem w Centrum Bankowości Biznesowej",
-        "url": "https://careers.ing.com/en/job/katowice/staz-z-lwem-w-centrum-bankowosci-biznesowej/3121/47770959552"
-      },
-      {
-        "title": "Associate - Product Control",
-        "url": "https://careers.ing.com/en/job/singapore/associate-product-control/3121/48009249216"
-      },
-      {
-        "title": "Senior Finance Process Engineer (Lean & Automation) @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/senior-finance-process-engineer-lean-and-automation-ing-hubs-romania/3121/48005480896"
       }
     ]
   },
@@ -1226,20 +1226,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Engineer Surveyor - Warrington",
+        "url": "https://www.munichre.com/en/job/warrington/engineer-surveyor-warrington/3342/47794781952"
+      },
+      {
+        "title": "Inspector",
+        "url": "https://www.munichre.com/en/job/la-crosse/inspector/3342/45898694144"
+      },
+      {
+        "title": "Engineer Surveyor - Leeds",
+        "url": "https://www.munichre.com/en/job/leeds/engineer-surveyor-leeds/3342/48029150912"
+      },
+      {
         "title": "Senior Underwriter",
         "url": "https://www.munichre.com/en/job/singapore/senior-underwriter/3342/48026338944"
-      },
-      {
-        "title": "MRSGM NA Sales & Service Intern",
-        "url": "https://www.munichre.com/en/job/schaumburg/mrsgm-na-sales-and-service-intern/3342/48026338880"
-      },
-      {
-        "title": "MRSGM NA Finance Intern",
-        "url": "https://www.munichre.com/en/job/schaumburg/mrsgm-na-finance-intern/3342/48025304384"
-      },
-      {
-        "title": "MRSGM NA Marine Claims Intern",
-        "url": "https://www.munichre.com/en/job/schaumburg/mrsgm-na-marine-claims-intern/3342/48025304256"
       },
       {
         "title": "Find jobs",
@@ -1855,7 +1855,7 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/join-us",
+    "career_page_url": "https://www.vinci.com/en/careers",
     "country_of_origin": "France",
     "source": "wikipedia",
     "jobs": []
