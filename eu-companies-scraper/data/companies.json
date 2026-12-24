@@ -708,20 +708,20 @@
     "source": "wikipedia",
     "jobs": [
       {
-        "title": "Look for jobs",
-        "url": "https://www.glencore.com/en/careers/jobs"
+        "title": "Recherche d’emploi",
+        "url": "https://www.glencore.com/fr/careers/jobs"
       },
       {
-        "title": "Early careers",
-        "url": "https://www.glencore.com/en/careers/early-careers"
+        "title": "Début de carrière",
+        "url": "https://www.glencore.com/fr/careers/early-careers"
       },
       {
-        "title": "How we hire",
-        "url": "https://www.glencore.com/en/careers/how-we-hire"
+        "title": "Notre processus de recrutement",
+        "url": "https://www.glencore.com/fr/careers/how-we-hire"
       },
       {
-        "title": "Get to know us",
-        "url": "https://www.glencore.com/en/careers/life-at-glencore"
+        "title": "Apprenez à nous connaître",
+        "url": "https://www.glencore.com/fr/careers/life-at-glencore"
       }
     ]
   },
@@ -922,13 +922,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/kz/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/kz/en/talent/life-at-inditex"
       }
     ]
   },
@@ -993,7 +993,7 @@
       },
       {
         "title": "Italiano Italian",
-        "url": "https://careers.ing.com/it/lavori-di-ricerca"
+        "url": "https://careers.ing.com/it"
       },
       {
         "title": "Română Romanian",
@@ -1004,8 +1004,28 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Operations Engineer @ING Hubs Romania",
+        "url": "https://careers.ing.com/en/job/bucharest/operations-engineer-%c4%b1ng-hubs-romania/3121/47296451904"
+      },
+      {
+        "title": "Product Manager - ISIM",
+        "url": "https://careers.ing.com/en/job/luxembourg/product-manager-%c4%b1s%c4%b1m/3121/48050044608"
+      },
+      {
+        "title": "Senior DevOps Engineer - TIP - PSS @ING Hubs Romania",
+        "url": "https://careers.ing.com/en/job/bucharest/senior-devops-engineer-t%c4%b1p-pss-%c4%b1ng-hubs-romania/3121/48050033664"
+      },
+      {
+        "title": "Expert Lead Customers & Data Architecture",
+        "url": "https://careers.ing.com/en/job/madrid/expert-lead-customers-and-data-architecture/3121/45650389184"
+      },
+      {
+        "title": "Client Tax Expert | US Withholding, FATCA, CRS & CESOP",
+        "url": "https://careers.ing.com/en/job/amsterdam/client-tax-expert-us-withholding-fatca-crs-and-cesop/3121/48050033408"
+      },
+      {
         "title": "Lead FBA Wholesale Banking ING NL",
-        "url": "https://careers.ing.com/en/job/amsterdam/lead-fba-wholesale-banking-ing-nl/3121/46015339776"
+        "url": "https://careers.ing.com/en/job/amsterdam/lead-fba-wholesale-banking-%c4%b1ng-nl/3121/46015339776"
       },
       {
         "title": "Product Owner for Savings",
@@ -1013,31 +1033,11 @@
       },
       {
         "title": "Marketing Lead | Growth Team @ING Bank",
-        "url": "https://careers.ing.com/en/job/bucharest/marketing-lead-growth-team-ing-bank/3121/44008552896"
+        "url": "https://careers.ing.com/en/job/bucharest/marketing-lead-growth-team-%c4%b1ng-bank/3121/44008552896"
       },
       {
         "title": "Internship Model Validation, Agentic AI & Data Science Research",
-        "url": "https://careers.ing.com/en/job/amsterdam/internship-model-validation-agentic-ai-and-data-science-research/3121/48026135744"
-      },
-      {
-        "title": "Research Expert",
-        "url": "https://careers.ing.com/en/job/madrid/research-expert/3121/48026135680"
-      },
-      {
-        "title": "Sourcing and Category manager Professional Services",
-        "url": "https://careers.ing.com/en/job/amsterdam/sourcing-and-category-manager-professional-services/3121/48026135616"
-      },
-      {
-        "title": "Customer Loyalty Intern with English II @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/customer-loyalty-intern-with-english-ii-ing-hubs-romania/3121/48026135232"
-      },
-      {
-        "title": "Manager Zespołu Doradców Klienta Biznesowego (k/m)",
-        "url": "https://careers.ing.com/en/job/kielce/manager-zespo%c5%82u-doradcow-klienta-biznesowego-k-m/3121/48026135168"
-      },
-      {
-        "title": "Intern ITP Trainee Manager Team NL",
-        "url": "https://careers.ing.com/en/job/amsterdam/intern-itp-trainee-manager-team-nl/3121/47997022720"
+        "url": "https://careers.ing.com/en/job/amsterdam/%c4%b1nternship-model-validation-agentic-a%c4%b1-and-data-science-research/3121/48026135744"
       }
     ]
   },
@@ -1855,15 +1855,10 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/en/careers",
+    "career_page_url": "https://www.vinci.com/join-us",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Skip to main content",
-        "url": "https://www.vinci.com/en/careers"
-      }
-    ]
+    "jobs": []
   },
   {
     "name": "Vodafone",
