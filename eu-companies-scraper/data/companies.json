@@ -1226,20 +1226,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Originator",
+        "url": "https://www.munichre.com/en/job/hong-kong/originator/3342/44339300672"
+      },
+      {
+        "title": "Regional HR Services Senior Specialist (1 year contract)",
+        "url": "https://www.munichre.com/en/job/singapore/regional-hr-services-senior-specialist-1-year-contract/3342/48038016704"
+      },
+      {
         "title": "Engineer Surveyor - Warrington",
         "url": "https://www.munichre.com/en/job/warrington/engineer-surveyor-warrington/3342/47794781952"
       },
       {
         "title": "Inspector",
         "url": "https://www.munichre.com/en/job/la-crosse/inspector/3342/45898694144"
-      },
-      {
-        "title": "Engineer Surveyor - Leeds",
-        "url": "https://www.munichre.com/en/job/leeds/engineer-surveyor-leeds/3342/48029150912"
-      },
-      {
-        "title": "Senior Underwriter",
-        "url": "https://www.munichre.com/en/job/singapore/senior-underwriter/3342/48026338944"
       },
       {
         "title": "Find jobs",
@@ -1855,7 +1855,7 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/en/careers",
+    "career_page_url": "https://www.vinci.com/join-us",
     "country_of_origin": "France",
     "source": "wikipedia",
     "jobs": []
