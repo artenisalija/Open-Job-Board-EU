@@ -454,8 +454,8 @@
   },
   {
     "name": "Deutsche Telekom",
-    "website": "https://www.telekom.com",
-    "career_page_url": "https://www.telekom.com/en/careers",
+    "website": "http://www.telekom.com",
+    "career_page_url": "http://www.telekom.com/en/careers",
     "country_of_origin": "Germany",
     "source": "wikipedia",
     "jobs": []
@@ -922,13 +922,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/pk/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/pk/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1851,14 +1851,6 @@
         "url": "https://www.ubs.com/global/en/careers/about-us/employer-awards.html"
       }
     ]
-  },
-  {
-    "name": "Vinci",
-    "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/join-us",
-    "country_of_origin": "France",
-    "source": "wikipedia",
-    "jobs": []
   },
   {
     "name": "Vodafone",
