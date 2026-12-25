@@ -708,20 +708,20 @@
     "source": "wikipedia",
     "jobs": [
       {
-        "title": "Recherche d’emploi",
-        "url": "https://www.glencore.com/fr/careers/jobs"
+        "title": "Look for jobs",
+        "url": "https://www.glencore.com/en/careers/jobs"
       },
       {
-        "title": "Début de carrière",
-        "url": "https://www.glencore.com/fr/careers/early-careers"
+        "title": "Early careers",
+        "url": "https://www.glencore.com/en/careers/early-careers"
       },
       {
-        "title": "Notre processus de recrutement",
-        "url": "https://www.glencore.com/fr/careers/how-we-hire"
+        "title": "How we hire",
+        "url": "https://www.glencore.com/en/careers/how-we-hire"
       },
       {
-        "title": "Apprenez à nous connaître",
-        "url": "https://www.glencore.com/fr/careers/life-at-glencore"
+        "title": "Get to know us",
+        "url": "https://www.glencore.com/en/careers/life-at-glencore"
       }
     ]
   },
@@ -922,13 +922,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/kz/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/kz/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex"
       }
     ]
   },
@@ -993,7 +993,7 @@
       },
       {
         "title": "Italiano Italian",
-        "url": "https://careers.ing.com/it"
+        "url": "https://careers.ing.com/it/lavori-di-ricerca"
       },
       {
         "title": "Română Romanian",
@@ -1004,16 +1004,20 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Structuring & Advisory - Corporate Finance - WB IV",
+        "url": "https://careers.ing.com/en/job/amsterdam/structuring-and-advisory-corporate-finance-wb-iv/3121/47873531008"
+      },
+      {
         "title": "Operations Engineer @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/operations-engineer-%c4%b1ng-hubs-romania/3121/47296451904"
+        "url": "https://careers.ing.com/en/job/bucharest/operations-engineer-ing-hubs-romania/3121/47296451904"
       },
       {
         "title": "Product Manager - ISIM",
-        "url": "https://careers.ing.com/en/job/luxembourg/product-manager-%c4%b1s%c4%b1m/3121/48050044608"
+        "url": "https://careers.ing.com/en/job/luxembourg/product-manager-isim/3121/48050044608"
       },
       {
         "title": "Senior DevOps Engineer - TIP - PSS @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/senior-devops-engineer-t%c4%b1p-pss-%c4%b1ng-hubs-romania/3121/48050033664"
+        "url": "https://careers.ing.com/en/job/bucharest/senior-devops-engineer-tip-pss-ing-hubs-romania/3121/48050033664"
       },
       {
         "title": "Expert Lead Customers & Data Architecture",
@@ -1025,7 +1029,7 @@
       },
       {
         "title": "Lead FBA Wholesale Banking ING NL",
-        "url": "https://careers.ing.com/en/job/amsterdam/lead-fba-wholesale-banking-%c4%b1ng-nl/3121/46015339776"
+        "url": "https://careers.ing.com/en/job/amsterdam/lead-fba-wholesale-banking-ing-nl/3121/46015339776"
       },
       {
         "title": "Product Owner for Savings",
@@ -1033,11 +1037,7 @@
       },
       {
         "title": "Marketing Lead | Growth Team @ING Bank",
-        "url": "https://careers.ing.com/en/job/bucharest/marketing-lead-growth-team-%c4%b1ng-bank/3121/44008552896"
-      },
-      {
-        "title": "Internship Model Validation, Agentic AI & Data Science Research",
-        "url": "https://careers.ing.com/en/job/amsterdam/%c4%b1nternship-model-validation-agentic-a%c4%b1-and-data-science-research/3121/48026135744"
+        "url": "https://careers.ing.com/en/job/bucharest/marketing-lead-growth-team-ing-bank/3121/44008552896"
       }
     ]
   },
