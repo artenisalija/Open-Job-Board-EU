@@ -922,13 +922,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1004,6 +1004,10 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Global Software Asset Manager",
+        "url": "https://careers.ing.com/en/job/amsterdam/global-software-asset-manager/3121/48064149696"
+      },
+      {
         "title": "Structuring & Advisory - Corporate Finance - WB IV",
         "url": "https://careers.ing.com/en/job/amsterdam/structuring-and-advisory-corporate-finance-wb-iv/3121/47873531008"
       },
@@ -1034,10 +1038,6 @@
       {
         "title": "Product Owner for Savings",
         "url": "https://careers.ing.com/en/job/amsterdam/product-owner-for-savings/3121/47856244864"
-      },
-      {
-        "title": "Marketing Lead | Growth Team @ING Bank",
-        "url": "https://careers.ing.com/en/job/bucharest/marketing-lead-growth-team-ing-bank/3121/44008552896"
       }
     ]
   },
