@@ -1226,20 +1226,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Structurer, In-Force Solutions",
+        "url": "https://www.munichre.com/en/job/tokyo/structurer-in-force-solutions/3342/32599418112"
+      },
+      {
+        "title": "Authorized Nuclear Inspector",
+        "url": "https://www.munichre.com/en/job/munich/authorized-nuclear-inspector/3342/31297144704"
+      },
+      {
         "title": "Technical Architect - ServiceNow (m/f/d)*",
         "url": "https://www.munichre.com/en/job/munich/technical-architect-servicenow-m-f-d/3342/44462023040"
       },
       {
         "title": "Risk Management Surveyor - North",
         "url": "https://www.munichre.com/en/job/birkenhead/risk-management-surveyor-north/3342/45731878208"
-      },
-      {
-        "title": "Originator",
-        "url": "https://www.munichre.com/en/job/hong-kong/originator/3342/44339300672"
-      },
-      {
-        "title": "Regional HR Services Senior Specialist (1 year contract)",
-        "url": "https://www.munichre.com/en/job/singapore/regional-hr-services-senior-specialist-1-year-contract/3342/48038016704"
       },
       {
         "title": "Find jobs",
@@ -1287,6 +1287,14 @@
         "url": "https://www.novonordisk.com/careers/notice-on-recruitment-fraud.html"
       }
     ]
+  },
+  {
+    "name": "Orange",
+    "website": "http://orange.com",
+    "career_page_url": "http://orange.com/careers",
+    "country_of_origin": "France",
+    "source": "wikipedia",
+    "jobs": []
   },
   {
     "name": "Renault",
@@ -1847,15 +1855,10 @@
   {
     "name": "Vinci",
     "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/en/careers",
+    "career_page_url": "https://www.vinci.com/join-us",
     "country_of_origin": "France",
     "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Skip to main content",
-        "url": "https://www.vinci.com/en/careers"
-      }
-    ]
+    "jobs": []
   },
   {
     "name": "Vodafone",
