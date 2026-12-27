@@ -922,13 +922,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/nl/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/nl/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1981,6 +1981,14 @@
         "url": "https://www.volkswagen-group.com/en/careers-with-the-group-16105"
       }
     ]
+  },
+  {
+    "name": "Volvo Group",
+    "website": "https://volvogroup.com",
+    "career_page_url": "https://volvogroup.com/careers",
+    "country_of_origin": "Sweden",
+    "source": "wikipedia",
+    "jobs": []
   },
   {
     "name": "X5 Group",
