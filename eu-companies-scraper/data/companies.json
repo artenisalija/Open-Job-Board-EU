@@ -922,13 +922,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/cz/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/cz/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1004,6 +1004,14 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "AVP, Local Regulatory Reporting Advice & Reporting Expert",
+        "url": "https://careers.ing.com/en/job/city-of-taguig/avp-local-regulatory-reporting-advice-and-reporting-expert/3121/47753916032"
+      },
+      {
+        "title": "IT Security Engineer",
+        "url": "https://careers.ing.com/en/job/singapore/it-security-engineer/3121/48158521856"
+      },
+      {
         "title": "Senior Customer Journey Expert (CJE) | SEPA Payments",
         "url": "https://careers.ing.com/en/job/brussels/senior-customer-journey-expert-cje-sepa-payments/3121/48092888640"
       },
@@ -1030,14 +1038,6 @@
       {
         "title": "Expert Lead Customers & Data Architecture",
         "url": "https://careers.ing.com/en/job/madrid/expert-lead-customers-and-data-architecture/3121/45650389184"
-      },
-      {
-        "title": "Client Tax Expert | US Withholding, FATCA, CRS & CESOP",
-        "url": "https://careers.ing.com/en/job/amsterdam/client-tax-expert-us-withholding-fatca-crs-and-cesop/3121/48050033408"
-      },
-      {
-        "title": "Lead FBA Wholesale Banking ING NL",
-        "url": "https://careers.ing.com/en/job/amsterdam/lead-fba-wholesale-banking-ing-nl/3121/46015339776"
       }
     ]
   },
@@ -1226,20 +1226,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Praktikant Geospatial Solutions (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/praktikant-geospatial-solutions-m-f-d/3342/46667344640"
+      },
+      {
+        "title": "International Graduate Trainee - focus on mathematics/actuarial science (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/international-graduate-trainee-focus-on-mathematics-actuarial-science-m-f-d/3342/47374212800"
+      },
+      {
+        "title": "Valuation Actuary (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/valuation-actuary-m-f-d/3342/47192621056"
+      },
+      {
         "title": "Structurer, In-Force Solutions",
         "url": "https://www.munichre.com/en/job/tokyo/structurer-in-force-solutions/3342/32599418112"
-      },
-      {
-        "title": "Authorized Nuclear Inspector",
-        "url": "https://www.munichre.com/en/job/munich/authorized-nuclear-inspector/3342/31297144704"
-      },
-      {
-        "title": "Technical Architect - ServiceNow (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/munich/technical-architect-servicenow-m-f-d/3342/44462023040"
-      },
-      {
-        "title": "Risk Management Surveyor - North",
-        "url": "https://www.munichre.com/en/job/birkenhead/risk-management-surveyor-north/3342/45731878208"
       },
       {
         "title": "Find jobs",
