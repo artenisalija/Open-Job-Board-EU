@@ -922,13 +922,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/cz/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/cz/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1004,40 +1004,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Financial Risk Governance Specialist (w/m/d)",
+        "url": "https://careers.ing.com/en/job/frankfurt-am-main/financial-risk-governance-specialist-w-m-d/3121/46793593984"
+      },
+      {
+        "title": "Collections Expert",
+        "url": "https://careers.ing.com/en/job/madrid/collections-expert/3121/48164363072"
+      },
+      {
+        "title": "Lead- & Funnel-Management Expert – Immobilienfinanzierung (w/m/d)",
+        "url": "https://careers.ing.com/en/job/frankfurt-am-main/lead-and-funnel-management-expert-immobilienfinanzierung-w-m-d/3121/43836445760"
+      },
+      {
+        "title": "Senior Customer Journey Expert for SEPA Payments",
+        "url": "https://careers.ing.com/en/job/brussels/senior-customer-journey-expert-for-sepa-payments/3121/48092888640"
+      },
+      {
+        "title": "Internship HR Asset Monitoring - Legal",
+        "url": "https://careers.ing.com/en/job/amsterdam/internship-hr-asset-monitoring-legal/3121/48164362752"
+      },
+      {
+        "title": "INTERNSHIP - Financial Institutions",
+        "url": "https://careers.ing.com/en/job/luxembourg/internship-financial-institutions/3121/48164362496"
+      },
+      {
+        "title": "UX Designer - Visual Design II at Tech R&D",
+        "url": "https://careers.ing.com/en/job/amsterdam/ux-designer-visual-design-ii-at-tech-r-and-d/3121/48164362432"
+      },
+      {
         "title": "AVP, Local Regulatory Reporting Advice & Reporting Expert",
         "url": "https://careers.ing.com/en/job/city-of-taguig/avp-local-regulatory-reporting-advice-and-reporting-expert/3121/47753916032"
       },
       {
         "title": "IT Security Engineer",
         "url": "https://careers.ing.com/en/job/singapore/it-security-engineer/3121/48158521856"
-      },
-      {
-        "title": "Senior Customer Journey Expert (CJE) | SEPA Payments",
-        "url": "https://careers.ing.com/en/job/brussels/senior-customer-journey-expert-cje-sepa-payments/3121/48092888640"
-      },
-      {
-        "title": "Global Software Asset Manager",
-        "url": "https://careers.ing.com/en/job/amsterdam/global-software-asset-manager/3121/48064149696"
-      },
-      {
-        "title": "Structuring & Advisory - Corporate Finance - WB IV",
-        "url": "https://careers.ing.com/en/job/amsterdam/structuring-and-advisory-corporate-finance-wb-iv/3121/47873531008"
-      },
-      {
-        "title": "Operations Engineer @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/operations-engineer-ing-hubs-romania/3121/47296451904"
-      },
-      {
-        "title": "Product Manager - ISIM",
-        "url": "https://careers.ing.com/en/job/luxembourg/product-manager-isim/3121/48050044608"
-      },
-      {
-        "title": "Senior DevOps Engineer - TIP - PSS @ING Hubs Romania",
-        "url": "https://careers.ing.com/en/job/bucharest/senior-devops-engineer-tip-pss-ing-hubs-romania/3121/48050033664"
-      },
-      {
-        "title": "Expert Lead Customers & Data Architecture",
-        "url": "https://careers.ing.com/en/job/madrid/expert-lead-customers-and-data-architecture/3121/45650389184"
       }
     ]
   },
@@ -1226,8 +1226,12 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Praktikant Geospatial Solutions (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/munich/praktikant-geospatial-solutions-m-f-d/3342/46667344640"
+        "title": "Praktikant Underwriting (Engineering / Construction) (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/praktikant-underwriting-engineering-construction-m-f-d/3342/45925099136"
+      },
+      {
+        "title": "Technical Accounting and Taxes - Intern (m/f/d)* (Tim Sailer)",
+        "url": "https://www.munichre.com/en/job/munich/technical-accounting-and-taxes-intern-m-f-d-tim-sailer/3342/47996203840"
       },
       {
         "title": "International Graduate Trainee - focus on mathematics/actuarial science (m/f/d)*",
@@ -1236,10 +1240,6 @@
       {
         "title": "Valuation Actuary (m/f/d)*",
         "url": "https://www.munichre.com/en/job/munich/valuation-actuary-m-f-d/3342/47192621056"
-      },
-      {
-        "title": "Structurer, In-Force Solutions",
-        "url": "https://www.munichre.com/en/job/tokyo/structurer-in-force-solutions/3342/32599418112"
       },
       {
         "title": "Find jobs",
