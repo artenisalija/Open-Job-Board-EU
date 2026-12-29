@@ -922,13 +922,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1004,6 +1004,26 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Lead AI Design - WBAA Client Services & Sales",
+        "url": "https://careers.ing.com/en/job/amsterdam/lead-ai-design-wbaa-client-services-and-sales/3121/48169980416"
+      },
+      {
+        "title": "INTERNSHIP - Assistant Commercial - Private Banking",
+        "url": "https://careers.ing.com/en/job/luxembourg/internship-assistant-commercial-private-banking/3121/48169980352"
+      },
+      {
+        "title": "Ekspert ds. Rozwoju Procesów Sprzedaży Cyfrowej Kredytów Konsumenckich (k/m)",
+        "url": "https://careers.ing.com/en/job/katowice/ekspert-ds-rozwoju-procesow-sprzedazy-cyfrowej-kredytow-konsumenckich-k-m/3121/48169980288"
+      },
+      {
+        "title": "Internship - Client Services Intern with German and English (for students only)",
+        "url": "https://careers.ing.com/en/job/slovakia/internship-client-services-intern-with-german-and-english-for-students-only/3121/48169979904"
+      },
+      {
+        "title": "Internship for Client Services UK team (for students only)",
+        "url": "https://careers.ing.com/en/job/slovakia/internship-for-client-services-uk-team-for-students-only/3121/47885142400"
+      },
+      {
         "title": "Financial Risk Governance Specialist (w/m/d)",
         "url": "https://careers.ing.com/en/job/frankfurt-am-main/financial-risk-governance-specialist-w-m-d/3121/46793593984"
       },
@@ -1018,26 +1038,6 @@
       {
         "title": "Senior Customer Journey Expert for SEPA Payments",
         "url": "https://careers.ing.com/en/job/brussels/senior-customer-journey-expert-for-sepa-payments/3121/48092888640"
-      },
-      {
-        "title": "Internship HR Asset Monitoring - Legal",
-        "url": "https://careers.ing.com/en/job/amsterdam/internship-hr-asset-monitoring-legal/3121/48164362752"
-      },
-      {
-        "title": "INTERNSHIP - Financial Institutions",
-        "url": "https://careers.ing.com/en/job/luxembourg/internship-financial-institutions/3121/48164362496"
-      },
-      {
-        "title": "UX Designer - Visual Design II at Tech R&D",
-        "url": "https://careers.ing.com/en/job/amsterdam/ux-designer-visual-design-ii-at-tech-r-and-d/3121/48164362432"
-      },
-      {
-        "title": "AVP, Local Regulatory Reporting Advice & Reporting Expert",
-        "url": "https://careers.ing.com/en/job/city-of-taguig/avp-local-regulatory-reporting-advice-and-reporting-expert/3121/47753916032"
-      },
-      {
-        "title": "IT Security Engineer",
-        "url": "https://careers.ing.com/en/job/singapore/it-security-engineer/3121/48158521856"
       }
     ]
   },
@@ -1226,20 +1226,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Inspector - Modesto, California",
+        "url": "https://www.munichre.com/en/job/sacramento/inspector-modesto-california/3342/46619584576"
+      },
+      {
+        "title": "Loss Control Director Sr",
+        "url": "https://www.munichre.com/en/job/hartford/loss-control-director-sr/3342/47994138560"
+      },
+      {
+        "title": "Pricing Actuary, Life & Health",
+        "url": "https://www.munichre.com/en/job/tokyo/pricing-actuary-life-and-health/3342/34560088448"
+      },
+      {
         "title": "Praktikant Underwriting (Engineering / Construction) (m/f/d)*",
         "url": "https://www.munichre.com/en/job/munich/praktikant-underwriting-engineering-construction-m-f-d/3342/45925099136"
-      },
-      {
-        "title": "Technical Accounting and Taxes - Intern (m/f/d)* (Tim Sailer)",
-        "url": "https://www.munichre.com/en/job/munich/technical-accounting-and-taxes-intern-m-f-d-tim-sailer/3342/47996203840"
-      },
-      {
-        "title": "International Graduate Trainee - focus on mathematics/actuarial science (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/munich/international-graduate-trainee-focus-on-mathematics-actuarial-science-m-f-d/3342/47374212800"
-      },
-      {
-        "title": "Valuation Actuary (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/munich/valuation-actuary-m-f-d/3342/47192621056"
       },
       {
         "title": "Find jobs",
