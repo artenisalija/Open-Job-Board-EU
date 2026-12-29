@@ -427,6 +427,10 @@
         "url": "https://careers.db.com/explore-the-bank/careers-in-technology/index?language_id=1"
       },
       {
+        "title": "More about Women in Technology Discover how we’re challenging the gender imbalance in technology",
+        "url": "https://www.db.com/explore-the-bank/careers-in-technology/women-in-technology"
+      },
+      {
         "title": "Professionals Professionals",
         "url": "https://careers.db.com/professionals/index?language_id=1"
       },
@@ -1222,20 +1226,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Originator",
-        "url": "https://www.munichre.com/en/job/hong-kong/originator/3342/44339300672"
+        "title": "Intern Consultant AI Governance & Strategy (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/intern-consultant-ai-governance-and-strategy-m-f-d/3342/41632975104"
       },
       {
-        "title": "Digital Solutions Project Manager",
-        "url": "https://www.munichre.com/en/job/tokyo/digital-solutions-project-manager/3342/48178474560"
+        "title": "Intern Content Marketing & Strategy (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/intern-content-marketing-and-strategy-m-f-d/3342/45382782336"
       },
       {
-        "title": "Inspector - Modesto, California",
-        "url": "https://www.munichre.com/en/job/sacramento/inspector-modesto-california/3342/46619584576"
+        "title": "Associate Delegated Authority Business Manager",
+        "url": "https://www.munichre.com/en/job/london/associate-delegated-authority-business-manager/3342/47819728576"
       },
       {
-        "title": "Loss Control Director Sr",
-        "url": "https://www.munichre.com/en/job/hartford/loss-control-director-sr/3342/47994138560"
+        "title": "Claims Adjuster, Transportation (London or Manchester)",
+        "url": "https://www.munichre.com/en/job/london/claims-adjuster-transportation-london-or-manchester/3342/48187357952"
       },
       {
         "title": "Find jobs",
@@ -1283,14 +1287,6 @@
         "url": "https://www.novonordisk.com/careers/notice-on-recruitment-fraud.html"
       }
     ]
-  },
-  {
-    "name": "Orange",
-    "website": "http://orange.com",
-    "career_page_url": "http://orange.com/careers",
-    "country_of_origin": "France",
-    "source": "wikipedia",
-    "jobs": []
   },
   {
     "name": "Renault",
@@ -1847,14 +1843,6 @@
         "url": "https://www.ubs.com/global/en/careers/about-us/employer-awards.html"
       }
     ]
-  },
-  {
-    "name": "Vinci",
-    "website": "https://www.vinci.com",
-    "career_page_url": "https://www.vinci.com/join-us",
-    "country_of_origin": "France",
-    "source": "wikipedia",
-    "jobs": []
   },
   {
     "name": "Vodafone",
