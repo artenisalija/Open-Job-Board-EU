@@ -427,10 +427,6 @@
         "url": "https://careers.db.com/explore-the-bank/careers-in-technology/index?language_id=1"
       },
       {
-        "title": "More about Women in Technology Discover how we’re challenging the gender imbalance in technology",
-        "url": "https://www.db.com/explore-the-bank/careers-in-technology/women-in-technology"
-      },
-      {
         "title": "Professionals Professionals",
         "url": "https://careers.db.com/professionals/index?language_id=1"
       },
@@ -922,13 +918,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/no/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1226,20 +1222,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Originator",
+        "url": "https://www.munichre.com/en/job/hong-kong/originator/3342/44339300672"
+      },
+      {
+        "title": "Digital Solutions Project Manager",
+        "url": "https://www.munichre.com/en/job/tokyo/digital-solutions-project-manager/3342/48178474560"
+      },
+      {
         "title": "Inspector - Modesto, California",
         "url": "https://www.munichre.com/en/job/sacramento/inspector-modesto-california/3342/46619584576"
       },
       {
         "title": "Loss Control Director Sr",
         "url": "https://www.munichre.com/en/job/hartford/loss-control-director-sr/3342/47994138560"
-      },
-      {
-        "title": "Pricing Actuary, Life & Health",
-        "url": "https://www.munichre.com/en/job/tokyo/pricing-actuary-life-and-health/3342/34560088448"
-      },
-      {
-        "title": "Praktikant Underwriting (Engineering / Construction) (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/munich/praktikant-underwriting-engineering-construction-m-f-d/3342/45925099136"
       },
       {
         "title": "Find jobs",
