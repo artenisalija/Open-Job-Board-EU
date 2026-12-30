@@ -708,20 +708,20 @@
     "source": "wikipedia",
     "jobs": [
       {
-        "title": "Look for jobs",
-        "url": "https://www.glencore.com/en/careers/jobs"
+        "title": "Recherche d’emploi",
+        "url": "https://www.glencore.com/fr/careers/jobs"
       },
       {
-        "title": "Early careers",
-        "url": "https://www.glencore.com/en/careers/early-careers"
+        "title": "Début de carrière",
+        "url": "https://www.glencore.com/fr/careers/early-careers"
       },
       {
-        "title": "How we hire",
-        "url": "https://www.glencore.com/en/careers/how-we-hire"
+        "title": "Notre processus de recrutement",
+        "url": "https://www.glencore.com/fr/careers/how-we-hire"
       },
       {
-        "title": "Get to know us",
-        "url": "https://www.glencore.com/en/careers/life-at-glencore"
+        "title": "Apprenez à nous connaître",
+        "url": "https://www.glencore.com/fr/careers/life-at-glencore"
       }
     ]
   },
@@ -1004,6 +1004,22 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Market Risk & ALM Specialist",
+        "url": "https://careers.ing.com/en/job/amsterdam/market-risk-and-alm-specialist/3121/48221466880"
+      },
+      {
+        "title": "Structuring & Advisory - Corporate Finance",
+        "url": "https://careers.ing.com/en/job/amsterdam/structuring-and-advisory-corporate-finance/3121/47873531008"
+      },
+      {
+        "title": "Employee Relations Expert",
+        "url": "https://careers.ing.com/en/job/amsterdam/employee-relations-expert/3121/48221466688"
+      },
+      {
+        "title": "INTERNSHIP - Risk Management",
+        "url": "https://careers.ing.com/en/job/luxembourg/internship-risk-management/3121/48221466624"
+      },
+      {
         "title": "HUB Manager voor Business Banking locatie Aalst",
         "url": "https://careers.ing.com/en/job/aalst/hub-manager-voor-business-banking-locatie-aalst/3121/48206908800"
       },
@@ -1022,22 +1038,6 @@
       {
         "title": "CJE Global Pricing Engine in Tribe CI (w/m/d)",
         "url": "https://careers.ing.com/en/job/frankfurt-am-main/cje-global-pricing-engine-in-tribe-ci-w-m-d/3121/45859095808"
-      },
-      {
-        "title": "Ekspert ds. Rozwoju Procesów Sprzedaży Cyfrowej Kredytów Konsumenckich (k/m)",
-        "url": "https://careers.ing.com/en/job/katowice/ekspert-ds-rozwoju-procesow-sprzedazy-cyfrowej-kredytow-konsumenckich-k-m/3121/48169980288"
-      },
-      {
-        "title": "Product Lead Interaction Solutions",
-        "url": "https://careers.ing.com/en/job/brussels/product-lead-interaction-solutions/3121/48198621568"
-      },
-      {
-        "title": "Caissier/Caissière",
-        "url": "https://careers.ing.com/en/job/verviers/caissier-caissiere/3121/48198620608"
-      },
-      {
-        "title": "Praktikant Marketing und Sales - Geldanlagen (w/m/d)",
-        "url": "https://careers.ing.com/en/job/frankfurt-am-main/praktikant-marketing-und-sales-geldanlagen-w-m-d/3121/38047800384"
       }
     ]
   },
@@ -1226,20 +1226,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Rechtsreferendar (m/w/d)*",
-        "url": "https://www.munichre.com/en/job/munich/rechtsreferendar-m-w-d/3342/33908705792"
+        "title": "Working Student - AI Solutions & Automation in Asset Management IT (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/working-student-ai-solutions-and-automation-in-asset-management-it-m-f-d/3342/48193438208"
       },
       {
-        "title": "Surety Legal Counsel (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/frankfurt-am-main/surety-legal-counsel-m-f-d/3342/47222955904"
+        "title": "Praktikant Underwriting (Engineering / Construction) (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/praktikant-underwriting-engineering-construction-m-f-d/3342/45925099136"
       },
       {
-        "title": "Sommerpraktikum für Schülerinnen und Schüler 2027 (m/w/d)*",
-        "url": "https://www.munichre.com/en/job/munich/sommerpraktikum-fur-schulerinnen-und-schuler-2027-m-w-d/3342/47012934912"
+        "title": "Consultant for Business Analysis & AI/ML/Advanced Statistical Methods (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/consultant-for-business-analysis-and-ai-ml-advanced-statistical-methods-m-f-d/3342/48223424896"
       },
       {
-        "title": "International Graduate Trainee - focus on law/legal studies (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/munich/international-graduate-trainee-focus-on-law-legal-studies-m-f-d/3342/47374212672"
+        "title": "Authorized Nuclear Inservice Inspector-Shippingport, PA",
+        "url": "https://www.munichre.com/en/job/pittsburgh/authorized-nuclear-inservice-inspector-shippingport-pa/3342/46487405440"
       },
       {
         "title": "Find jobs",
