@@ -922,13 +922,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/ua/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/ua/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1004,6 +1004,10 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "HUB Manager voor Business Banking locatie Aalst",
+        "url": "https://careers.ing.com/en/job/aalst/hub-manager-voor-business-banking-locatie-aalst/3121/48206908800"
+      },
+      {
         "title": "Data Analyst (w/m/d) für Tribe Growth",
         "url": "https://careers.ing.com/en/job/frankfurt-am-main/data-analyst-w-m-d-fur-tribe-growth/3121/45969152768"
       },
@@ -1034,10 +1038,6 @@
       {
         "title": "Praktikant Marketing und Sales - Geldanlagen (w/m/d)",
         "url": "https://careers.ing.com/en/job/frankfurt-am-main/praktikant-marketing-und-sales-geldanlagen-w-m-d/3121/38047800384"
-      },
-      {
-        "title": "Internship in Private Banking",
-        "url": "https://careers.ing.com/en/job/amsterdam/internship-in-private-banking/3121/48192964992"
       }
     ]
   },
@@ -1226,20 +1226,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "International Graduate Trainee - focus on business administration / economics (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/international-graduate-trainee-focus-on-business-administration-economics-m-f-d/3342/46850920832"
+      },
+      {
+        "title": "International Graduate Trainee - focus on law/legal studies (m/f/d)*",
+        "url": "https://www.munichre.com/en/job/munich/international-graduate-trainee-focus-on-law-legal-studies-m-f-d/3342/47374212672"
+      },
+      {
         "title": "Claims Service Representative",
         "url": "https://www.munichre.com/en/job/houston/claims-service-representative/3342/48202266048"
       },
       {
         "title": "Claims Service Representative",
         "url": "https://www.munichre.com/en/job/wayne/claims-service-representative/3342/48202265984"
-      },
-      {
-        "title": "Claims Service Representative",
-        "url": "https://www.munichre.com/en/job/boise/claims-service-representative/3342/48202265856"
-      },
-      {
-        "title": "Cyber Underwriter",
-        "url": "https://www.munichre.com/en/job/new-york/cyber-underwriter/3342/48199894016"
       },
       {
         "title": "Find jobs",
@@ -1290,8 +1290,8 @@
   },
   {
     "name": "Orange",
-    "website": "http://orange.com",
-    "career_page_url": "http://orange.com/careers",
+    "website": "https://orange.com",
+    "career_page_url": "https://orange.com/careers",
     "country_of_origin": "France",
     "source": "wikipedia",
     "jobs": []
