@@ -267,19 +267,6 @@
     ]
   },
   {
-    "name": "BASF",
-    "website": "http://basf.com",
-    "career_page_url": "http://basf.com/global/en",
-    "country_of_origin": "Germany",
-    "source": "wikipedia",
-    "jobs": [
-      {
-        "title": "Careers at BASF",
-        "url": "http://basf.com/global/en"
-      }
-    ]
-  },
-  {
     "name": "BBVA",
     "website": "http://www.bbva.com",
     "career_page_url": "https://www.bbva.com/en/careers",
@@ -708,20 +695,20 @@
     "source": "wikipedia",
     "jobs": [
       {
-        "title": "Recherche d’emploi",
-        "url": "https://www.glencore.com/fr/careers/jobs"
+        "title": "Look for jobs",
+        "url": "https://www.glencore.com/en/careers/jobs"
       },
       {
-        "title": "Début de carrière",
-        "url": "https://www.glencore.com/fr/careers/early-careers"
+        "title": "Early careers",
+        "url": "https://www.glencore.com/en/careers/early-careers"
       },
       {
-        "title": "Notre processus de recrutement",
-        "url": "https://www.glencore.com/fr/careers/how-we-hire"
+        "title": "How we hire",
+        "url": "https://www.glencore.com/en/careers/how-we-hire"
       },
       {
-        "title": "Apprenez à nous connaître",
-        "url": "https://www.glencore.com/fr/careers/life-at-glencore"
+        "title": "Get to know us",
+        "url": "https://www.glencore.com/en/careers/life-at-glencore"
       }
     ]
   },
@@ -922,13 +909,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/nl/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/nl/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1004,6 +991,30 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Internship - Azure Devops CICD",
+        "url": "https://careers.ing.com/en/job/amsterdam/internship-azure-devops-cicd/3121/48232141760"
+      },
+      {
+        "title": "Security Threat Analysis Expert",
+        "url": "https://careers.ing.com/en/job/amsterdam/security-threat-analysis-expert/3121/48227031424"
+      },
+      {
+        "title": "Doradca Private Banking (k/m)",
+        "url": "https://careers.ing.com/en/job/bydgoszcz/doradca-private-banking-k-m/3121/48227031360"
+      },
+      {
+        "title": "Senior Strategy & Business Change Consultant",
+        "url": "https://careers.ing.com/en/job/amsterdam/senior-strategy-and-business-change-consultant/3121/46853838400"
+      },
+      {
+        "title": "Werkstudent Source-to-Contract in Procurement & Payments (w/m/d)",
+        "url": "https://careers.ing.com/en/job/frankfurt-am-main/werkstudent-source-to-contract-in-procurement-and-payments-w-m-d/3121/48227031168"
+      },
+      {
+        "title": "Customer Journey Expert – Private Banking - Transformation",
+        "url": "https://careers.ing.com/en/job/brussels/customer-journey-expert-private-banking-transformation/3121/47568114368"
+      },
+      {
         "title": "Market Risk & ALM Specialist",
         "url": "https://careers.ing.com/en/job/amsterdam/market-risk-and-alm-specialist/3121/48221466880"
       },
@@ -1014,30 +1025,6 @@
       {
         "title": "Employee Relations Expert",
         "url": "https://careers.ing.com/en/job/amsterdam/employee-relations-expert/3121/48221466688"
-      },
-      {
-        "title": "INTERNSHIP - Risk Management",
-        "url": "https://careers.ing.com/en/job/luxembourg/internship-risk-management/3121/48221466624"
-      },
-      {
-        "title": "HUB Manager voor Business Banking locatie Aalst",
-        "url": "https://careers.ing.com/en/job/aalst/hub-manager-voor-business-banking-locatie-aalst/3121/48206908800"
-      },
-      {
-        "title": "Data Analyst (w/m/d) für Tribe Growth",
-        "url": "https://careers.ing.com/en/job/frankfurt-am-main/data-analyst-w-m-d-fur-tribe-growth/3121/45969152768"
-      },
-      {
-        "title": "Senior Data Management Expert (w/m/d)",
-        "url": "https://careers.ing.com/en/job/frankfurt-am-main/senior-data-management-expert-w-m-d/3121/46008155200"
-      },
-      {
-        "title": "Change Expert Customer Data (w/m/d) in Frankfurt / Nürnberg",
-        "url": "https://careers.ing.com/en/job/frankfurt-am-main/change-expert-customer-data-w-m-d-in-frankfurt-nurnberg/3121/47624318464"
-      },
-      {
-        "title": "CJE Global Pricing Engine in Tribe CI (w/m/d)",
-        "url": "https://careers.ing.com/en/job/frankfurt-am-main/cje-global-pricing-engine-in-tribe-ci-w-m-d/3121/45859095808"
       }
     ]
   },
