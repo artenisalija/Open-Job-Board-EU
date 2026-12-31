@@ -909,13 +909,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/nl/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/nl/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -991,6 +991,10 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Transaction Services Sales Nordics",
+        "url": "https://careers.ing.com/en/job/brussels/transaction-services-sales-nordics/3121/48235827328"
+      },
+      {
         "title": "Internship - Azure Devops CICD",
         "url": "https://careers.ing.com/en/job/amsterdam/internship-azure-devops-cicd/3121/48232141760"
       },
@@ -1021,10 +1025,6 @@
       {
         "title": "Structuring & Advisory - Corporate Finance",
         "url": "https://careers.ing.com/en/job/amsterdam/structuring-and-advisory-corporate-finance/3121/47873531008"
-      },
-      {
-        "title": "Employee Relations Expert",
-        "url": "https://careers.ing.com/en/job/amsterdam/employee-relations-expert/3121/48221466688"
       }
     ]
   },
@@ -1213,20 +1213,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Digital Solutions Specialist",
+        "url": "https://www.munichre.com/en/job/tokyo/digital-solutions-specialist/3342/43188185152"
+      },
+      {
+        "title": "Structurer, In-Force Solutions",
+        "url": "https://www.munichre.com/en/job/tokyo/structurer-in-force-solutions/3342/32599418112"
+      },
+      {
+        "title": "Advisor Senior, Offshore",
+        "url": "https://www.munichre.com/en/job/houston/advisor-senior-offshore/3342/35012359808"
+      },
+      {
         "title": "Working Student - AI Solutions & Automation in Asset Management IT (m/f/d)*",
         "url": "https://www.munichre.com/en/job/munich/working-student-ai-solutions-and-automation-in-asset-management-it-m-f-d/3342/48193438208"
-      },
-      {
-        "title": "Praktikant Underwriting (Engineering / Construction) (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/munich/praktikant-underwriting-engineering-construction-m-f-d/3342/45925099136"
-      },
-      {
-        "title": "Consultant for Business Analysis & AI/ML/Advanced Statistical Methods (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/munich/consultant-for-business-analysis-and-ai-ml-advanced-statistical-methods-m-f-d/3342/48223424896"
-      },
-      {
-        "title": "Authorized Nuclear Inservice Inspector-Shippingport, PA",
-        "url": "https://www.munichre.com/en/job/pittsburgh/authorized-nuclear-inservice-inspector-shippingport-pa/3342/46487405440"
       },
       {
         "title": "Find jobs",
@@ -1274,14 +1274,6 @@
         "url": "https://www.novonordisk.com/careers/notice-on-recruitment-fraud.html"
       }
     ]
-  },
-  {
-    "name": "Orange",
-    "website": "https://orange.com",
-    "career_page_url": "https://orange.com/careers",
-    "country_of_origin": "France",
-    "source": "wikipedia",
-    "jobs": []
   },
   {
     "name": "Renault",
