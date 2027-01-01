@@ -366,6 +366,27 @@
     ]
   },
   {
+    "name": "Daimler Truck",
+    "website": "https://www.daimlertruck.com/en",
+    "career_page_url": "https://www.daimlertruck.com/en/career",
+    "country_of_origin": "Germany",
+    "source": "wikipedia",
+    "jobs": [
+      {
+        "title": "Holiday jobs",
+        "url": "https://www.daimlertruck.com/en/career/students-and-graduates/holiday-jobs"
+      },
+      {
+        "title": "Holiday jobs",
+        "url": "https://www.daimlertruck.com/en/career/pupils/holiday-jobs"
+      },
+      {
+        "title": "Benefits Looking for more than just a job?",
+        "url": "https://www.daimlertruck.com/en/career/benefits"
+      }
+    ]
+  },
+  {
     "name": "Deutsche Bank",
     "website": "http://db.com",
     "career_page_url": "https://www.db.com/careers",
@@ -888,13 +909,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/nl/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/nl/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -970,6 +991,10 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
+        "title": "Architect - Engineering & Reliability",
+        "url": "https://careers.ing.com/en/job/amsterdam/architect-engineering-and-reliability/3121/48263557504"
+      },
+      {
         "title": "Engel Tanımayan Kariyer - İşe Alım Operasyonları Uzmanı",
         "url": "https://careers.ing.com/en/job/istanbul/engel-tan%c4%b1mayan-kariyer-ise-al%c4%b1m-operasyonlar%c4%b1-uzman%c4%b1/3121/42899691328"
       },
@@ -1000,10 +1025,6 @@
       {
         "title": "Senior AI/LLM Data Scientist in Agentic AI",
         "url": "https://careers.ing.com/en/job/istanbul/senior-ai-llm-data-scientist-in-agentic-ai/3121/45265142080"
-      },
-      {
-        "title": "Senior NLP/LLM/LLMOps Data Scientist",
-        "url": "https://careers.ing.com/en/job/istanbul/senior-nlp-llm-llmops-data-scientist/3121/31777379456"
       }
     ]
   },
