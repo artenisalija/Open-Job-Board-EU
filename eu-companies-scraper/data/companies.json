@@ -991,40 +991,40 @@
         "url": "https://careers.ing.com/pl/szukanie-pracy"
       },
       {
-        "title": "Architect - Engineering & Reliability",
-        "url": "https://careers.ing.com/en/job/amsterdam/architect-engineering-and-reliability/3121/48263557504"
+        "title": "Product Lead Interaction Solutions",
+        "url": "https://careers.ing.com/en/job/brussels/product-lead-interaction-solutions/3121/48198621568"
       },
       {
-        "title": "Engel Tanımayan Kariyer - İşe Alım Operasyonları Uzmanı",
-        "url": "https://careers.ing.com/en/job/istanbul/engel-tan%c4%b1mayan-kariyer-ise-al%c4%b1m-operasyonlar%c4%b1-uzman%c4%b1/3121/42899691328"
+        "title": "Internship - Mechanical Engineering - AI-Ready Data Centre Cooling",
+        "url": "https://careers.ing.com/en/job/rotterdam/internship-mechanical-engineering-ai-ready-data-centre-cooling/3121/47961590528"
       },
       {
-        "title": "Senior E2E Test Engineer",
-        "url": "https://careers.ing.com/en/job/istanbul/senior-e2e-test-engineer/3121/46240514688"
+        "title": "INTERNSHIP - Commercial Support",
+        "url": "https://careers.ing.com/en/job/luxembourg/internship-commercial-support/3121/47692090944"
       },
       {
-        "title": "Backend Engineer",
-        "url": "https://careers.ing.com/en/job/istanbul/backend-engineer/3121/47285922560"
+        "title": "Private Banker – International Market & Italy",
+        "url": "https://careers.ing.com/en/job/luxembourg/private-banker-international-market-and-italy/3121/47291785344"
       },
       {
-        "title": "DevOps Engineer",
-        "url": "https://careers.ing.com/en/job/makati-city/devops-engineer/3121/48255438272"
+        "title": "Product Domain Lead Payments",
+        "url": "https://careers.ing.com/en/job/amsterdam/product-domain-lead-payments/3121/47202475584"
       },
       {
-        "title": "Stagiaire Marketing ING Private Banking",
-        "url": "https://careers.ing.com/en/job/amsterdam/stagiaire-marketing-ing-private-banking/3121/48249965248"
+        "title": "Senior Private Banker – French market",
+        "url": "https://careers.ing.com/en/job/luxembourg/senior-private-banker-french-market/3121/47166504064"
       },
       {
-        "title": "Expert Lead Transformation",
-        "url": "https://careers.ing.com/en/job/istanbul/expert-lead-transformation/3121/47568114176"
+        "title": "Associate, Data Management & Analytics Professional",
+        "url": "https://careers.ing.com/en/job/new-york/associate-data-management-and-analytics-professional/3121/46402482496"
       },
       {
-        "title": "Senior Data Analyst (GenAI)",
-        "url": "https://careers.ing.com/en/job/istanbul/senior-data-analyst-genai/3121/46208587072"
+        "title": "Senior PEGA Engineer",
+        "url": "https://careers.ing.com/en/job/makati-city/senior-pega-engineer/3121/45093361536"
       },
       {
-        "title": "Senior AI/LLM Data Scientist in Agentic AI",
-        "url": "https://careers.ing.com/en/job/istanbul/senior-ai-llm-data-scientist-in-agentic-ai/3121/45265142080"
+        "title": "VP, Head of Monitoring and Screening Governance",
+        "url": "https://careers.ing.com/en/job/new-york/vp-head-of-monitoring-and-screening-governance/3121/45080909376"
       }
     ]
   },
@@ -1213,20 +1213,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
+        "title": "Regional HR Services Senior Specialist (1 year contract)",
+        "url": "https://www.munichre.com/en/job/singapore/regional-hr-services-senior-specialist-1-year-contract/3342/48038016704"
+      },
+      {
+        "title": "AVP & Actuary, Statutory Reporting",
+        "url": "https://www.munichre.com/en/job/new-york/avp-and-actuary-statutory-reporting/3342/31297146240"
+      },
+      {
         "title": "Senior Marketing Partner",
         "url": "https://www.munichre.com/en/job/toronto/senior-marketing-partner/3342/45894994112"
       },
       {
         "title": "Commercial Equipment Breakdown Claims Service Representative",
         "url": "https://www.munichre.com/en/job/atlanta/commercial-equipment-breakdown-claims-service-representative/3342/48250434304"
-      },
-      {
-        "title": "Technical Accounting and Taxes - Intern (m/f/d)*",
-        "url": "https://www.munichre.com/en/job/munich/technical-accounting-and-taxes-intern-m-f-d/3342/47996203840"
-      },
-      {
-        "title": "Digital Solutions Specialist",
-        "url": "https://www.munichre.com/en/job/tokyo/digital-solutions-specialist/3342/43188185152"
       },
       {
         "title": "Find jobs",
@@ -1274,6 +1274,14 @@
         "url": "https://www.novonordisk.com/careers/notice-on-recruitment-fraud.html"
       }
     ]
+  },
+  {
+    "name": "Orange",
+    "website": "https://orange.com",
+    "career_page_url": "https://orange.com/careers",
+    "country_of_origin": "France",
+    "source": "wikipedia",
+    "jobs": []
   },
   {
     "name": "Renault",
