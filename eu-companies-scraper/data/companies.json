@@ -909,13 +909,13 @@
   {
     "name": "Inditex",
     "website": "http://www.inditex.com",
-    "career_page_url": "http://www.inditex.com/itxcomweb/tr/en/talent/life-at-inditex",
+    "career_page_url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex",
     "country_of_origin": "Spain",
     "source": "wikipedia",
     "jobs": [
       {
         "title": "More than a job",
-        "url": "http://www.inditex.com/itxcomweb/tr/en/talent/life-at-inditex"
+        "url": "http://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex"
       }
     ]
   },
@@ -1213,20 +1213,20 @@
         "url": "https://www.munichre.com/en/munichre-search-results"
       },
       {
-        "title": "Regional HR Services Senior Specialist (1 year contract)",
-        "url": "https://www.munichre.com/en/job/singapore/regional-hr-services-senior-specialist-1-year-contract/3342/48038016704"
+        "title": "Corporate Accountant",
+        "url": "https://www.munichre.com/en/job/toronto/corporate-accountant/3342/48198823744"
       },
       {
-        "title": "AVP & Actuary, Statutory Reporting",
-        "url": "https://www.munichre.com/en/job/new-york/avp-and-actuary-statutory-reporting/3342/31297146240"
+        "title": "Senior Cyber Underwriter",
+        "url": "https://www.munichre.com/en/job/new-york/senior-cyber-underwriter/3342/48198823808"
       },
       {
-        "title": "Senior Marketing Partner",
-        "url": "https://www.munichre.com/en/job/toronto/senior-marketing-partner/3342/45894994112"
+        "title": "Cyber Underwriter",
+        "url": "https://www.munichre.com/en/job/new-york/cyber-underwriter/3342/48199894016"
       },
       {
-        "title": "Commercial Equipment Breakdown Claims Service Representative",
-        "url": "https://www.munichre.com/en/job/atlanta/commercial-equipment-breakdown-claims-service-representative/3342/48250434304"
+        "title": "Director, Risk & Compliance",
+        "url": "https://www.munichre.com/en/job/toronto/director-risk-and-compliance/3342/46014252352"
       },
       {
         "title": "Find jobs",
@@ -1849,7 +1849,7 @@
   },
   {
     "name": "Vodafone",
-    "website": "https://vodafone.com",
+    "website": "http://vodafone.com",
     "career_page_url": "https://careers.vodafone.com",
     "country_of_origin": "United Kingdom",
     "source": "wikipedia",
