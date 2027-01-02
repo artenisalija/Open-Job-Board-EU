@@ -1849,7 +1849,7 @@
   },
   {
     "name": "Vodafone",
-    "website": "http://vodafone.com",
+    "website": "https://vodafone.com",
     "career_page_url": "https://careers.vodafone.com",
     "country_of_origin": "United Kingdom",
     "source": "wikipedia",
@@ -2046,5 +2046,13 @@
         "url": "https://www.zf.com/mobile/en/careers/careers.html"
       }
     ]
+  },
+  {
+    "name": "Zurich Insurance Group",
+    "website": "https://www.zurich.com",
+    "career_page_url": "https://www.zurich.com/careers",
+    "country_of_origin": "Switzerland",
+    "source": "wikipedia",
+    "jobs": []
   }
 ]
